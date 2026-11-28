@@ -1,6 +1,6 @@
 {
   "technology": "artificial-intelligence",
-  "generatedAt": "2026-11-28T11:29:42.426Z",
+  "generatedAt": "2026-11-28T19:41:08.660Z",
   "entries": [
     {
       "id": "seed-china-ai-plan-2017",
@@ -1684903,6 +1684903,22 @@
       "abstract": "DARPA AI: Programs, Funding Thrusts & Guide CASRAI",
       "ingestedAt": "2026-11-28T11:29:42.426Z",
       "relevanceScore": 0.7
+    },
+    {
+      "id": "gnews-UFEVDE3SHY4YV9Ld28zWEFfbzNUTjloM1NTNVBVYllva2tBNHY1MTFraDNZZ1lUUA-oc-5",
+      "stage": "investment",
+      "country": null,
+      "provenance": "auto",
+      "source": "news",
+      "title": "Manchester Gets $5M Lilly Grant for Academic AI",
+      "org": "",
+      "date": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjBVdFR5SFNsN0tPZ2VfYnhGOU1xYVg3bDNDZWRCVTdGejI1Rjl5NFRPTDBaZVVEMjVKYWpVNzFvZFZEZnpIMVROWkZKQTlBNV9DWEVjN2w3dzVnVFNUS0lSa0l3a0g0d0lzNXFVQmlCQk5NSUFEVDE3SHY4YV9Ld28zWEFfbzNUTjloM1NTNVBVYllva2tBNHY1MTFraDNZZ1lUUA?oc=5",
+      "publisher": "CASRAI",
+      "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
+      "abstract": "Manchester Gets $5M Lilly Grant for Academic AI CASRAI",
+      "ingestedAt": "2026-11-28T19:41:08.660Z",
+      "relevanceScore": 0.7
     }
   ],
   "trend": [
@@ -1694840,10 +1694856,10 @@
         "innovation": 12129,
         "scaling": 5,
         "adoption": 13,
-        "investment": 48
+        "investment": 49
       },
       "fundingUsd": 2139284,
-      "totalEntries": 76696,
+      "totalEntries": 76697,
       "windowCap": 600
     }
   ],
@@ -1694880,7 +1694896,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-11-28T11:29:42.426Z",
+      "lastSuccessfulPull": "2026-11-28T19:41:08.660Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -1695080,7 +1695096,7 @@
     },
     {
       "sourceName": "EPO Patents",
-      "lastSuccessfulPull": "2026-11-28T11:29:42.426Z",
+      "lastSuccessfulPull": "2026-11-28T19:41:08.660Z",
       "pollCadence": "every 3 hours (the same GitHub Actions run as every other automated source)",
       "structuralLag": "~18 months typical (patent office filing-to-publication lag)",
       "coverageGaps": "needs EPO_KEY/EPO_SECRET — skipped entirely (soft-fail) if unset",
@@ -1695089,7 +1695105,7 @@
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-11-28T11:29:42.426Z",
+      "lastSuccessfulPull": "2026-11-28T19:41:08.660Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -1695098,7 +1695114,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-11-28T11:29:42.426Z",
+      "lastSuccessfulPull": "2026-11-28T19:41:08.660Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -1695489,7 +1695505,7 @@
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-11-28T11:29:42.426Z",
+      "lastSuccessfulPull": "2026-11-28T19:41:08.660Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -1695498,7 +1695514,7 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-11-28T11:29:42.426Z",
+      "lastSuccessfulPull": "2026-11-28T19:41:08.660Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
@@ -1695513,7 +1695529,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-11-28T11:29:42.426Z",
+      "lastSuccessfulPull": "2026-11-28T19:41:08.660Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -1695522,7 +1695538,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-11-28T11:29:42.426Z",
+      "lastSuccessfulPull": "2026-11-28T19:41:08.660Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -1695531,7 +1695547,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-11-28T11:29:42.426Z",
+      "lastSuccessfulPull": "2026-11-28T19:41:08.660Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -1695540,7 +1695556,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-11-28T11:29:42.426Z",
+      "lastSuccessfulPull": "2026-11-28T19:41:08.660Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -1695549,7 +1695565,7 @@
     },
     {
       "sourceName": "PitchBook via WRDS (VC + PE funding)",
-      "lastSuccessfulPull": "2026-11-28T11:29:42.426Z",
+      "lastSuccessfulPull": "2026-11-28T19:41:08.660Z",
       "pollCadence": "manual — re-run `npm run import-pitchbook -- <vertical-id>` locally against WRDS whenever fresh data is wanted; deliberately never automated (see scripts/import-pitchbook.ts's header comment on why this stays a personal-credential, manual pull, not a CI-scheduled one)",
       "structuralLag": "however current the last manual import was — WRDS itself 'does not maintain historical snapshots,' so a real deal that ages out of PitchBook's current-state view isn't detected, just never updated further",
       "coverageGaps": "entity-consolidated by the same heuristic as CapIQ (entityResolution.ts) — a company may appear as a separate row from its CapIQ counterpart rather than one merged entity; quantum coverage is a keyword search against company text (no dedicated PitchBook tag exists), a weaker precision tier than AI's real vertical-tag match",
@@ -1695558,7 +1695574,7 @@
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-11-28T11:29:42.426Z",
+      "lastSuccessfulPull": "2026-11-28T19:41:08.660Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -1695571,329 +1695587,329 @@
       "symbol": "NVDA",
       "name": "Nvidia Corp",
       "marketCapUsd": 3633882030000,
-      "asOf": "2026-11-28T11:17:36.563Z",
+      "asOf": "2026-11-28T19:28:58.600Z",
       "url": "https://www.nvidia.com"
     },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
       "marketCapUsd": 1832588367699.96,
-      "asOf": "2026-11-28T11:17:51.681Z",
+      "asOf": "2026-11-28T19:29:13.789Z",
       "url": "https://www.tsmc.com"
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc. Common Stock",
       "marketCapUsd": 1490995552034.0999,
-      "asOf": "2026-11-28T11:18:06.842Z",
+      "asOf": "2026-11-28T19:29:28.987Z",
       "url": "https://www.broadcom.com"
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "marketCapUsd": 702641538361.42,
-      "asOf": "2026-11-28T11:18:21.915Z",
+      "asOf": "2026-11-28T19:29:44.148Z",
       "url": "https://www.amd.com"
     },
     {
       "symbol": "ASML",
       "name": "ASML Holding NV",
       "marketCapUsd": 510994550698.44,
-      "asOf": "2026-11-28T11:18:37.043Z",
+      "asOf": "2026-11-28T19:29:59.348Z",
       "url": "https://www.asml.com"
     },
     {
       "symbol": "ARM",
       "name": "Arm Holdings plc American Depositary Shares",
       "marketCapUsd": 183558500000,
-      "asOf": "2026-11-28T11:18:52.151Z",
+      "asOf": "2026-11-28T19:30:14.515Z",
       "url": "https://www.arm.com"
     },
     {
       "symbol": "MRVL",
       "name": "Marvell Technology, Inc. Common Stock",
       "marketCapUsd": 126453097056.28,
-      "asOf": "2026-11-28T11:19:07.287Z",
+      "asOf": "2026-11-28T19:30:29.666Z",
       "url": "https://www.marvell.com"
     },
     {
       "symbol": "QCOM",
       "name": "Qualcomm Inc",
       "marketCapUsd": 191818900000,
-      "asOf": "2026-11-28T11:19:22.416Z",
+      "asOf": "2026-11-28T19:30:44.818Z",
       "url": "https://www.qualcomm.com"
     },
     {
       "symbol": "MU",
       "name": "Micron Technology, Inc.",
       "marketCapUsd": 734245753795.3501,
-      "asOf": "2026-11-28T11:19:37.499Z",
+      "asOf": "2026-11-28T19:30:59.982Z",
       "url": "https://www.micron.com"
     },
     {
       "symbol": "SMCI",
       "name": "Super Micro Computer, Inc. Common Stock",
       "marketCapUsd": 15663242239.920002,
-      "asOf": "2026-11-28T11:19:52.574Z",
+      "asOf": "2026-11-28T19:31:15.142Z",
       "url": "https://www.supermicro.com"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
       "marketCapUsd": 3659999984953.2,
-      "asOf": "2026-11-28T11:20:07.656Z",
+      "asOf": "2026-11-28T19:31:30.325Z",
       "url": "https://www.microsoft.com"
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc. Class A Common Stock",
       "marketCapUsd": 3380358239999.9995,
-      "asOf": "2026-11-28T11:20:22.749Z",
+      "asOf": "2026-11-28T19:31:45.540Z",
       "url": "https://www.abc.xyz"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.Com Inc",
       "marketCapUsd": 2747834706320.72,
-      "asOf": "2026-11-28T11:20:37.916Z",
+      "asOf": "2026-11-28T19:32:00.718Z",
       "url": "https://www.amazon.com"
     },
     {
       "symbol": "META",
       "name": "Meta Platforms, Inc. Class A Common Stock",
       "marketCapUsd": 1607773498486.8801,
-      "asOf": "2026-11-28T11:20:53.010Z",
+      "asOf": "2026-11-28T19:32:15.908Z",
       "url": "https://about.meta.com"
     },
     {
       "symbol": "CRWV",
       "name": "CoreWeave, Inc. Class A Common Stock",
       "marketCapUsd": 24552950714.6,
-      "asOf": "2026-11-28T11:21:08.142Z",
+      "asOf": "2026-11-28T19:32:31.054Z",
       "url": "https://www.coreweave.com"
     },
     {
       "symbol": "NBIS",
       "name": "Nebius Group N.V. Class A Ordinary Shares",
       "marketCapUsd": 26203049151.3,
-      "asOf": "2026-11-28T11:21:23.243Z",
+      "asOf": "2026-11-28T19:32:46.207Z",
       "url": "https://www.group.nebius.com"
     },
     {
       "symbol": "ORCL",
       "name": "Oracle Corp",
       "marketCapUsd": 334000062967.98,
-      "asOf": "2026-11-28T11:21:38.319Z",
+      "asOf": "2026-11-28T19:33:01.359Z",
       "url": "https://www.oracle.com"
     },
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc. Class A Common Stock",
       "marketCapUsd": 414843180098.57996,
-      "asOf": "2026-11-28T11:21:53.411Z",
+      "asOf": "2026-11-28T19:33:16.604Z",
       "url": "https://www.palantir.com"
     },
     {
       "symbol": "AI",
       "name": "C3.ai, Inc.",
       "marketCapUsd": 1643170128.3200002,
-      "asOf": "2026-11-28T11:22:08.482Z",
+      "asOf": "2026-11-28T19:33:31.821Z",
       "url": "https://www.c3.ai"
     },
     {
       "symbol": "SOUN",
       "name": "SoundHound AI, Inc. Class A Common Stock",
       "marketCapUsd": 1357733677.02,
-      "asOf": "2026-11-28T11:22:23.545Z",
+      "asOf": "2026-11-28T19:33:47.040Z",
       "url": "https://www.soundhound.com"
     },
     {
       "symbol": "BBAI",
       "name": "BigBear.ai Holdings, Inc.",
       "marketCapUsd": 818364626.9,
-      "asOf": "2026-11-28T11:22:38.661Z",
+      "asOf": "2026-11-28T19:34:02.186Z",
       "url": "https://www.bigbear.ai"
     },
     {
       "symbol": "INOD",
       "name": "Innodata Inc.",
       "marketCapUsd": 1123230266.88,
-      "asOf": "2026-11-28T11:22:53.747Z",
+      "asOf": "2026-11-28T19:34:17.407Z",
       "url": "https://www.innodata.com"
     },
     {
       "symbol": "PATH",
       "name": "UiPath, Inc.",
       "marketCapUsd": 6592615923.85,
-      "asOf": "2026-11-28T11:23:08.836Z",
+      "asOf": "2026-11-28T19:34:32.610Z",
       "url": "https://www.uipath.com"
     },
     {
       "symbol": "APP",
       "name": "Applovin Corporation Class A Common Stock",
       "marketCapUsd": 132267082766.28,
-      "asOf": "2026-11-28T11:23:23.915Z",
+      "asOf": "2026-11-28T19:34:47.835Z",
       "url": "https://www.applovin.com"
     },
     {
       "symbol": "CRM",
       "name": "Salesforce, Inc.",
       "marketCapUsd": 163126830000,
-      "asOf": "2026-11-28T11:23:39.018Z",
+      "asOf": "2026-11-28T19:35:02.985Z",
       "url": "https://www.salesforce.com"
     },
     {
       "symbol": "NOW",
       "name": "SERVICENOW, INC.",
       "marketCapUsd": 96318697600,
-      "asOf": "2026-11-28T11:23:54.098Z",
+      "asOf": "2026-11-28T19:35:18.186Z",
       "url": "https://www.servicenow.com"
     },
     {
       "symbol": "ADBE",
       "name": "Adobe Inc.",
       "marketCapUsd": 91380268000,
-      "asOf": "2026-11-28T11:24:09.161Z",
+      "asOf": "2026-11-28T19:35:33.327Z",
       "url": "https://www.adobe.com"
     },
     {
       "symbol": "SNOW",
       "name": "Snowflake Inc.",
       "marketCapUsd": 97475112000,
-      "asOf": "2026-11-28T11:24:24.245Z",
+      "asOf": "2026-11-28T19:35:48.515Z",
       "url": "https://www.snowflake.com"
     },
     {
       "symbol": "SAP",
       "name": "SAP SE",
       "marketCapUsd": 246595734166.80002,
-      "asOf": "2026-11-28T11:24:39.371Z",
+      "asOf": "2026-11-28T19:36:03.675Z",
       "url": "https://www.sap.com"
     },
     {
       "symbol": "IBM",
       "name": "International Business Machines Corporation",
       "marketCapUsd": 234465569304.40002,
-      "asOf": "2026-11-28T11:24:54.470Z",
+      "asOf": "2026-11-28T19:36:18.860Z",
       "url": "https://www.ibm.com"
     },
     {
       "symbol": "MDB",
       "name": "MongoDB, Inc. Class A",
       "marketCapUsd": 25787695880.920002,
-      "asOf": "2026-11-28T11:25:09.573Z",
+      "asOf": "2026-11-28T19:36:34.040Z",
       "url": "https://www.mongodb.com"
     },
     {
       "symbol": "WDAY",
       "name": "Workday, Inc. Class A Common Stock",
       "marketCapUsd": 43299340000,
-      "asOf": "2026-11-28T11:25:24.666Z",
+      "asOf": "2026-11-28T19:36:49.188Z",
       "url": "https://www.workday.com"
     },
     {
       "symbol": "CRWD",
       "name": "CrowdStrike Holdings, Inc. Class A Common Stock",
       "marketCapUsd": 223845564361.19998,
-      "asOf": "2026-11-28T11:25:39.752Z",
+      "asOf": "2026-11-28T19:37:04.370Z",
       "url": "https://www.crowdstrike.com"
     },
     {
       "symbol": "PANW",
       "name": "Palo Alto Networks, Inc. Common Stock",
       "marketCapUsd": 301109960000,
-      "asOf": "2026-11-28T11:25:54.842Z",
+      "asOf": "2026-11-28T19:37:19.577Z",
       "url": "https://www.paloaltonetworks.com"
     },
     {
       "symbol": "DDOG",
       "name": "Datadog, Inc. Class A Common Stock",
       "marketCapUsd": 59842801833.75,
-      "asOf": "2026-11-28T11:26:09.939Z",
+      "asOf": "2026-11-28T19:37:34.746Z",
       "url": "https://www.datadog.com"
     },
     {
       "symbol": "BABA",
       "name": "Alibaba Group Holding Limited American Depositary Shares, each represents eight Ordinary Shares",
       "marketCapUsd": 223100966129.52002,
-      "asOf": "2026-11-28T11:26:25.036Z",
+      "asOf": "2026-11-28T19:37:49.898Z",
       "url": "https://www.alibabagroup.com"
     },
     {
       "symbol": "BIDU",
       "name": "Baidu, Inc.",
       "marketCapUsd": 21591077759.23,
-      "asOf": "2026-11-28T11:26:40.140Z",
+      "asOf": "2026-11-28T19:38:05.050Z",
       "url": "https://ir.baidu.com"
     },
     {
       "symbol": "VRT",
       "name": "Vertiv Holdings Co Class A Common Stock",
       "marketCapUsd": 68814147836.91,
-      "asOf": "2026-11-28T11:26:55.242Z",
+      "asOf": "2026-11-28T19:38:20.238Z",
       "url": "https://www.vertiv.com"
     },
     {
       "symbol": "DELL",
       "name": "Dell Technologies Inc.",
       "marketCapUsd": 201527209240,
-      "asOf": "2026-11-28T11:27:10.340Z",
+      "asOf": "2026-11-28T19:38:35.424Z",
       "url": "https://www.dell.com"
     },
     {
       "symbol": "HPE",
       "name": "Hewlett Packard Enterprise Company",
       "marketCapUsd": 56272160000,
-      "asOf": "2026-11-28T11:27:25.401Z",
+      "asOf": "2026-11-28T19:38:50.572Z",
       "url": "https://www.hpe.com"
     },
     {
       "symbol": "ANET",
       "name": "Arista Networks",
       "marketCapUsd": 220754289994.55,
-      "asOf": "2026-11-28T11:27:40.500Z",
+      "asOf": "2026-11-28T19:39:05.733Z",
       "url": "https://www.arista.com"
     },
     {
       "symbol": "CRDO",
       "name": "Credo Technology Group Holding Ltd Ordinary Shares",
       "marketCapUsd": 21721603163.26,
-      "asOf": "2026-11-28T11:27:55.624Z",
+      "asOf": "2026-11-28T19:39:20.895Z",
       "url": "https://www.credosemi.com"
     },
     {
       "symbol": "ALAB",
       "name": "Astera Labs, Inc. Common Stock",
       "marketCapUsd": 36151924393,
-      "asOf": "2026-11-28T11:28:10.706Z",
+      "asOf": "2026-11-28T19:39:36.046Z",
       "url": "https://www.asteralabs.com"
     },
     {
       "symbol": "LRCX",
       "name": "Lam Research Corp",
       "marketCapUsd": 240702759990,
-      "asOf": "2026-11-28T11:28:25.789Z",
+      "asOf": "2026-11-28T19:39:51.244Z",
       "url": "https://www.lamresearch.com"
     },
     {
       "symbol": "KLAC",
       "name": "KLA Corporation Common Stock",
       "marketCapUsd": 183535288594.1,
-      "asOf": "2026-11-28T11:28:40.873Z",
+      "asOf": "2026-11-28T19:40:06.406Z",
       "url": "https://www.kla.com"
     },
     {
       "symbol": "AMAT",
       "name": "Applied Materials Inc",
       "marketCapUsd": 255570120543.72,
-      "asOf": "2026-11-28T11:28:55.962Z",
+      "asOf": "2026-11-28T19:40:21.611Z",
       "url": "https://www.appliedmaterials.com"
     },
     {
       "symbol": "TER",
       "name": "Teradyne, Inc. Common Stock",
       "marketCapUsd": 34809574482.96,
-      "asOf": "2026-11-28T11:29:11.039Z",
+      "asOf": "2026-11-28T19:40:36.766Z",
       "url": "https://www.teradyne.com"
     }
   ],
