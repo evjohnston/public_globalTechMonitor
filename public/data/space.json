@@ -1,6 +1,6 @@
 {
   "technology": "space",
-  "generatedAt": "2026-11-28T20:10:07.087Z",
+  "generatedAt": "2026-11-29T02:36:02.299Z",
   "entries": [
     {
       "id": "seed-falcon9-first-landing-2015",
@@ -1535,12 +1535,6 @@
       "url": "https://doi.org/10.3390/act15090464",
       "countryEvidence": "institution country codes [DE, DE] → DE",
       "citations": 0,
-      "abstract": "Abstract In the contemporary landscape of spacecraft engineering, reaction wheels, control moment gyros, and momentum wheels are standard tools for precise attitude control, functioning by exchanging angular momentum through the rotation…",
-      "authors": [
-        "Huu Quan Vu",
-        "Enrico Stoll"
-      ],
-      "venue": "Actuators",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "technische universität berlin",
       "relevanceScore": 0.6
@@ -1557,13 +1551,6 @@
       "url": "https://doi.org/10.3847/2041-8213/ae9551",
       "countryEvidence": "institution country codes [SK, SK, US, SK] → SK",
       "citations": 0,
-      "abstract": "Abstract ReflectOrbital is planning to launch an 18 × 18 m mirror in space at a ∼600 km altitude to illuminate a 2.5 km radius circular patch on Earth. The pilot satellite, called EARENDIL-1, is a pathfinder for a constellation of ∼50,000…",
-      "authors": [
-        "Miroslav Kocifaj",
-        "Gaspar Bakos",
-        "František Kundracík"
-      ],
-      "venue": "The Astrophysical Journal Letters",
       "collaboratingCountries": [
         "SK",
         "US"
@@ -1584,12 +1571,6 @@
       "url": "https://doi.org/10.3390/sym18091466",
       "countryEvidence": "institution country codes [TR, TR] → TR",
       "citations": 0,
-      "abstract": "Spacecraft radiation assessment requires expert interpretation of continuous environment-model outputs. We present a reflection-equivariant Mamdani fuzzy system for relative triage of modelled total ionising dose (TID) and solar-proton…",
-      "authors": [
-        "Dogan Sengul",
-        "Oğuzhan Kabataş"
-      ],
-      "venue": "Symmetry",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "i stanbul sabahattin zaim üniversitesi",
       "relevanceScore": 0.6
@@ -1606,16 +1587,6 @@
       "url": "https://doi.org/10.1177/10711813261485164",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US] → US",
       "citations": 0,
-      "abstract": "Methods to evaluate the potential benefits and risks of human-AI systems in high-risk domains remain an acknowledged research gap. Joint Activity Testing (JAT) has shown considerable promise to reveal these benefits and risks. However,…",
-      "authors": [
-        "Deborah Asabere",
-        "Dane A. Morey",
-        "Allen W. Dukes",
-        "Julianna Hrebenach",
-        "Akhil Modali",
-        "Raymond N. Kramer"
-      ],
-      "venue": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "the ohio state university",
       "relevanceScore": 0.6
@@ -1632,16 +1603,6 @@
       "url": "https://doi.org/10.1088/3050-2454/aea09c",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Performance dispersion analysis of integrated internal-external ballistics for solid divert control motors under multi-source uncertainty, Li, Shuaiwei, Wu, Zeping, Jia, Junkai, Tian, Lei, Wang, Tianci, Zhang, Jie",
-      "authors": [
-        "Shuaiwei Li",
-        "Zeping Wu",
-        "Junkai Jia",
-        "Lei Tian",
-        "Tianci Wang",
-        "Jie Zhang"
-      ],
-      "venue": "Journal of Reliability Science and Engineering",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "national university of defense technology",
       "relevanceScore": 0.6
@@ -1658,15 +1619,6 @@
       "url": "https://doi.org/10.1016/j.engappai.2026.116068",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Wei Wang",
-        "Siyi Bai",
-        "Wei Zhang",
-        "Chao Fang",
-        "Hongzhang Fu",
-        "Jianyu Xu"
-      ],
-      "venue": "Engineering Applications of Artificial Intelligence",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "xi an jiaotong university",
       "relevanceScore": 0.6
@@ -1683,16 +1635,6 @@
       "url": "https://doi.org/10.1093/mnras/stag1618",
       "countryEvidence": "institution country codes [BR, BR, BR, BR, BR, BR, BR, BR, BR, BR] → BR",
       "citations": 0,
-      "abstract": "ABSTRACT Light-curve observations of two main-belt asteroids, (1967) Menzel and (20325) Julianoey, were carried out at OASI and BMO between 2016 and 2021. Menzel was observed from August to November 2018, while Julianoey was observed from…",
-      "authors": [
-        "Filipe Monteiro",
-        "Julian Oey",
-        "Plícida Arcoverde",
-        "Weslley Pereira",
-        "Marçal Evangelista-Santana",
-        "Eduardo Rondón"
-      ],
-      "venue": "Monthly Notices of the Royal Astronomical Society",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "national observatory",
       "relevanceScore": 0.6
@@ -1709,13 +1651,6 @@
       "url": "https://doi.org/10.1007/s10973-026-16125-8",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Haoqiang Sheng",
-        "Xiaobin Huang",
-        "Wenbin Hu",
-        "Shiyu Xu"
-      ],
-      "venue": "Journal of Thermal Analysis and Calorimetry",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "shanghai jiao tong university",
       "relevanceScore": 0.6
@@ -1732,10 +1667,6 @@
       "url": "https://doi.org/10.1007/s42247-026-01518-0",
       "countryEvidence": "inferred from raw affiliation text \"Department of Aerospace Engineering, School of Engineering & Computing, Dev Bhoomi Uttarakhand University, Dehradun, Uttarakhand, 248007, India\" → IN",
       "citations": 0,
-      "authors": [
-        "Manish Naagar"
-      ],
-      "venue": "Emergent Materials",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "department of aerospace engineering",
       "relevanceScore": 0.6
@@ -1752,13 +1683,6 @@
       "url": "https://doi.org/10.3390/jmse14171601",
       "countryEvidence": "institution country codes [CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Aiming at the vulnerability of nodes within collaborative task execution links and the slow response of link reconfiguration under limited communication conditions and sudden equipment failure scenarios at sea, and noting that existing…",
-      "authors": [
-        "Zixiang Lin",
-        "Bing Fu",
-        "Yuxuan Gao"
-      ],
-      "venue": "Journal of Marine Science and Engineering",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "naval university of engineering",
       "relevanceScore": 0.6
@@ -1775,12 +1699,6 @@
       "url": "https://doi.org/10.2514/1.a36318",
       "countryEvidence": "institution country codes [CA, CA] → CA",
       "citations": 0,
-      "abstract": "Covers advancements in spacecraft and tactical and strategic missile systems, including subsystem design and application, mission design and analysis, materials and structures, developments in space sciences, space processing and…",
-      "authors": [
-        "Courtney Savytska",
-        "Steve Ulrich"
-      ],
-      "venue": "Journal of Spacecraft and Rockets",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "carleton university",
       "relevanceScore": 0.6
@@ -1797,15 +1715,6 @@
       "url": "https://doi.org/10.1007/s12567-026-00766-4",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Qingshan Luo",
-        "Ying Cao",
-        "Jiahao Ji",
-        "Yadi Song",
-        "Yurui Xu",
-        "Tao Yang"
-      ],
-      "venue": "CEAS Space Journal",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "institute of disaster prevention",
       "relevanceScore": 0.6
@@ -1822,15 +1731,6 @@
       "url": "https://doi.org/10.1016/j.engappai.2026.116098",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Liangliang Li",
-        "Peng Wang",
-        "Hao Wang",
-        "Yu Zhang",
-        "Haixia Fan",
-        "Yicheng Zhou"
-      ],
-      "venue": "Engineering Applications of Artificial Intelligence",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "xi an technological university",
       "relevanceScore": 0.6
@@ -1847,16 +1747,6 @@
       "url": "https://doi.org/10.3847/1538-4357/ae9150",
       "countryEvidence": "institution country codes [HK, HK, HK, HK, HK, HK] → HK",
       "citations": 0,
-      "abstract": "Abstract Enceladus is a key source of plasma and neutrals in Saturn’s magnetosphere through its active south polar plume, which drives complex dust–plasma interactions and modifies the local environment. In this paper, we investigate…",
-      "authors": [
-        "Fiona Wai Chung Law",
-        "Dingnuo Wang",
-        "Yin Ching Law",
-        "Zhonghua Yao",
-        "Shangchun Teng",
-        "Binzheng Zhang"
-      ],
-      "venue": "The Astrophysical Journal",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "university of hong kong",
       "relevanceScore": 0.6
@@ -1873,13 +1763,6 @@
       "url": "https://doi.org/10.1016/j.csite.2026.108471",
       "countryEvidence": "institution country codes [KR, KR, KR] → KR",
       "citations": 0,
-      "abstract": "The transient variation of fuel injection rate is a critical factor affecting mixture formation and combustion phase as well as the energy supply rate in direct-injection engines. Despite its great importance, transient injection rates of…",
-      "authors": [
-        "Seoksu Moon",
-        "Gyuhan Bae",
-        "Jaehyun Lee"
-      ],
-      "venue": "Case Studies in Thermal Engineering",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "inha university",
       "relevanceScore": 0.6
@@ -1917,16 +1800,6 @@
       "url": "https://doi.org/10.3390/aerospace13090793",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Accurate satellite component segmentation plays a fundamental role in numerous on-orbit perception tasks, including spacecraft pose estimation, autonomous robotic servicing, and space situational awareness. However, existing segmentation…",
-      "authors": [
-        "Rui Hong",
-        "Chaoqiang Zhai",
-        "Lingdang Chen",
-        "Haoyu Hu",
-        "Han Chang Pan",
-        "Qian Wang"
-      ],
-      "venue": "Aerospace",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "xi an university of posts and telecommunications",
       "relevanceScore": 0.6
@@ -1943,16 +1816,6 @@
       "url": "https://doi.org/10.3390/aerospace13090790",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "This paper presents a G-Agent, a large language model (LLM)-driven multi-agent framework that automates the optimization workflow for an axisymmetric cavity-based scramjet combustor. The framework integrates a supersonic compressible…",
-      "authors": [
-        "Yuchen Fang",
-        "Dapeng Xiong",
-        "Guoyan Zhao",
-        "Yixin Yang",
-        "Hongbo Wang",
-        "Mingbo Sun"
-      ],
-      "venue": "Aerospace",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "national university of defense technology",
       "relevanceScore": 0.6
@@ -1969,14 +1832,6 @@
       "url": "https://doi.org/10.30574/gjeta.2026.28.2.0230",
       "countryEvidence": "institution country codes [NG, NG, NG] → NG",
       "citations": 0,
-      "abstract": "Specific impulse (Isp) is the principal figure of merit used to evaluate the performance of a solid rocket motor, and it is governed almost entirely by the chemical composition of the propellant grain. This paper presents a complete…",
-      "authors": [
-        "Nwisu Blessing Nnenna",
-        "Alli Adebayo Matthew",
-        "Hassan yunusa Ibrahim",
-        "AYINDE BABATUNDE ATANDA"
-      ],
-      "venue": "Global Journal of Engineering and Technology Advances",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "national space research and development agency",
       "relevanceScore": 0.6
@@ -1993,16 +1848,6 @@
       "url": "https://doi.org/10.21474/ijar01/24009",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "Astrotourism, as a specialised segment within interest-based tourism, offers a unique synergy between scientific exploration, cultural heritage, and sustainable tourism. This study critically examines the development of astrotourism in…",
-      "authors": [
-        "Roziah Sidik Mat Sidek",
-        "Siti Nur Adilah Awang",
-        "Mohd Hafiz Safiai",
-        "Mohd Hafiz Hanafiah‬",
-        "Ermy Azziaty Rozali",
-        "Fariza Md Sham"
-      ],
-      "venue": "International Journal of Advanced Research",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "relevanceScore": 0.6
     },
@@ -2018,12 +1863,6 @@
       "url": "https://doi.org/10.3390/aerospace13090792",
       "countryEvidence": "institution country codes [CA, CA] → CA",
       "citations": 0,
-      "abstract": "This review surveys control methods for stabilizing the coupled translational–rotational relative motion of a chaser spacecraft during rendezvous and proximity operations. Rendezvous and proximity operations campaigns comprise multiple…",
-      "authors": [
-        "Mostafa Shahrezaei",
-        "Zheng Hong Zhu"
-      ],
-      "venue": "Aerospace",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "york university",
       "relevanceScore": 0.6
@@ -2040,12 +1879,6 @@
       "url": "https://doi.org/10.66376/criterion.v17.n4.60",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "The fine distinction between curiosity and fanaticism holds much power in space exploration.The genre of Science Fiction has always accommodated exciting tales set in/of space, be it exploration, conquest, war or first-contact…",
-      "authors": [
-        "Puja. J",
-        "G. Parvathy"
-      ],
-      "venue": "The Criterion An International Journal in English",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "relevanceScore": 0.6
     },
@@ -2061,12 +1894,6 @@
       "url": "https://doi.org/10.47191/ijsshr/v9-i8-73",
       "countryEvidence": "institution country codes [ID, ID] → ID",
       "citations": 0,
-      "abstract": "Indonesia’s strategic geographical position between the Indian and Pacific Oceans places its airspace within an important geopolitical environment, particularly amid increasing strategic competition in the Indo-Pacific region. As a…",
-      "authors": [
-        "Adi Tri Prastyo",
-        "Joko Setiyono"
-      ],
-      "venue": "International Journal of Social Science and Human Research",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "diponegoro university",
       "relevanceScore": 0.6
@@ -14963,7 +14790,6 @@
       "url": "https://europeanspaceflight.com/ses-awards-ohb-e1-billion-for-iris2-meo-satellites/",
       "publisher": "European Spaceflight",
       "countryEvidence": "no location match (auto-classified from European Spaceflight RSS, unverified)",
-      "abstract": "European satellite operator SES has awarded OHB a contract worth almost €1 billion to develop and build satellite platforms for the medium Earth orbit component of Europe’s €15.6 billion IRIS2 secure communications constellation. OHB…",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "relevanceScore": 0.75
     },
@@ -26150,7 +25976,6 @@
       "org": "Global Solutions Worldwide LLC",
       "date": "2026-08-31",
       "url": "https://sam.gov/workspace/contract/opp/6cfc6bba9a964aa799f15ad91e8e0f9d/view",
-      "venue": "AGRICULTURE, DEPARTMENT OF.ANIMAL AND PLANT HEALTH INSPECTION SERVICE.MRPBS MINNEAPOLIS MN",
       "countryEvidence": "US federal solicitation (SAM.gov)",
       "ingestedAt": "2026-09-04T03:03:11.324Z",
       "orgId": "global solutions worldwide",
@@ -27465,15 +27290,6 @@
       "url": "https://doi.org/10.1016/j.cej.2026.181400",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Zhaodong Tang",
-        "Huailong Zhang",
-        "Chengchuang Li",
-        "Xingliang Wu",
-        "Deqi Wang",
-        "Caijin Lei"
-      ],
-      "venue": "Chemical Engineering Journal",
       "ingestedAt": "2026-09-04T17:01:59.439Z",
       "orgId": "nanjing university of science and technology",
       "relevanceScore": 0.6
@@ -29942,13 +29758,6 @@
       "url": "https://doi.org/10.1016/j.physletb.2026.140905",
       "countryEvidence": "institution country codes [FR, FR, FR, CA, FR, FR, FR] → FR",
       "citations": 0,
-      "abstract": "We geometrically determine the BRST symmetry of a three-dimensional extended BMS field theory defined at the null boundary of asymptotically flat four-dimensional spaces. We then discuss its ghost number zero and one cocycles,…",
-      "authors": [
-        "Laurent Baulieu",
-        "Luca Ciambelli",
-        "Tom Wetzstein"
-      ],
-      "venue": "Physics Letters B",
       "collaboratingCountries": [
         "CA",
         "FR"
@@ -30909,14 +30718,6 @@
       "url": "https://doi.org/10.1016/j.ast.2026.113675",
       "countryEvidence": "institution country codes [IT, IT, IT, IT] → IT",
       "citations": 0,
-      "abstract": "An Euler-Lagrange methodology under Unsteady Reynolds-Averaged Navier-Stokes closure is proposed for cold-flow atomization in gas-liquid pintle injectors with discrete circular orifices. No interface-resolving treatment of the primary…",
-      "authors": [
-        "Leonardo Stumpo",
-        "Andrea Ferrero",
-        "Filippo Masseni",
-        "Dario G. Pastrone"
-      ],
-      "venue": "Aerospace Science and Technology",
       "ingestedAt": "2026-09-07T19:46:02.851Z",
       "orgId": "politecnico di torino",
       "relevanceScore": 0.6
@@ -31672,14 +31473,6 @@
       "url": "https://doi.org/10.5762/kais.2026.27.8.425",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "HYEMIN PARK",
-        "Yunsang Kim",
-        "Yunhui Lee",
-        "Nohseok Park",
-        "Wonhwa Jeong"
-      ],
-      "venue": "Journal of the Korea Academia-Industrial cooperation Society",
       "ingestedAt": "2026-09-08T14:00:22.931Z",
       "relevanceScore": 0.6
     },
@@ -31695,11 +31488,6 @@
       "url": "https://doi.org/10.5762/kais.2026.27.8.604",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Bo-Hyun Shim",
-        "Woo-Hyuk Jang"
-      ],
-      "venue": "Journal of the Korea Academia-Industrial cooperation Society",
       "ingestedAt": "2026-09-08T14:00:22.931Z",
       "relevanceScore": 0.6
     },
@@ -31715,12 +31503,6 @@
       "url": "https://doi.org/10.14429/dsj.21822",
       "countryEvidence": "institution country codes [IN, IN] → IN",
       "citations": 0,
-      "abstract": "India’s aerospace and defence industry is at a decisive turning point, with Defence Research &Development(R&D) emerging as the key driver of transformation. While the sector has historically relied on imports, it is now increasingly…",
-      "authors": [
-        "Sunil Kumar Sharma",
-        "Gopal Bhushan"
-      ],
-      "venue": "Defence Science Journal",
       "ingestedAt": "2026-09-08T14:00:22.931Z",
       "orgId": "amity university",
       "relevanceScore": 0.6
@@ -31737,11 +31519,6 @@
       "url": "https://doi.org/10.5762/kais.2026.27.8.240",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Youngsam Yoon",
-        "Yang-Chan Cho"
-      ],
-      "venue": "Journal of the Korea Academia-Industrial cooperation Society",
       "ingestedAt": "2026-09-08T14:00:22.931Z",
       "relevanceScore": 0.6
     },
@@ -31757,12 +31534,6 @@
       "url": "https://doi.org/10.59384/uirtus.aug2026.n71",
       "countryEvidence": "institution country codes [TD, TD] → TD",
       "citations": 0,
-      "abstract": "From mythological cosmogonies to technological astrophysics, and from geocentrism to heliocentrism, the aim of cosmology is to understand the universe’s origin, structure, evolution, and destiny. This article proceeds from the hypothesis…",
-      "authors": [
-        "Alndingangar Dimngar",
-        "Ousmane Mahamat Maldou"
-      ],
-      "venue": "Uirtus",
       "ingestedAt": "2026-09-08T14:00:22.931Z",
       "orgId": "université de moundou",
       "relevanceScore": 0.6
@@ -31779,11 +31550,6 @@
       "url": "https://doi.org/10.5762/kais.2026.27.8.296",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Dae-Ro Choi",
-        "Seung-Hyeon Hwang"
-      ],
-      "venue": "Journal of the Korea Academia-Industrial cooperation Society",
       "ingestedAt": "2026-09-08T14:00:22.931Z",
       "relevanceScore": 0.6
     },
@@ -32713,13 +32479,6 @@
       "url": "https://doi.org/10.6108/kspe.2026.30.4.054",
       "countryEvidence": "institution country codes [KR, KR, KR] → KR",
       "citations": 0,
-      "abstract": "Applying propellant densification can increase the amount of propellant loaded into a launch vehicle's tank, thereby enhancing its performance.This study designed and constructed a depressurization system using a vacuum pump to densify…",
-      "authors": [
-        "Janghwan Lee",
-        "Yongwook Kim",
-        "Youngsung Ko"
-      ],
-      "venue": "Journal of the Korean Society of Propulsion Engineers",
       "ingestedAt": "2026-09-09T19:04:19.285Z",
       "orgId": "chungnam national university",
       "relevanceScore": 0.6
@@ -32736,14 +32495,6 @@
       "url": "https://doi.org/10.6108/kspe.2026.30.4.023",
       "countryEvidence": "institution country codes [KR, KR, KR, KR] → KR",
       "citations": 0,
-      "abstract": "This study experimentally investigated the internal flow and injector-outlet behavior of heated kerosene using a fuel-heating system that simulated a scramjet regenerative-cooling environment.Under single-phase flow conditions,…",
-      "authors": [
-        "Si Hyung Lee",
-        "Geon Wook Yim",
-        "Hyoung Jin Lee",
-        "Hojin Choi"
-      ],
-      "venue": "Journal of the Korean Society of Propulsion Engineers",
       "ingestedAt": "2026-09-09T19:04:19.285Z",
       "orgId": "inha university",
       "relevanceScore": 0.6
@@ -32760,16 +32511,6 @@
       "url": "https://doi.org/10.6108/kspe.2026.30.4.073",
       "countryEvidence": "institution country codes [KR, KR, KR, KR, KR] → KR",
       "citations": 0,
-      "abstract": "This study experimentally investigated the combustion characteristics of paraffin solid fuel with a helical port for application to a non-premixed gas generator in a ducted rocket under various oxidizer mass flux conditions.The helical…",
-      "authors": [
-        "Seungbin Baek",
-        "Suhan Ko",
-        "Seunghyun Kim",
-        "Yunho Kim",
-        "Hasang Jeon",
-        "Heejang Moon"
-      ],
-      "venue": "Journal of the Korean Society of Propulsion Engineers",
       "ingestedAt": "2026-09-09T19:04:19.285Z",
       "orgId": "korea aerospace university",
       "relevanceScore": 0.6
@@ -35992,15 +35733,6 @@
       "url": "https://doi.org/10.1016/j.ast.2026.113696",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Heng Jing",
-        "Zhenjiang Du",
-        "Hailian Zhang",
-        "Binyu Zhu",
-        "Hua Wang",
-        "Haiyang Li"
-      ],
-      "venue": "Aerospace Science and Technology",
       "ingestedAt": "2026-09-13T18:37:52.309Z",
       "orgId": "national university of defense technology",
       "relevanceScore": 0.6
@@ -39054,12 +38786,6 @@
       "url": "https://doi.org/10.36669/ip.2026.84.6",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "상업적 우주활동이 확대되면서 우주물체상 표장 사용을 상표법상 어느 범위에서 국내행위로 볼 것인지가 문제 된다. 상표권은 속지주의를전제로 하나 외기권은 어느 국가의 영토도 아니어서, 사용의 장소와신용이 형성되는 시장, 침해행위지를 확정하는 일이 지상에서만큼 자명하지 않다. 본고는 대한민국 상표법이 보호국법으로 적용되는 경우그 공간적 적용범위를 검토한다. 사용의 모습은 거래가 형성되는 시장과 주된 급부의 장소에 따라 세 유형으로…",
-      "authors": [
-        "성균관대학교 법학연구원 연구교수",
-        "Hong Kee Lee"
-      ],
-      "venue": "산업재산권",
       "ingestedAt": "2026-09-18T08:38:26.791Z",
       "relevanceScore": 0.6
     },
@@ -46367,11 +46093,6 @@
       "url": "https://doi.org/10.29013/esr-26-7.8-19-24",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "As humanity extends its reach beyond Earth, the growing cost of space exploration has prompted an important question: is space exploration a necessity or an indulgence?This paper defines a necessity as an investment whose long-term…",
-      "authors": [
-        "Jason Wang"
-      ],
-      "venue": "European Science Review",
       "ingestedAt": "2026-09-24T15:09:41.406Z",
       "orgId": "piedmont hills high school",
       "relevanceScore": 0.6
@@ -68051,7 +67772,6 @@
       "url": "https://worldwide.espacenet.com/patent/search?q=DE202025102996",
       "countryEvidence": "EPO filing country DE",
       "classification": "B64G1/002, B64G1/641, B64G1/6457, B64G1/66",
-      "abstract": "Verschlussklappe (10) für eine Satellitenauswurfeinheit (100), umfassend zumindest einen Anschlag (103) und einen axial beweglichen Bolzen (15), der in einer Verriegelungsstellung ein Verschwenken der Verschlussklappe (10) durch Eingriff…",
       "ingestedAt": "2026-10-11T17:53:42.489Z",
       "orgId": "exolaunch gmbh",
       "relevanceScore": 0.85
@@ -114164,6 +113884,78 @@
       "fundingUsd": 0,
       "totalEntries": 5285,
       "windowCap": 600
+    },
+    {
+      "date": "2026-11-29",
+      "counts": {
+        "CN": 176,
+        "ID": 7,
+        "AU": 5,
+        "DZ": 3,
+        "IN": 26,
+        "MY": 3,
+        "GB": 20,
+        "IT": 19,
+        "DE": 10,
+        "KZ": 4,
+        "US": 64,
+        "RU": 17,
+        "CA": 4,
+        "BR": 13,
+        "HK": 1,
+        "TR": 6,
+        "NO": 1,
+        "HU": 4,
+        "NL": 6,
+        "MX": 2,
+        "KR": 22,
+        "CH": 3,
+        "SE": 2,
+        "JP": 8,
+        "FR": 6,
+        "AZ": 1,
+        "IR": 4,
+        "GR": 3,
+        "PK": 2,
+        "SA": 4,
+        "ZA": 1,
+        "NP": 1,
+        "BE": 7,
+        "ES": 13,
+        "VN": 4,
+        "UA": 12,
+        "PL": 3,
+        "NG": 5,
+        "SK": 2,
+        "AR": 1,
+        "FI": 3,
+        "AE": 3,
+        "RO": 1,
+        "MA": 1,
+        "EG": 2,
+        "SI": 1,
+        "SG": 1,
+        "TJ": 1,
+        "EC": 1,
+        "OM": 1,
+        "TW": 1,
+        "NZ": 2,
+        "MN": 1,
+        "PE": 1,
+        "UZ": 1,
+        "MZ": 1,
+        "MO": 1,
+        "TH": 1
+      },
+      "stageCounts": {
+        "innovation": 412,
+        "scaling": 17,
+        "adoption": 16,
+        "investment": 60
+      },
+      "fundingUsd": 0,
+      "totalEntries": 5285,
+      "windowCap": 600
     }
   ],
   "notes": [
@@ -114199,7 +113991,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-11-28T20:10:07.087Z",
+      "lastSuccessfulPull": "2026-11-29T02:36:02.299Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -114216,10 +114008,6 @@
       "lastRunOutcome": "not-attempted",
       "recentMisses": [
         {
-          "date": "2026-10-15",
-          "outcome": "not-attempted"
-        },
-        {
           "date": "2026-10-16",
           "outcome": "not-attempted"
         },
@@ -114394,12 +114182,16 @@
         {
           "date": "2026-11-28",
           "outcome": "not-attempted"
+        },
+        {
+          "date": "2026-11-29",
+          "outcome": "not-attempted"
         }
       ]
     },
     {
       "sourceName": "EPO Patents",
-      "lastSuccessfulPull": "2026-11-28T20:10:07.087Z",
+      "lastSuccessfulPull": "2026-11-29T02:36:02.299Z",
       "pollCadence": "every 3 hours (the same GitHub Actions run as every other automated source)",
       "structuralLag": "~18 months typical (patent office filing-to-publication lag)",
       "coverageGaps": "needs EPO_KEY/EPO_SECRET — skipped entirely (soft-fail) if unset",
@@ -114408,7 +114200,7 @@
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-11-28T20:10:07.087Z",
+      "lastSuccessfulPull": "2026-11-29T02:36:02.299Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -114417,7 +114209,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-11-28T20:10:07.087Z",
+      "lastSuccessfulPull": "2026-11-29T02:36:02.299Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -114426,7 +114218,7 @@
     },
     {
       "sourceName": "Federal research grants by program (USASpending)",
-      "lastSuccessfulPull": "2026-11-28T20:10:07.087Z",
+      "lastSuccessfulPull": "2026-11-29T02:36:02.299Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key; only configured for verticals where NSF's keyword search is measurably the wrong instrument",
       "structuralLag": "USASpending typically posts within days to weeks of award execution",
       "coverageGaps": "US federal assistance awards only, so the same US weighting NSF carries. Filtered by the funder's own CFDA program number rather than by keyword, which is why it is on-topic where NSF is not — but it is a top-100-by-award-size sample rather than a census, since the real result set is larger than one page. Only space is configured (NASA 43.012 Space Technology); NIH for biotechnology is the obvious next addition and is unbuilt.",
@@ -114443,10 +114235,6 @@
       "lastRunOutcome": "failed",
       "recentMisses": [
         {
-          "date": "2026-10-15",
-          "outcome": "failed"
-        },
-        {
           "date": "2026-10-16",
           "outcome": "failed"
         },
@@ -114621,12 +114409,16 @@
         {
           "date": "2026-11-28",
           "outcome": "failed"
+        },
+        {
+          "date": "2026-11-29",
+          "outcome": "failed"
         }
       ]
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-11-28T20:10:07.087Z",
+      "lastSuccessfulPull": "2026-11-29T02:36:02.299Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -114635,7 +114427,7 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-11-28T20:10:07.087Z",
+      "lastSuccessfulPull": "2026-11-29T02:36:02.299Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
@@ -114650,7 +114442,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-11-28T20:10:07.087Z",
+      "lastSuccessfulPull": "2026-11-29T02:36:02.299Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -114659,7 +114451,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-11-28T20:10:07.087Z",
+      "lastSuccessfulPull": "2026-11-29T02:36:02.299Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -114668,7 +114460,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-11-28T20:10:07.087Z",
+      "lastSuccessfulPull": "2026-11-29T02:36:02.299Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -114677,7 +114469,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-11-28T20:10:07.087Z",
+      "lastSuccessfulPull": "2026-11-29T02:36:02.299Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -114694,10 +114486,6 @@
       "lastRunOutcome": "not-attempted",
       "recentMisses": [
         {
-          "date": "2026-10-15",
-          "outcome": "not-attempted"
-        },
-        {
           "date": "2026-10-16",
           "outcome": "not-attempted"
         },
@@ -114872,12 +114660,16 @@
         {
           "date": "2026-11-28",
           "outcome": "not-attempted"
+        },
+        {
+          "date": "2026-11-29",
+          "outcome": "not-attempted"
         }
       ]
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-11-28T20:10:07.087Z",
+      "lastSuccessfulPull": "2026-11-29T02:36:02.299Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -114890,245 +114682,245 @@
       "symbol": "RKLB",
       "name": "Rocket Lab Corporation Common Stock",
       "marketCapUsd": 34240823755.2,
-      "asOf": "2026-11-28T20:01:01.131Z",
+      "asOf": "2026-11-29T02:26:50.875Z",
       "url": "https://www.rocketlabusa.com"
     },
     {
       "symbol": "LUNR",
       "name": "Intuitive Machines, Inc. Class A Common Stock",
       "marketCapUsd": 1773946070,
-      "asOf": "2026-11-28T20:01:16.359Z",
+      "asOf": "2026-11-29T02:27:06.077Z",
       "url": "https://www.intuitivemachines.com"
     },
     {
       "symbol": "RDW",
       "name": "Redwire Corporation",
       "marketCapUsd": 1608910201.8799999,
-      "asOf": "2026-11-28T20:01:31.511Z",
+      "asOf": "2026-11-29T02:27:21.281Z",
       "url": "https://www.rdw.com"
     },
     {
       "symbol": "SPCE",
       "name": "Virgin Galactic Holdings, Inc.",
       "marketCapUsd": 172917469.73999998,
-      "asOf": "2026-11-28T20:01:46.674Z",
+      "asOf": "2026-11-29T02:27:36.485Z",
       "url": "https://www.virgingalactic.com"
     },
     {
       "symbol": "MNTS",
       "name": "Momentus Inc. Class A Common Stock",
       "marketCapUsd": 55827090.31999999,
-      "asOf": "2026-11-28T20:02:01.892Z",
+      "asOf": "2026-11-29T02:27:51.692Z",
       "url": "https://www.momentus.space"
     },
     {
       "symbol": "VOYG",
       "name": "Voyager Technologies, Inc.",
       "marketCapUsd": 1205950636.7,
-      "asOf": "2026-11-28T20:02:17.103Z",
+      "asOf": "2026-11-29T02:28:06.894Z",
       "url": "https://www.voyagertechnologies.com"
     },
     {
       "symbol": "SIDU",
       "name": "Sidus Space, Inc. Class A Common Stock",
       "marketCapUsd": 108311098.82000001,
-      "asOf": "2026-11-28T20:02:32.312Z",
+      "asOf": "2026-11-29T02:28:22.094Z",
       "url": "https://www.sidusspace.com"
     },
     {
       "symbol": "ASTS",
       "name": "AST SpaceMobile, Inc. Class A Common Stock",
       "marketCapUsd": 8359742076.3,
-      "asOf": "2026-11-28T20:02:47.509Z",
+      "asOf": "2026-11-29T02:28:37.296Z",
       "url": "https://www.ast-science.com"
     },
     {
       "symbol": "PL",
       "name": "Planet Labs PBC",
       "marketCapUsd": 4075097476.7999997,
-      "asOf": "2026-11-28T20:03:02.712Z",
+      "asOf": "2026-11-29T02:28:52.502Z",
       "url": "https://www.planet.com"
     },
     {
       "symbol": "BKSY",
       "name": "BlackSky Technology Inc.",
       "marketCapUsd": 715169719.1999999,
-      "asOf": "2026-11-28T20:03:17.869Z",
+      "asOf": "2026-11-29T02:29:07.704Z",
       "url": "https://www.blacksky.com"
     },
     {
       "symbol": "SPIR",
       "name": "Spire Global, Inc.",
       "marketCapUsd": 306237484.8,
-      "asOf": "2026-11-28T20:03:33.016Z",
+      "asOf": "2026-11-29T02:29:22.904Z",
       "url": "https://www.spire.com"
     },
     {
       "symbol": "VSAT",
       "name": "Viasat Inc",
       "marketCapUsd": 8991646803.4,
-      "asOf": "2026-11-28T20:03:48.169Z",
+      "asOf": "2026-11-29T02:29:38.104Z",
       "url": "https://www.viasat.com"
     },
     {
       "symbol": "IRDM",
       "name": "Iridium Communications Inc.",
       "marketCapUsd": 4675906074.24,
-      "asOf": "2026-11-28T20:04:03.333Z",
+      "asOf": "2026-11-29T02:29:53.310Z",
       "url": "https://www.iridium.com"
     },
     {
       "symbol": "GSAT",
       "name": "Globalstar, Inc. Common Stock",
       "marketCapUsd": 11226332682.99,
-      "asOf": "2026-11-28T20:04:18.493Z",
+      "asOf": "2026-11-29T02:30:08.514Z",
       "url": "https://www.globalstar.com"
     },
     {
       "symbol": "TSAT",
       "name": "Telesat Corporation Class A Common Shares and Class B Variable Voting Shares",
       "marketCapUsd": 669584478.8,
-      "asOf": "2026-11-28T20:04:33.677Z",
+      "asOf": "2026-11-29T02:30:23.718Z",
       "url": "https://www.telesat.com"
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corp.",
       "marketCapUsd": 139961091283.2,
-      "asOf": "2026-11-28T20:04:48.851Z",
+      "asOf": "2026-11-29T02:30:38.918Z",
       "url": "https://www.lockheedmartin.com"
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman Corp.",
       "marketCapUsd": 79764948638.83,
-      "asOf": "2026-11-28T20:05:04.069Z",
+      "asOf": "2026-11-29T02:30:54.130Z",
       "url": "https://www.northropgrumman.com"
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
       "marketCapUsd": 267836959967.03998,
-      "asOf": "2026-11-28T20:05:19.249Z",
+      "asOf": "2026-11-29T02:31:09.332Z",
       "url": "https://www.rtx.com"
     },
     {
       "symbol": "BA",
       "name": "Boeing Company",
       "marketCapUsd": 132529327965.6,
-      "asOf": "2026-11-28T20:05:34.392Z",
+      "asOf": "2026-11-29T02:31:24.534Z",
       "url": "https://www.boeing.com"
     },
     {
       "symbol": "GD",
       "name": "General Dynamics Corporation",
       "marketCapUsd": 98188486902.24,
-      "asOf": "2026-11-28T20:05:49.562Z",
+      "asOf": "2026-11-29T02:31:39.725Z",
       "url": "https://www.gd.com"
     },
     {
       "symbol": "LHX",
       "name": "L3Harris Technologies, Inc.",
       "marketCapUsd": 49546153043.96999,
-      "asOf": "2026-11-28T20:06:04.753Z",
+      "asOf": "2026-11-29T02:31:54.933Z",
       "url": "https://www.l3harris.com"
     },
     {
       "symbol": "LDOS",
       "name": "Leidos Holdings, Inc.",
       "marketCapUsd": 16076461170.66,
-      "asOf": "2026-11-28T20:06:20.004Z",
+      "asOf": "2026-11-29T02:32:10.128Z",
       "url": "https://www.leidos.com"
     },
     {
       "symbol": "HII",
       "name": "Huntington Ingalls Industries, Inc.",
       "marketCapUsd": 11998357148.800001,
-      "asOf": "2026-11-28T20:06:35.159Z",
+      "asOf": "2026-11-29T02:32:25.329Z",
       "url": "https://www.hii.com"
     },
     {
       "symbol": "KTOS",
       "name": "Kratos Defense & Security Solutions, Inc.",
       "marketCapUsd": 5721631908.12,
-      "asOf": "2026-11-28T20:06:50.356Z",
+      "asOf": "2026-11-29T02:32:40.533Z",
       "url": "https://www.kratosdefense.com"
     },
     {
       "symbol": "AVAV",
       "name": "AeroVironment, Inc.",
       "marketCapUsd": 4867606837.56,
-      "asOf": "2026-11-28T20:07:05.594Z",
+      "asOf": "2026-11-29T02:32:55.736Z",
       "url": "https://www.avinc.com"
     },
     {
       "symbol": "TXT",
       "name": "Textron, Inc.",
       "marketCapUsd": 13912820275.269999,
-      "asOf": "2026-11-28T20:07:20.745Z",
+      "asOf": "2026-11-29T02:33:10.937Z",
       "url": "https://www.textron.com"
     },
     {
       "symbol": "ESLT",
       "name": "Elbit Systems Ltd",
       "marketCapUsd": 32132194905.2,
-      "asOf": "2026-11-28T20:07:35.895Z",
+      "asOf": "2026-11-29T02:33:26.137Z",
       "url": "https://www.elbitsystems.com"
     },
     {
       "symbol": "HEI",
       "name": "HEICO Corporation",
       "marketCapUsd": 47921416600.45,
-      "asOf": "2026-11-28T20:07:51.045Z",
+      "asOf": "2026-11-29T02:33:41.340Z",
       "url": "https://www.heico.com"
     },
     {
       "symbol": "TDG",
       "name": "TransDigm Group Incorporated",
       "marketCapUsd": 64160526047.52,
-      "asOf": "2026-11-28T20:08:06.211Z",
+      "asOf": "2026-11-29T02:33:56.548Z",
       "url": "https://www.transdigm.com"
     },
     {
       "symbol": "ATRO",
       "name": "Astronics Corp",
       "marketCapUsd": 2587602540,
-      "asOf": "2026-11-28T20:08:21.396Z",
+      "asOf": "2026-11-29T02:34:11.750Z",
       "url": "https://www.astronics.com"
     },
     {
       "symbol": "CW",
       "name": "Curtiss-Wright Corp.",
       "marketCapUsd": 16447656297,
-      "asOf": "2026-11-28T20:08:36.608Z",
+      "asOf": "2026-11-29T02:34:26.952Z",
       "url": "https://www.curtisswright.com"
     },
     {
       "symbol": "TDY",
       "name": "Teledyne Technologies Incorporated",
       "marketCapUsd": 29716967537.67,
-      "asOf": "2026-11-28T20:08:51.755Z",
+      "asOf": "2026-11-29T02:34:42.168Z",
       "url": "https://www.teledyne.com"
     },
     {
       "symbol": "BWXT",
       "name": "BWX Technologies, Inc.",
       "marketCapUsd": 10680749214.289999,
-      "asOf": "2026-11-28T20:09:06.953Z",
+      "asOf": "2026-11-29T02:34:57.370Z",
       "url": "https://www.bwxt.com"
     },
     {
       "symbol": "HWM",
       "name": "Howmet Aerospace Inc.",
       "marketCapUsd": 86455367130.9,
-      "asOf": "2026-11-28T20:09:22.138Z",
+      "asOf": "2026-11-29T02:35:12.561Z",
       "url": "https://www.howmet.com"
     },
     {
       "symbol": "TRMB",
       "name": "Trimble Inc. Common Stock",
       "marketCapUsd": 12787174595.78,
-      "asOf": "2026-11-28T20:09:37.300Z",
+      "asOf": "2026-11-29T02:35:27.765Z",
       "url": "https://www.trimble.com"
     }
   ],
