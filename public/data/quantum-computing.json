@@ -1,6 +1,6 @@
 {
   "technology": "quantum-computing",
-  "generatedAt": "2026-12-06T15:02:38.720Z",
+  "generatedAt": "2026-12-06T22:17:55.758Z",
   "entries": [
     {
       "id": "seed-ibm-roadmap-2025",
@@ -27948,7 +27948,7 @@
       "date": "2021-07-07",
       "url": "https://doi.org/10.1038/s41586-021-03585-1",
       "countryEvidence": "institution country codes [FR, FR, FR, FR, AT, AT, FR, FR, FR, FR, AT, FR, ES, FR, FR, FR, ES, FR, FR, FR, FR, FR, FR, FR, FR, DE, AT, FR, FR, FR, FR, AT, FR, FR, FR, FR] → FR",
-      "citations": 1002,
+      "citations": 1003,
       "collaboratingCountries": [
         "AT",
         "DE",
@@ -185253,7 +185253,7 @@
       "date": "2026-11-10",
       "url": "https://doi.org/10.68366/a4q86h84",
       "countryEvidence": "inferred from raw affiliation text \"Annals of the Chrysene Formalism San Francisco , California , USA\" → US",
-      "citations": 5,
+      "citations": 6,
       "abstract": "The endogenous source and the placed source are formulated as complementary finite quantum preparation models on a chemical-label space and a registry space of $l-1$ bits. A rank-one-jump Lindblad lift of an explicit fifteen-state…",
       "authors": [
         "Charles D. Schaper"
@@ -224750,6 +224750,351 @@
       "abstract": "QTREX Chooses Not to Grant a Leading Quantum Computing Company Preferential Rights to Acquire QTREX WBOC TV",
       "ingestedAt": "2026-12-06T15:02:38.720Z",
       "relevanceScore": 0.7
+    },
+    {
+      "id": "oa-W7243345281",
+      "stage": "innovation",
+      "country": "KR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Quantum-circuit representation of Pearl-style interventions",
+      "org": "Dankook University",
+      "date": "2026-12-05",
+      "url": "https://doi.org/10.1007/s44464-026-00062-4",
+      "countryEvidence": "institution country codes [KR] → KR",
+      "citations": 0,
+      "abstract": "Quantum circuits provide an executable substrate for representing probabilistic models, raising the question of how structural causal interventions can be expressed directly at the circuit level. We study this question for known binary…",
+      "authors": [
+        "Pilsung Kang"
+      ],
+      "venue": "Discover Quantum Science",
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "orgId": "dankook university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7243596896",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "The Read Channel of the Registry: Deriving the Contact Error from the Stacking Model, and the Limits of Physical Secrecy",
+      "org": "",
+      "date": "2026-12-05",
+      "url": "https://doi.org/10.68366/vydgqp18",
+      "countryEvidence": "no institution country on record",
+      "citations": 0,
+      "abstract": "Article 135 built a key from the face record of a chrysene stack and took the error of reading one contact as a free parameter. This paper derives that error from the stacking model of Article 133, and asks what the physics of the registry…",
+      "authors": [
+        "Charles Schaper"
+      ],
+      "venue": "Annals of the Chrysene Formalism",
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7243621206",
+      "stage": "innovation",
+      "country": "VN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Artifact-aware performance analysis of quantum compiler benchmarks across SDK versions and topologies",
+      "org": "Thai Nguyen University of Information and Communication Technology",
+      "date": "2026-12-05",
+      "url": "https://doi.org/10.1007/s11227-026-08988-3",
+      "countryEvidence": "institution country codes [VN] → VN",
+      "citations": 0,
+      "authors": [
+        "Vinh T. Nguyen"
+      ],
+      "venue": "The Journal of Supercomputing",
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "orgId": "thai nguyen university of information and communication technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7243863432",
+      "stage": "innovation",
+      "country": "AU",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Benchmarking hybrid quantum-classical convolutional neural networks for multiclass brain tumour MRI classification",
+      "org": "Monash University",
+      "date": "2026-12-05",
+      "url": "https://doi.org/10.1038/s41598-026-82918-4",
+      "countryEvidence": "institution country codes [AU, AU, AU] → AU",
+      "citations": 0,
+      "abstract": "Hybrid quantum-classical neural networks have shown promising results on simplified binary tasks, but their behaviour under more complex multiclass medical-image classification remains uncertain. Recent work reported improved performance…",
+      "authors": [
+        "Rashid Ansari",
+        "Vincent Lee",
+        "David Taniar"
+      ],
+      "venue": "Scientific Reports",
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "orgId": "monash university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7244264366",
+      "stage": "innovation",
+      "country": "SA",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Post-quantum secure and leakage-resilient access control for IoT outsourcing: a lattice-based approach",
+      "org": "King Faisal University",
+      "date": "2026-12-05",
+      "url": "https://doi.org/10.1038/s41598-026-82220-3",
+      "countryEvidence": "institution country codes [SA] → SA",
+      "citations": 0,
+      "abstract": "The swift expansion of the Internet of Things (IoT) in vital domains including healthcare, smart cities, and industrial automation necessitates the safeguarding of sensitive data from both conventional and prospective quantum threats. This…",
+      "authors": [
+        "Khaled Riad"
+      ],
+      "venue": "Scientific Reports",
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "orgId": "king faisal university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7244731956",
+      "stage": "innovation",
+      "country": "TW",
+      "provenance": "live",
+      "source": "paper",
+      "title": "A neural network framework for computing nearest separable approximations of bipartite quantum states",
+      "org": "National Tsing Hua University",
+      "date": "2026-12-05",
+      "url": "https://doi.org/10.1007/s11128-026-05427-3",
+      "countryEvidence": "institution country codes [TW, TW, TW, TW, TW] → TW",
+      "citations": 0,
+      "abstract": "This study presents a neural network (NN) framework for computing nearest separable approximations of complex-valued bipartite density matrices. For each target density matrix, the proposed method uses a real-valued vectorized…",
+      "authors": [
+        "Jen-Hao Chen",
+        "Cheng-Yu Fan",
+        "Shang-Ting Shie",
+        "Yen-Chang Chang",
+        "Chin-Lung Li"
+      ],
+      "venue": "Quantum Information Processing",
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "orgId": "national tsing hua university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7244794431",
+      "stage": "innovation",
+      "country": "IN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Trust-enhanced source-independent quantum random number generation with continuous per-block self-testing",
+      "org": "University of Delhi",
+      "date": "2026-12-05",
+      "url": "https://doi.org/10.1007/s11128-026-05388-7",
+      "countryEvidence": "institution country codes [IN, IN] → IN",
+      "citations": 0,
+      "authors": [
+        "Manish Kumar",
+        "Nikhil Kumar Rajput"
+      ],
+      "venue": "Quantum Information Processing",
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "orgId": "university of delhi",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7244669502",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "Strategic Integration of AI and Quantum Computing in FinTech: A Framework for Business Model Innovation",
+      "org": "",
+      "date": "2026-12-04",
+      "url": "https://doi.org/10.1142/s2705109926500124",
+      "countryEvidence": "no institution country on record",
+      "citations": 0,
+      "abstract": "Integration of Artificial Intelligence and Quantum Computing conveyed an innovative computational framework for digital business model innovation in FinTech. This paper deliberates the AI enabled Quantum Multi-Layered Strategic Framework…",
+      "authors": [
+        "Priyanshu Mishra",
+        "Sujit Kumar Dubey"
+      ],
+      "venue": "The Journal of FinTech",
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7243860634",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "Reservoir-memory control of nonclassical steady states in a driven Kerr resonator",
+      "org": "",
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.physb.2026.419759",
+      "countryEvidence": "no institution country on record",
+      "citations": 0,
+      "authors": [
+        "Batool H. Almasri",
+        "Emad K. Jaradat",
+        "Muhammad Noman",
+        "A.-B.A. Mohamed"
+      ],
+      "venue": "Physica B Condensed Matter",
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7244124323",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Design and analysis of a vertically quasi-static low-vibration-sensitivity optical ring cavity as a CQED platform",
+      "org": "Hefei University of Technology",
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.precisioneng.2026.11.019",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 0,
+      "authors": [
+        "Xiaojuan Mo",
+        "Sicheng Dai",
+        "Xian’an Dou",
+        "Enlong Wang"
+      ],
+      "venue": "Precision Engineering",
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "orgId": "hefei university of technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7244198037",
+      "stage": "innovation",
+      "country": "SA",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Resonant mixing and long-time recovery in a quantum memory with correlated noise",
+      "org": "Qassim University",
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.physa.2026.132309",
+      "countryEvidence": "institution country codes [SA, SA, SA, SA, SA, CN] → SA",
+      "citations": 0,
+      "authors": [
+        "Abaker A. Hassaballa",
+        "Habeeb Ibrahim",
+        "Muntasir Suhail",
+        "Manahil E.E. Mofdal",
+        "Safa Elshaikh Saad Ahmed",
+        "Muhammad Noman"
+      ],
+      "venue": "Physica A Statistical Mechanics and its Applications",
+      "collaboratingCountries": [
+        "CN",
+        "SA"
+      ],
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "orgId": "qassim university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7244556313",
+      "stage": "innovation",
+      "country": "IN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Machine-Checked Guarantees for AI-Designed Quantum Error Correction Circuits",
+      "org": "National Education Services",
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.62311/nesx/rp11dec-01122026",
+      "countryEvidence": "institution country codes [IN] → IN",
+      "citations": 0,
+      "abstract": "A learned circuit designer can optimize a syndrome-extraction schedule while overlooking a fault that makes the decoder apply an additional error. This study asks which guarantees an independent checker can establish for a proposed…",
+      "authors": [
+        "Murali Krishna Pasupuleti"
+      ],
+      "venue": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "orgId": "national education services",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7244651099",
+      "stage": "innovation",
+      "country": "IN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Identifiability of Quantum Noise Sources from Sparse Error Correction Records",
+      "org": "National Education Services",
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.62311/nesx/rp10dec-01122026",
+      "countryEvidence": "institution country codes [IN] → IN",
+      "citations": 0,
+      "abstract": "A quantum processor can record enough information to correct a logical error while retaining too little information to determine which physical mechanism produced the syndrome. This article asks which combinations of fault rates survive…",
+      "authors": [
+        "Murali Krishna Pasupuleti"
+      ],
+      "venue": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "orgId": "national education services",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7244742961",
+      "stage": "innovation",
+      "country": "SG",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Intuit: Explain Quantum Computing Concepts via AR-based Analogy",
+      "org": "Singapore Management University",
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.chii.2026.100004",
+      "countryEvidence": "institution country codes [SG, DE, HK, SG, US, SG, US, SG] → SG",
+      "citations": 0,
+      "abstract": "Quantum computing has the great potential to revolutionize traditional computing and provide exponential speedup for selected computational problems. It has attracted various stakeholders to learn and utilize quantum computing techniques.…",
+      "authors": [
+        "Manusha Karunathilaka",
+        "Shaolun Ruan",
+        "Lin-Ping Yuan",
+        "Jiannan Li",
+        "Zhiding Liang",
+        "A.M.K.B. Athapaththu"
+      ],
+      "venue": "Computer-Human Interaction and Intelligence",
+      "collaboratingCountries": [
+        "DE",
+        "HK",
+        "SG",
+        "US"
+      ],
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "orgId": "singapore management university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7243082944",
+      "stage": "innovation",
+      "country": "ID",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Lightweight Physical Layer Key Generation for V2V and V2I Communication over LoRa: A Hybrid Multibit Quantization with Correlation-based Algorithm",
+      "org": "Politeknik Elektronika Negeri Surabaya",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.62527/joiv.10.6.4480",
+      "countryEvidence": "institution country codes [ID, ID, ID, ID, ID] → ID",
+      "citations": 0,
+      "abstract": "The rapid growth of Vehicle-to-Infrastructure (V2I) and Vehicle-to-Vehicle (V2V) communications calls for simple yet strong key generation systems that can work in changing vehicle situations. Traditional cryptographic solutions, such as…",
+      "authors": [
+        "Mike Yuliana",
+        "Habib Hammam Kurniawan",
+        "Reni Soelistijorini",
+        "Nailul Muna",
+        "Weny Mistarika Rahmawati"
+      ],
+      "venue": "JOIV International Journal on Informatics Visualization",
+      "ingestedAt": "2026-12-06T22:17:55.758Z",
+      "orgId": "politeknik elektronika negeri surabaya",
+      "relevanceScore": 0.6
     }
   ],
   "trend": [
@@ -236592,21 +236937,23 @@
     {
       "date": "2026-12-06",
       "counts": {
-        "FR": 15,
-        "TW": 4,
-        "IN": 47,
-        "ID": 5,
-        "CN": 96,
-        "US": 52,
-        "AU": 5,
+        "FR": 14,
+        "TW": 5,
+        "IN": 50,
+        "ID": 6,
+        "CN": 95,
+        "US": 50,
+        "KR": 16,
+        "VN": 6,
+        "AU": 6,
+        "SA": 6,
         "NL": 4,
         "CA": 13,
         "DK": 2,
-        "RU": 10,
+        "RU": 9,
         "DE": 17,
         "IT": 10,
         "MA": 2,
-        "KR": 16,
         "JP": 17,
         "ES": 11,
         "EG": 2,
@@ -236615,7 +236962,6 @@
         "GB": 17,
         "CH": 11,
         "SE": 4,
-        "SA": 5,
         "ZA": 1,
         "TR": 6,
         "PL": 4,
@@ -236627,9 +236973,9 @@
         "AE": 5,
         "FI": 1,
         "NO": 1,
-        "VN": 5,
         "MG": 1,
         "TH": 1,
+        "SG": 2,
         "QA": 2,
         "MX": 2,
         "BD": 1,
@@ -236640,20 +236986,19 @@
         "CZ": 2,
         "BG": 1,
         "AR": 2,
-        "NP": 2,
+        "NP": 1,
         "RS": 1,
         "PE": 1,
-        "SG": 1,
         "MT": 1
       },
       "stageCounts": {
-        "innovation": 1069,
+        "innovation": 1084,
         "scaling": 333,
         "adoption": 117,
         "investment": 76
       },
       "fundingUsd": 5096714,
-      "totalEntries": 11974,
+      "totalEntries": 11989,
       "windowCap": 600
     }
   ],
@@ -236690,7 +237035,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-12-06T15:02:38.720Z",
+      "lastSuccessfulPull": "2026-12-06T22:17:55.758Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -236890,7 +237235,7 @@
     },
     {
       "sourceName": "EPO Patents",
-      "lastSuccessfulPull": "2026-12-06T15:02:38.720Z",
+      "lastSuccessfulPull": "2026-12-06T22:17:55.758Z",
       "pollCadence": "every 3 hours (the same GitHub Actions run as every other automated source)",
       "structuralLag": "~18 months typical (patent office filing-to-publication lag)",
       "coverageGaps": "needs EPO_KEY/EPO_SECRET — skipped entirely (soft-fail) if unset",
@@ -236899,7 +237244,7 @@
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-12-06T15:02:38.720Z",
+      "lastSuccessfulPull": "2026-12-06T22:17:55.758Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -236908,7 +237253,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-12-06T15:02:38.720Z",
+      "lastSuccessfulPull": "2026-12-06T22:17:55.758Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -237299,7 +237644,7 @@
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-12-06T15:02:38.720Z",
+      "lastSuccessfulPull": "2026-12-06T22:17:55.758Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -237308,7 +237653,7 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-12-06T15:02:38.720Z",
+      "lastSuccessfulPull": "2026-12-06T22:17:55.758Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
@@ -237323,7 +237668,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-12-06T15:02:38.720Z",
+      "lastSuccessfulPull": "2026-12-06T22:17:55.758Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -237332,7 +237677,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-12-06T15:02:38.720Z",
+      "lastSuccessfulPull": "2026-12-06T22:17:55.758Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -237341,7 +237686,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-12-06T15:02:38.720Z",
+      "lastSuccessfulPull": "2026-12-06T22:17:55.758Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -237350,7 +237695,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-12-06T15:02:38.720Z",
+      "lastSuccessfulPull": "2026-12-06T22:17:55.758Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -237359,7 +237704,7 @@
     },
     {
       "sourceName": "PitchBook via WRDS (VC + PE funding)",
-      "lastSuccessfulPull": "2026-12-06T15:02:38.720Z",
+      "lastSuccessfulPull": "2026-12-06T22:17:55.758Z",
       "pollCadence": "manual — re-run `npm run import-pitchbook -- <vertical-id>` locally against WRDS whenever fresh data is wanted; deliberately never automated (see scripts/import-pitchbook.ts's header comment on why this stays a personal-credential, manual pull, not a CI-scheduled one)",
       "structuralLag": "however current the last manual import was — WRDS itself 'does not maintain historical snapshots,' so a real deal that ages out of PitchBook's current-state view isn't detected, just never updated further",
       "coverageGaps": "entity-consolidated by the same heuristic as CapIQ (entityResolution.ts) — a company may appear as a separate row from its CapIQ counterpart rather than one merged entity; quantum coverage is a keyword search against company text (no dedicated PitchBook tag exists), a weaker precision tier than AI's real vertical-tag match",
@@ -237368,7 +237713,7 @@
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-12-06T15:02:38.720Z",
+      "lastSuccessfulPull": "2026-12-06T22:17:55.758Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -237381,182 +237726,182 @@
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
       "marketCapUsd": 14344709957.039999,
-      "asOf": "2026-12-06T14:55:38.972Z",
+      "asOf": "2026-12-06T22:11:14.766Z",
       "url": "https://www.ionq.com"
     },
     {
       "symbol": "RGTI",
       "name": "Rigetti Computing, Inc. Common Stock",
       "marketCapUsd": 3659208717.15,
-      "asOf": "2026-12-06T14:55:54.248Z",
+      "asOf": "2026-12-06T22:11:29.830Z",
       "url": "https://www.rigetti.com"
     },
     {
       "symbol": "QBTS",
       "name": "D-Wave Quantum Inc. Common Stock",
       "marketCapUsd": 3614399063.43,
-      "asOf": "2026-12-06T14:56:09.523Z",
+      "asOf": "2026-12-06T22:11:44.881Z",
       "url": "https://www.dwavequantum.com"
     },
     {
       "symbol": "QUBT",
       "name": "Quantum Computing Inc. Common",
       "marketCapUsd": 1277625797.54,
-      "asOf": "2026-12-06T14:56:24.768Z",
+      "asOf": "2026-12-06T22:11:59.962Z",
       "url": "https://www.quantumcomputinginc.com"
     },
     {
       "symbol": "ARQQ",
       "name": "Arqit Quantum Inc. Ordinary Shares",
       "marketCapUsd": 416265671.12,
-      "asOf": "2026-12-06T14:56:40.020Z",
+      "asOf": "2026-12-06T22:12:15.009Z",
       "url": "https://www.arqit.uk"
     },
     {
       "symbol": "LAES",
       "name": "SEALSQ Corp Ordinary Shares",
       "marketCapUsd": 761824275.9200001,
-      "asOf": "2026-12-06T14:56:55.265Z",
+      "asOf": "2026-12-06T22:12:30.045Z",
       "url": "https://www.sealsq.com"
     },
     {
       "symbol": "IBM",
       "name": "International Business Machines Corporation",
       "marketCapUsd": 255759141041.05002,
-      "asOf": "2026-12-06T14:57:10.498Z",
+      "asOf": "2026-12-06T22:12:45.091Z",
       "url": "https://www.ibm.com"
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc. Class A Common Stock",
       "marketCapUsd": 3508584660000,
-      "asOf": "2026-12-06T14:57:25.737Z",
+      "asOf": "2026-12-06T22:13:00.196Z",
       "url": "https://www.abc.xyz"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
       "marketCapUsd": 3341787548400,
-      "asOf": "2026-12-06T14:57:41.039Z",
+      "asOf": "2026-12-06T22:13:15.291Z",
       "url": "https://www.microsoft.com"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.Com Inc",
       "marketCapUsd": 2752159961643.12,
-      "asOf": "2026-12-06T14:57:56.273Z",
+      "asOf": "2026-12-06T22:13:30.335Z",
       "url": "https://www.amazon.com"
     },
     {
       "symbol": "HON",
       "name": "Honeywell International, Inc.",
       "marketCapUsd": 73862021479.32,
-      "asOf": "2026-12-06T14:58:11.521Z",
+      "asOf": "2026-12-06T22:13:45.385Z",
       "url": "https://www.honeywell.com"
     },
     {
       "symbol": "INTC",
       "name": "Intel Corp",
       "marketCapUsd": 310980650000,
-      "asOf": "2026-12-06T14:58:26.770Z",
+      "asOf": "2026-12-06T22:14:00.429Z",
       "url": "https://www.intel.com"
     },
     {
       "symbol": "NVDA",
       "name": "Nvidia Corp",
       "marketCapUsd": 3351845070000,
-      "asOf": "2026-12-06T14:58:42.022Z",
+      "asOf": "2026-12-06T22:14:15.474Z",
       "url": "https://www.nvidia.com"
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corp.",
       "marketCapUsd": 144865319790.4,
-      "asOf": "2026-12-06T14:58:57.289Z",
+      "asOf": "2026-12-06T22:14:30.581Z",
       "url": "https://www.lockheedmartin.com"
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman Corp.",
       "marketCapUsd": 83363442145.2,
-      "asOf": "2026-12-06T14:59:12.531Z",
+      "asOf": "2026-12-06T22:14:45.724Z",
       "url": "https://www.northropgrumman.com"
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
       "marketCapUsd": 278335607430.48,
-      "asOf": "2026-12-06T14:59:27.770Z",
+      "asOf": "2026-12-06T22:15:00.839Z",
       "url": "https://www.rtx.com"
     },
     {
       "symbol": "GD",
       "name": "General Dynamics Corporation",
       "marketCapUsd": 101904062900.99,
-      "asOf": "2026-12-06T14:59:43.008Z",
+      "asOf": "2026-12-06T22:15:15.956Z",
       "url": "https://www.gd.com"
     },
     {
       "symbol": "LHX",
       "name": "L3Harris Technologies, Inc.",
       "marketCapUsd": 50302128019.95,
-      "asOf": "2026-12-06T14:59:58.224Z",
+      "asOf": "2026-12-06T22:15:31.001Z",
       "url": "https://www.l3harris.com"
     },
     {
       "symbol": "LDOS",
       "name": "Leidos Holdings, Inc.",
       "marketCapUsd": 17160994026.989998,
-      "asOf": "2026-12-06T15:00:13.460Z",
+      "asOf": "2026-12-06T22:15:46.054Z",
       "url": "https://www.leidos.com"
     },
     {
       "symbol": "BAH",
       "name": "Booz Allen Hamilton Holding Corporation",
       "marketCapUsd": 12155584368.619999,
-      "asOf": "2026-12-06T15:00:28.740Z",
+      "asOf": "2026-12-06T22:16:01.098Z",
       "url": "https://www.boozallen.com"
     },
     {
       "symbol": "AMAT",
       "name": "Applied Materials Inc",
       "marketCapUsd": 255220937668.80002,
-      "asOf": "2026-12-06T15:00:44.020Z",
+      "asOf": "2026-12-06T22:16:16.180Z",
       "url": "https://www.appliedmaterials.com"
     },
     {
       "symbol": "ASML",
       "name": "ASML Holding NV",
       "marketCapUsd": 510042568875.69995,
-      "asOf": "2026-12-06T15:00:59.291Z",
+      "asOf": "2026-12-06T22:16:31.214Z",
       "url": "https://www.asml.com"
     },
     {
       "symbol": "HPE",
       "name": "Hewlett Packard Enterprise Company",
       "marketCapUsd": 60825520000,
-      "asOf": "2026-12-06T15:01:14.604Z",
+      "asOf": "2026-12-06T22:16:46.262Z",
       "url": "https://www.hpe.com"
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems, Inc. Common Stock (DE)",
       "marketCapUsd": 431540378220.63995,
-      "asOf": "2026-12-06T15:01:29.909Z",
+      "asOf": "2026-12-06T22:17:01.309Z",
       "url": "https://www.cisco.com"
     },
     {
       "symbol": "NOK",
       "name": "Nokia Corporation",
       "marketCapUsd": 44818770102.48,
-      "asOf": "2026-12-06T15:01:45.216Z",
+      "asOf": "2026-12-06T22:17:16.416Z",
       "url": "https://www.nokia.com"
     },
     {
       "symbol": "SKM",
       "name": "SK Telecom Co., Ltd.  American Depositary Shares (Each representing 5/9th of a Ordinary Share of SK Telecom Co., LTD.)",
       "marketCapUsd": 11305561678,
-      "asOf": "2026-12-06T15:02:00.451Z",
+      "asOf": "2026-12-06T22:17:31.519Z",
       "url": "https://www.sktelecom.com"
     }
   ],
