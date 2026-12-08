@@ -1,6 +1,6 @@
 {
   "technology": "space",
-  "generatedAt": "2026-12-08T06:46:47.329Z",
+  "generatedAt": "2026-12-08T18:28:17.602Z",
   "entries": [
     {
       "id": "seed-falcon9-first-landing-2015",
@@ -14558,7 +14558,7 @@
       "date": "2022-01-01",
       "url": "https://doi.org/10.1109/comst.2022.3199901",
       "countryEvidence": "institution country codes [LU, LU, LU, LU, BE, BE, LU, BE, LU, LU, LU] → LU",
-      "citations": 929,
+      "citations": 931,
       "collaboratingCountries": [
         "BE",
         "LU"
@@ -14659,7 +14659,7 @@
       "date": "2021-11-30",
       "url": "https://doi.org/10.1109/comst.2021.3131332",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, JP] → CN",
-      "citations": 612,
+      "citations": 614,
       "collaboratingCountries": [
         "CN",
         "JP"
@@ -14888,7 +14888,7 @@
       "org": "National University of Defense Technology",
       "date": "2021-02-10",
       "url": "https://doi.org/10.1109/tvt.2021.3058126",
-      "countryEvidence": "institution country codes [CN, IT, CN, CN, CN] → CN",
+      "countryEvidence": "institution country codes [CN, IT, CN, CN, CN, CN] → CN",
       "citations": 377,
       "collaboratingCountries": [
         "CN",
@@ -14909,7 +14909,7 @@
       "date": "2021-04-01",
       "url": "https://doi.org/10.1109/mvt.2021.3063706",
       "countryEvidence": "institution country codes [CA, CA] → CA",
-      "citations": 444,
+      "citations": 445,
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "carleton university",
       "relevanceScore": 0.6
@@ -14944,7 +14944,7 @@
       "org": "Xidian University",
       "date": "2023-01-01",
       "url": "https://doi.org/10.1109/comst.2023.3245614",
-      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, KR, US] → CN",
+      "countryEvidence": "institution country codes [CN, CN, CN, KR, US] → CN",
       "citations": 380,
       "collaboratingCountries": [
         "CN",
@@ -14982,7 +14982,7 @@
       "date": "2021-10-19",
       "url": "https://doi.org/10.1109/mcomstd.011.2100038",
       "countryEvidence": "institution country codes [SE, SE, SE, SE, SE] → SE",
-      "citations": 404,
+      "citations": 405,
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "ericsson sweden",
       "relevanceScore": 0.6
@@ -15037,8 +15037,8 @@
       "org": "University of Vaasa",
       "date": "2022-01-01",
       "url": "https://doi.org/10.1109/access.2022.3194050",
-      "countryEvidence": "institution country codes [FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI] → FI",
-      "citations": 368,
+      "countryEvidence": "institution country codes [FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI, FI] → FI",
+      "citations": 369,
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "university of vaasa",
       "relevanceScore": 0.6
@@ -15054,7 +15054,7 @@
       "date": "2021-01-01",
       "url": "https://doi.org/10.1109/comst.2021.3059644",
       "countryEvidence": "institution country codes [KR, KR, VN, VN, VN, KR, KR] → KR",
-      "citations": 299,
+      "citations": 300,
       "collaboratingCountries": [
         "KR",
         "VN"
@@ -15258,7 +15258,7 @@
       "date": "2021-05-20",
       "url": "https://doi.org/10.1038/s41598-021-89909-7",
       "countryEvidence": "institution country codes [CA, CA] → CA",
-      "citations": 349,
+      "citations": 350,
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "university of british columbia",
       "relevanceScore": 0.6
@@ -15310,7 +15310,7 @@
       "date": "2024-01-01",
       "url": "https://doi.org/10.1109/comst.2023.3347145",
       "countryEvidence": "institution country codes [US, US] → US",
-      "citations": 367,
+      "citations": 369,
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "virginia tech",
       "relevanceScore": 0.6
@@ -15370,8 +15370,8 @@
       "org": "Utrecht University",
       "date": "2022-01-17",
       "url": "https://doi.org/10.1002/wcc.754",
-      "countryEvidence": "institution country codes [NL, NL, NL, US, US, US, NL, US, ZA, GB, GB, DE, NG, SE, SE, KE, AU, TT, US] → US",
-      "citations": 290,
+      "countryEvidence": "institution country codes [NL, NL, NL, US, US, US, NL, US, ZA, GB, DE, NG, SE, SE, KE, AU, TT, US] → US",
+      "citations": 284,
       "collaboratingCountries": [
         "AU",
         "DE",
@@ -15395,11 +15395,11 @@
       "provenance": "live",
       "source": "paper",
       "title": "The Double Asteroid Redirection Test (DART): Planetary Defense Investigations and Requirements",
-      "org": "Johns Hopkins University",
+      "org": "Johns Hopkins University Applied Physics Laboratory",
       "date": "2021-08-25",
       "url": "https://doi.org/10.3847/psj/ac063e",
-      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, CZ, CZ, CZ, CZ, IT, IT, IT, IT, FR, FR, FR, FR, FR, ES, US, US, US] → US",
-      "citations": 269,
+      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, CZ, CZ, IT, IT, FR, FR, FR, FR, FR, ES, US, US] → US",
+      "citations": 267,
       "collaboratingCountries": [
         "CZ",
         "ES",
@@ -15408,21 +15408,21 @@
         "US"
       ],
       "ingestedAt": "2026-09-03T16:59:19.089Z",
-      "orgId": "johns hopkins university",
+      "orgId": "johns hopkins university applied physics laboratory",
       "relevanceScore": 0.6
     },
     {
       "id": "oa-W4322732450",
       "stage": "innovation",
-      "country": "IT",
+      "country": "US",
       "provenance": "live",
       "source": "paper",
       "title": "Momentum transfer from the DART mission kinetic impact on asteroid Dimorphos",
-      "org": "National Institute for Astrophysics",
+      "org": "Johns Hopkins University Applied Physics Laboratory",
       "date": "2023-03-01",
       "url": "https://doi.org/10.1038/s41586-023-05878-z",
-      "countryEvidence": "institution country codes [US, US, US, US, US, US, CH, US, IT, IT, IT, IT, IT, US, US, US, US, US, US, US, US, US, US, US, US, GB, US, US, GB, US, US, US, US, IT, US, US, US, CH, US, DE, US, FR, FR, FR, FR, FR, FR, US, US, US, US, US, US, US, US, ES, ES, DE, US, DE, DE, US, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT] → IT",
-      "citations": 283,
+      "countryEvidence": "institution country codes [US, US, US, US, US, CH, US, IT, IT, IT, US, US, US, US, US, US, US, US, US, US, GB, US, GB, US, US, IT, US, US, CH, US, DE, US, FR, FR, FR, FR, FR, FR, FR, US, US, US, US, US, US, ES, ES, DE, US, DE, DE, US, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT] → US",
+      "citations": 282,
       "collaboratingCountries": [
         "CH",
         "DE",
@@ -15433,7 +15433,7 @@
         "US"
       ],
       "ingestedAt": "2026-09-03T16:59:19.089Z",
-      "orgId": "national institute for astrophysics",
+      "orgId": "johns hopkins university applied physics laboratory",
       "relevanceScore": 0.6
     },
     {
@@ -15604,7 +15604,7 @@
       "date": "2024-09-12",
       "url": "https://doi.org/10.1109/jsac.2024.3459037",
       "countryEvidence": "institution country codes [SG, HK, SG, SG, CN, SG, AU, KR] → SG",
-      "citations": 326,
+      "citations": 327,
       "collaboratingCountries": [
         "AU",
         "CN",
@@ -15785,7 +15785,7 @@
       "date": "2021-01-01",
       "url": "https://doi.org/10.1109/access.2021.3119634",
       "countryEvidence": "institution country codes [US, US] → US",
-      "citations": 286,
+      "citations": 285,
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "george mason university",
       "relevanceScore": 0.6
@@ -15922,11 +15922,12 @@
       "org": "Ho Chi Minh City University of Technology and Engineering",
       "date": "2021-06-14",
       "url": "https://doi.org/10.1109/jsac.2021.3088662",
-      "countryEvidence": "institution country codes [VN, VN, GB, IE] → VN",
+      "countryEvidence": "institution country codes [VN, VN, GB, US, IE] → VN",
       "citations": 211,
       "collaboratingCountries": [
         "GB",
         "IE",
+        "US",
         "VN"
       ],
       "ingestedAt": "2026-09-03T16:59:19.089Z",
@@ -15960,7 +15961,7 @@
       "date": "2022-06-30",
       "url": "https://doi.org/10.1002/aisy.202200071",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
-      "citations": 235,
+      "citations": 237,
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "harbin institute of technology",
       "relevanceScore": 0.6
@@ -16116,7 +16117,7 @@
       "date": "2024-11-06",
       "url": "https://doi.org/10.1109/jsac.2024.3492720",
       "countryEvidence": "institution country codes [CN, CN, SE, SE, SA, AU, FR] → CN",
-      "citations": 335,
+      "citations": 337,
       "collaboratingCountries": [
         "AU",
         "CN",
@@ -16386,7 +16387,7 @@
       "date": "2021-01-01",
       "url": "https://doi.org/10.1109/mcom.001.2000542",
       "countryEvidence": "institution country codes [CA, TR, CA, CA, CA] → CA",
-      "citations": 200,
+      "citations": 201,
       "collaboratingCountries": [
         "CA",
         "TR"
@@ -16405,7 +16406,7 @@
       "org": "KTH Royal Institute of Technology",
       "date": "2021-01-01",
       "url": "https://doi.org/10.1109/comst.2021.3103044",
-      "countryEvidence": "institution country codes [DE, GB, SE, SE, SE, SE] → SE",
+      "countryEvidence": "institution country codes [DE, DE, GB, SE, SE, SE, SE, DE] → SE",
       "citations": 202,
       "collaboratingCountries": [
         "DE",
@@ -16599,7 +16600,7 @@
       "org": "Hung Yen University of Technology and Education",
       "date": "2023-01-01",
       "url": "https://doi.org/10.1109/access.2023.3269297",
-      "countryEvidence": "institution country codes [VN, CA, VN, VN, VN, VN] → VN",
+      "countryEvidence": "institution country codes [VN, CA, VN, VN, VN] → VN",
       "citations": 219,
       "collaboratingCountries": [
         "CA",
@@ -16636,7 +16637,7 @@
       "date": "2021-11-11",
       "url": "https://doi.org/10.1109/taes.2021.3127488",
       "countryEvidence": "institution country codes [US, US, US, US, US, US] → US",
-      "citations": 202,
+      "citations": 203,
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "university of california irvine",
       "relevanceScore": 0.6
@@ -16987,7 +16988,7 @@
       "date": "2022-01-06",
       "url": "https://doi.org/10.1016/j.actaastro.2021.12.030",
       "countryEvidence": "institution country codes [NL, NL, NL] → NL",
-      "citations": 186,
+      "citations": 187,
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "delft university of technology",
       "relevanceScore": 0.6
@@ -17235,7 +17236,7 @@
       "date": "2021-12-24",
       "url": "https://doi.org/10.1016/j.combustflame.2021.111926",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, HK] → CN",
-      "citations": 149,
+      "citations": 150,
       "collaboratingCountries": [
         "CN",
         "HK"
@@ -17275,7 +17276,7 @@
       "org": "Xidian University",
       "date": "2021-04-30",
       "url": "https://doi.org/10.1109/twc.2021.3075289",
-      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, KR, US] → CN",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, KR, US] → CN",
       "citations": 166,
       "collaboratingCountries": [
         "CN",
@@ -17313,7 +17314,7 @@
       "date": "2022-12-01",
       "url": "https://doi.org/10.1109/tcomm.2022.3226190",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
-      "citations": 187,
+      "citations": 188,
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "beijing national research center for information science and technology",
       "relevanceScore": 0.6
@@ -17661,10 +17662,11 @@
       "org": "University of Manchester",
       "date": "2022-04-22",
       "url": "https://doi.org/10.1038/s41550-022-01655-6",
-      "countryEvidence": "institution country codes [GB, GB, US, US, CA, GB, GB, GB, DE, CA, CA, US, US, FR] → GB",
-      "citations": 227,
+      "countryEvidence": "institution country codes [GB, GB, US, CL, US, CA, GB, GB, GB, DE, CA, CA, US, US, FR] → GB",
+      "citations": 228,
       "collaboratingCountries": [
         "CA",
+        "CL",
         "DE",
         "FR",
         "GB",
@@ -17716,7 +17718,7 @@
       "org": "National University of Defense Technology",
       "date": "2024-02-13",
       "url": "https://doi.org/10.1109/jsac.2024.3365873",
-      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
       "citations": 160,
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "national university of defense technology",
@@ -17896,7 +17898,7 @@
       "date": "2021-01-01",
       "url": "https://doi.org/10.1109/access.2021.3133301",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN] → CN",
-      "citations": 166,
+      "citations": 167,
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "beijing national research center for information science and technology",
       "relevanceScore": 0.6
@@ -18034,7 +18036,7 @@
       "date": "2022-08-08",
       "url": "https://doi.org/10.1109/jsac.2022.3196114",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, GR, CN, CN, CN, CN, CN, LU, LU] → CN",
-      "citations": 159,
+      "citations": 160,
       "collaboratingCountries": [
         "CN",
         "GR",
@@ -18071,7 +18073,7 @@
       "date": "2022-06-01",
       "url": "https://doi.org/10.1029/2021ef002612",
       "countryEvidence": "institution country codes [GB, GB, GB, US] → GB",
-      "citations": 201,
+      "citations": 200,
       "collaboratingCountries": [
         "GB",
         "US"
@@ -18355,7 +18357,7 @@
       "date": "2023-07-18",
       "url": "https://doi.org/10.1109/tcomm.2023.3296584",
       "countryEvidence": "institution country codes [DK, ES, ES, IT, ES, ES, ES, DK, ES, DK] → ES",
-      "citations": 188,
+      "citations": 189,
       "collaboratingCountries": [
         "DK",
         "ES",
@@ -18693,7 +18695,7 @@
       "date": "2024-03-01",
       "url": "https://doi.org/10.1109/mcom.002.2300024",
       "countryEvidence": "institution country codes [CN, CN, CN, KR, US] → CN",
-      "citations": 170,
+      "citations": 171,
       "collaboratingCountries": [
         "CN",
         "KR",
@@ -18987,8 +18989,8 @@
       "org": "Chinese Academy of Sciences",
       "date": "2021-01-22",
       "url": "https://doi.org/10.1016/j.actaastro.2021.01.021",
-      "countryEvidence": "institution country codes [FR, FR, IT, IT, IT, JP, RU, FR, FR, GB, CN, CN, CN, CN, CN, CN, RU, RU, RU] → CN",
-      "citations": 144,
+      "countryEvidence": "institution country codes [FR, FR, IT, IT, IT, JP, RU, RU, FR, FR, GB, CN, CN, CN, CN, CN, CN, RU, RU, RU] → CN",
+      "citations": 147,
       "collaboratingCountries": [
         "CN",
         "FR",
@@ -44023,14 +44025,14 @@
     {
       "id": "oa-W3080121738",
       "stage": "innovation",
-      "country": "IT",
+      "country": "JP",
       "provenance": "live",
       "source": "paper",
       "title": "BepiColombo - Mission Overview and Science Goals",
       "org": "European Space Research and Technology Centre",
       "date": "2021-12-01",
       "url": "https://doi.org/10.1007/s11214-021-00861-4",
-      "countryEvidence": "institution country codes [NL, JP, AT, AT, ES, GB, ES, IT, IT, DE, JP, JP, DE, DE, FI, DE, IT, IT, IT, JP, JP, JP, IT, IT, DE, NL, IT, IT, FR, NL, JP, JP, IT, IT, NL, NL, CH, JP, NL] → IT",
+      "countryEvidence": "institution country codes [NL, JP, AT, AT, ES, GB, ES, IT, DE, JP, JP, DE, DE, FI, DE, IT, IT, JP, JP, JP, IT, RU, DE, NL, IT, FR, FR, NL, JP, JP, IT, NL, NL, CH, JP, NL] → JP",
       "citations": 309,
       "collaboratingCountries": [
         "AT",
@@ -44042,7 +44044,8 @@
         "GB",
         "IT",
         "JP",
-        "NL"
+        "NL",
+        "RU"
       ],
       "ingestedAt": "2026-09-25T10:24:03.311Z",
       "orgId": "european space research and technology centre",
@@ -47373,7 +47376,7 @@
       "date": "2021-01-01",
       "url": "https://doi.org/10.1109/comst.2021.3066905",
       "countryEvidence": "institution country codes [CA, CA, CA, CA, CA, CA, CA, CA, CA, CA] → CA",
-      "citations": 682,
+      "citations": 685,
       "ingestedAt": "2026-09-28T19:52:46.981Z",
       "orgId": "carleton university",
       "relevanceScore": 0.6
@@ -50227,9 +50230,9 @@
       "country": "US",
       "provenance": "live",
       "source": "paper",
-      "title": "From the Earth to the Moon: Annotated for Our Spacefaring Age",
+      "title": "From the Earth to the Moon: Annotated for our Spacefaring Age",
       "org": "The University of Texas at Dallas",
-      "date": "2026-09-24",
+      "date": "2026-12-01",
       "url": "https://doi.org/10.1162/leon.r.2789",
       "countryEvidence": "institution country codes [US] → US",
       "citations": 0,
@@ -53369,7 +53372,7 @@
       "date": "2021-12-20",
       "url": "https://doi.org/10.1038/s41550-021-01550-6",
       "countryEvidence": "institution country codes [JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, JP, FR, JP, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, AU, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, FR, JP, JP, JP, ES, ES, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, GB, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP] → JP",
-      "citations": 394,
+      "citations": 381,
       "collaboratingCountries": [
         "AU",
         "ES",
@@ -53417,7 +53420,7 @@
       "org": "University of Arizona",
       "date": "2024-06-26",
       "url": "https://doi.org/10.1111/maps.14227",
-      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, GB, US, US, US, US, US, US, US, US, US, US, US, US, GB, US, GB, US, US, US, US, US, AU, US, US, GB, US, US, US, IT, US, US, US, GB, US, IT, IT, US, US, US, GB, US, US, GB, US, US, JP, JP, US, US, US, US, IT, IT, US, US, US] → US",
+      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, GB, US, US, US, US, US, US, US, US, US, US, US, US, US, GB, US, GB, US, US, US, US, US, AU, US, US, GB, US, US, US, US, IT, US, US, US, GB, US, IT, IT, US, US, US, GB, US, US, GB, US, US, JP, JP, US, US, US, US, US, US, IT, IT, US, US, US] → US",
       "citations": 343,
       "collaboratingCountries": [
         "AU",
@@ -53440,8 +53443,8 @@
       "org": "Japan Aerospace Exploration Agency",
       "date": "2022-03-03",
       "url": "https://doi.org/10.1126/science.abj8624",
-      "countryEvidence": "institution country codes [JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, FR, FR, FR, FR, FR, FR, FR, FR, US, US, FR, FR, FR, FR, JP, JP, JP, JP, JP, JP, JP, CN, CN, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, ES, ES, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, AU, JP, JP, JP, JP, JP, US, US, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, KR, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, US, FR, FR, FR, FR, FR, FR, FR, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, US, JP, JP, US, US, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, GB, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP] → JP",
-      "citations": 203,
+      "countryEvidence": "institution country codes [JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, FR, FR, FR, FR, FR, FR, FR, FR, US, US, FR, FR, FR, FR, JP, JP, JP, JP, JP, JP, JP, CN, CN, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, ES, ES, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, AU, JP, JP, JP, JP, JP, US, US, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, KR, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, US, FR, FR, FR, FR, FR, FR, FR, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, US, JP, JP, US, US, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, GB, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP] → JP",
+      "citations": 189,
       "collaboratingCountries": [
         "AU",
         "CN",
@@ -53513,8 +53516,8 @@
       "org": "ZTE (China)",
       "date": "2024-02-19",
       "url": "https://doi.org/10.1109/tits.2024.3362515",
-      "countryEvidence": "institution country codes [CN, GB, CN, CN, CN, CN, KR, CN, CN, AU] → CN",
-      "citations": 165,
+      "countryEvidence": "institution country codes [CN, CN, GB, CN, CN, CN, CN, CN, KR, CN, CN, AU] → CN",
+      "citations": 166,
       "collaboratingCountries": [
         "AU",
         "CN",
@@ -53535,8 +53538,8 @@
       "org": "Weill Cornell Medicine",
       "date": "2024-06-11",
       "url": "https://doi.org/10.1038/s41586-024-07639-y",
-      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, RO, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, CA, CA, CA, CA, CA, US, US, US, US, US] → US",
-      "citations": 157,
+      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, RO, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, CA, CA, CA, CA, CA, US, US, US, US, US] → US",
+      "citations": 156,
       "collaboratingCountries": [
         "CA",
         "RO",
@@ -54628,8 +54631,8 @@
       "org": "Johns Hopkins University Applied Physics Laboratory",
       "date": "2023-03-01",
       "url": "https://doi.org/10.1038/s41586-023-05810-5",
-      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, KE, US, US, US, US, US, US, US, US, US, GB, US, US, US, US, US, US, IT, US, US, US, US, US, US, ES, US, US, US, US, US, US, US, CH, FI, CZ, US, US, US, DE, IT, IT, US, US, US, US, FR, FR, FR, FR, US, US, FR, FR, US, US, US, ES, IT, IT, US, US, CZ, CH, US, US, US, US, FR, FR, US, US, US, US, US, CZ, US, US, US, US, US, US, US, US, US, US, US, US, US, ES, US, US, US, US, US, US] → US",
-      "citations": 351,
+      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, KE, US, US, US, US, US, US, US, US, US, GB, US, US, US, US, US, US, IT, US, US, US, US, US, US, ES, ES, US, US, US, US, US, US, US, CH, FI, CZ, US, US, US, DE, IT, US, US, US, US, FR, FR, FR, FR, US, US, FR, FR, US, US, US, ES, ES, IT, US, US, CZ, CH, US, US, US, US, FR, FR, US, US, US, US, US, CZ, US, US, US, US, US, US, US, US, US, US, US, US, US, ES, US, US, US, US, US, US] → US",
+      "citations": 352,
       "collaboratingCountries": [
         "CH",
         "CZ",
@@ -54649,15 +54652,15 @@
     {
       "id": "oa-W4285601909",
       "stage": "innovation",
-      "country": "US",
+      "country": "FR",
       "provenance": "live",
       "source": "paper",
       "title": "The ESA Hera Mission: Detailed Characterization of the DART Impact Outcome and of the Binary Asteroid (65803) Didymos",
       "org": "Johns Hopkins University",
       "date": "2022-07-01",
       "url": "https://doi.org/10.3847/psj/ac6f52",
-      "countryEvidence": "institution country codes [FR, FR, FR, FR, FR, ES, ES, FR, FR, FR, FR, FR, FR, FR, ES, ES, GB, PT, GB, FR, FR, FR, CH, BE, FI, CZ, IT, FR, FR, JP, JP, IT, IT, CZ, GB, GB, IT, GR, DE, DE, FR, FR, FR, FR, US, CH, IT, IT, US, US, US, US, US, US, US, US, US, US, US, US, US, US, JP, JP, JP, JP, JP, JP, US, US, US, US, US, US, US, NL, NL] → US",
-      "citations": 314,
+      "countryEvidence": "institution country codes [FR, FR, FR, FR, FR, ES, ES, FR, FR, FR, FR, FR, FR, FR, ES, ES, GB, PT, GB, FR, FR, FR, CH, BE, FI, CZ, IT, FR, FR, FR, JP, JP, IT, IT, CZ, GB, GB, IT, GR, DE, DE, FR, FR, FR, FR, US, CH, IT, IT, US, US, US, US, US, US, US, US, US, US, US, US, US, US, JP, JP, JP, JP, JP, JP, US, US, US, US, US, US, US, NL, NL] → FR",
+      "citations": 316,
       "collaboratingCountries": [
         "BE",
         "CH",
@@ -54709,7 +54712,7 @@
       "date": "2024-01-05",
       "url": "https://doi.org/10.1109/tmc.2024.3350078",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, IE] → CN",
-      "citations": 277,
+      "citations": 279,
       "collaboratingCountries": [
         "CN",
         "IE"
@@ -54816,7 +54819,7 @@
       "org": "Chinese Academy of Sciences",
       "date": "2022-01-01",
       "url": "https://doi.org/10.1109/tgrs.2022.3152250",
-      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 160,
       "ingestedAt": "2026-10-06T13:16:38.698Z",
       "orgId": "chinese academy of sciences",
@@ -54829,11 +54832,11 @@
       "provenance": "live",
       "source": "paper",
       "title": "Ejecta from the DART-produced active asteroid Dimorphos",
-      "org": "National Institute for Astrophysics",
+      "org": "Johns Hopkins University Applied Physics Laboratory",
       "date": "2023-03-01",
       "url": "https://doi.org/10.1038/s41586-023-05811-4",
-      "countryEvidence": "institution country codes [US, US, US, US, US, ES, ES, GB, GB, GB, GB, US, US, US, US, US, US, US, US, US, IT, GB, IT, IT, IT, IT, US, US, US, US, CH, US, US, IT, GB, US, US, US, DE, US, US, GB, NZ, US, ES, US, US, IT, IT, US, US, IT, IT, US, US, FI, SE, IT, IT, ES, US, CH, FI, CZ, IT, IT, TW, US, US, IT, IT, US, IT, IT, FR, FR, FR, FR, IT, IT, US, ES, IT, IT, US, US, GB, GB, US, US, ES, ES] → US",
-      "citations": 147,
+      "countryEvidence": "institution country codes [US, US, US, US, US, UY, ES, ES, GB, GB, GB, GB, US, US, US, US, US, US, US, IT, GB, IT, IT, IT, US, US, US, US, CH, US, IT, IT, GB, US, US, DE, US, GB, NZ, US, ES, US, IT, US, IT, IT, US, US, FI, SE, IT, IT, ES, US, CH, FI, CZ, IT, IT, TW, US, US, IT, US, IT, IT, FR, FR, FR, FR, IT, US, ES, IT, US, US, GB, GB, US, US, ES, ES, ES] → US",
+      "citations": 148,
       "collaboratingCountries": [
         "CH",
         "CZ",
@@ -54846,10 +54849,11 @@
         "NZ",
         "SE",
         "TW",
-        "US"
+        "US",
+        "UY"
       ],
       "ingestedAt": "2026-10-06T13:16:38.698Z",
-      "orgId": "national institute for astrophysics",
+      "orgId": "johns hopkins university applied physics laboratory",
       "relevanceScore": 0.6
     },
     {
@@ -54882,12 +54886,13 @@
       "org": "Centre National de la Recherche Scientifique",
       "date": "2021-10-01",
       "url": "https://doi.org/10.1051/0004-6361/202141781",
-      "countryEvidence": "institution country codes [FR, FR, FR, FR, FR, FR, FR, FR, FR, CZ, FR, FR, FR, FR, US, CZ, FR, FR, FR, FI, FI, FR, FR, FR, US, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, RO, PL, FR, FR, FR, FR, FR, US, US, PL, PL, BE, FR, FR, FR, FR, FR, FR, FR, FR, FR, US, FR, NL, FR, FR, FR, FR, FR, US, CZ, GB, FI, FI, PL, FR, FR, FR, FR, FR, FR, PL, PL, FR, FR, FR, FR, ES, ES, ES, FR, FR, FR, FR, FR, FR, FR, FR, NL, CL, FR, FR, FR, FR, MA, MA, FR, FR, FR, FR, FR, FR, FR, FR, FR, KR, KR, KR, PL, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, US, FR, FR, FR, FR] → FR",
+      "countryEvidence": "institution country codes [FR, FR, FR, FR, FR, FR, FR, FR, FR, CZ, FR, FR, FR, FR, US, CZ, FR, FR, FR, FI, FR, FR, FR, US, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, RO, PL, FR, FR, FR, FR, FR, US, US, PL, PL, BE, FR, FR, FR, FR, FR, FR, FR, FR, FR, US, US, FR, NL, FR, FR, FR, FR, FR, US, CZ, GB, FI, PL, FR, FR, FR, FR, FR, FR, PL, PL, FR, FR, FR, FR, ES, ES, ES, FR, FR, FR, FR, FR, FR, FR, FR, NL, DE, CL, FR, FR, FR, FR, MA, MA, FR, FR, FR, FR, FR, FR, FR, FR, FR, KR, KR, KR, PL, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, US, FR, FR, FR, FR] → FR",
       "citations": 141,
       "collaboratingCountries": [
         "BE",
         "CL",
         "CZ",
+        "DE",
         "ES",
         "FI",
         "FR",
@@ -58927,7 +58932,7 @@
       "date": "2022-03-02",
       "url": "https://doi.org/10.1109/twc.2022.3153316",
       "countryEvidence": "institution country codes [CN, CN, SG, CN, CN, SG] → CN",
-      "citations": 539,
+      "citations": 540,
       "collaboratingCountries": [
         "CN",
         "SG"
@@ -58946,8 +58951,8 @@
       "org": "Chinese Academy of Sciences",
       "date": "2022-01-01",
       "url": "https://doi.org/10.1109/jstars.2022.3148139",
-      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, FR, FR, FR, CN, CN, FR, CN, CN, CN, CN, CN, CN] → CN",
-      "citations": 548,
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, FR, FR, FR, CN, CN, FR, FR, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 549,
       "collaboratingCountries": [
         "CN",
         "FR"
@@ -58989,7 +58994,7 @@
       "date": "2023-01-23",
       "url": "https://doi.org/10.1109/tvt.2023.3238771",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, AE] → CN",
-      "citations": 372,
+      "citations": 373,
       "collaboratingCountries": [
         "AE",
         "CN"
@@ -59126,8 +59131,8 @@
       "org": "University of Strathclyde",
       "date": "2021-07-19",
       "url": "https://doi.org/10.1049/qtc2.12015",
-      "countryEvidence": "institution country codes [GB, GB, DE, GB, GB, US, DE, GB, IT, IT, IT, SG, SG, CA, CA, US, GB, GB, GB, GB] → GB",
-      "citations": 383,
+      "countryEvidence": "institution country codes [GB, GB, DE, GB, GB, US, US, DE, GB, IT, IT, IT, SG, SG, CA, CA, US, US, GB, GB, GB, GB] → GB",
+      "citations": 384,
       "collaboratingCountries": [
         "CA",
         "DE",
@@ -59175,15 +59180,15 @@
     {
       "id": "oa-W3120759960",
       "stage": "innovation",
-      "country": "SE",
+      "country": "PT",
       "provenance": "live",
       "source": "paper",
       "title": "Implementation Challenges and Opportunities in Beyond-5G and 6G Communication",
-      "org": "Chalmers University of Technology",
+      "org": "Instituto de Telecomunicações",
       "date": "2021-01-01",
       "url": "https://doi.org/10.1109/jmw.2020.3034648",
-      "countryEvidence": "institution country codes [SE, SE, SE, SE, SE, AT, CH, FI, PT, PT, PT, PT, PT] → SE",
-      "citations": 270,
+      "countryEvidence": "institution country codes [SE, SE, SE, SE, SE, AT, CH, FI, PT, PT, PT, PT, PT, PT, PT, PT] → PT",
+      "citations": 272,
       "collaboratingCountries": [
         "AT",
         "CH",
@@ -59192,7 +59197,7 @@
         "SE"
       ],
       "ingestedAt": "2026-10-06T20:45:27.505Z",
-      "orgId": "chalmers university of technology",
+      "orgId": "instituto de telecomunicações",
       "relevanceScore": 0.6
     },
     {
@@ -59320,7 +59325,7 @@
       "date": "2021-02-16",
       "url": "https://doi.org/10.1175/bams-d-19-0304.1",
       "countryEvidence": "institution country codes [GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, GB, FR, DE, NL, GB, FR, DE, NL] → GB",
-      "citations": 254,
+      "citations": 255,
       "collaboratingCountries": [
         "DE",
         "FR",
@@ -59476,7 +59481,7 @@
       "date": "2023-02-09",
       "url": "https://doi.org/10.1145/3571072",
       "countryEvidence": "institution country codes [TW, TW, GB] → TW",
-      "citations": 235,
+      "citations": 236,
       "collaboratingCountries": [
         "GB",
         "TW"
@@ -59495,7 +59500,7 @@
       "org": "ThrustMe (France)",
       "date": "2021-11-17",
       "url": "https://doi.org/10.1038/s41586-021-04015-y",
-      "countryEvidence": "institution country codes [FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR] → FR",
+      "countryEvidence": "institution country codes [FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR] → FR",
       "citations": 229,
       "ingestedAt": "2026-10-06T20:45:27.505Z",
       "orgId": "thrustme france",
@@ -59592,8 +59597,8 @@
       "org": "Goddard Space Flight Center",
       "date": "2022-05-01",
       "url": "https://doi.org/10.3847/psj/ac63c2",
-      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, IT, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, FR, FR, FR, FR, FR, FR, US, US, US, US, US, US, US, FR, FR, FR, FR, FR, FR, US, US, US, US, US] → US",
-      "citations": 206,
+      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, IT, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, FR, FR, FR, FR, FR, FR, US, US, US, US, US, US, US, US, FR, FR, FR, FR, FR, FR, US, US, US, US, US] → US",
+      "citations": 207,
       "collaboratingCountries": [
         "FR",
         "IT",
@@ -59614,7 +59619,7 @@
       "date": "2023-01-18",
       "url": "https://doi.org/10.1109/twc.2023.3235997",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN] → CN",
-      "citations": 200,
+      "citations": 201,
       "ingestedAt": "2026-10-06T20:45:27.505Z",
       "orgId": "nanjing university of information science and technology",
       "relevanceScore": 0.6
@@ -59630,7 +59635,7 @@
       "date": "2021-05-25",
       "url": "https://doi.org/10.1007/s11214-021-00815-w",
       "countryEvidence": "institution country codes [US, US, US, US, US, US] → US",
-      "citations": 231,
+      "citations": 232,
       "ingestedAt": "2026-10-06T20:45:27.505Z",
       "orgId": "california institute of technology",
       "relevanceScore": 0.6
@@ -59762,7 +59767,7 @@
       "date": "2021-09-20",
       "url": "https://doi.org/10.1109/taes.2021.3113880",
       "countryEvidence": "institution country codes [US, US, US] → US",
-      "citations": 199,
+      "citations": 200,
       "ingestedAt": "2026-10-06T20:45:27.505Z",
       "orgId": "university of california irvine",
       "relevanceScore": 0.6
@@ -59825,8 +59830,8 @@
       "org": "Jet Propulsion Laboratory",
       "date": "2023-03-01",
       "url": "https://doi.org/10.1038/s41586-023-05805-2",
-      "countryEvidence": "institution country codes [US, US, CZ, US, CZ, US, US, US, CL, US, US, US, US, CL, US, CL, GB, GB, CZ, CZ, US, US, US, GB, GB, DK, GB, US, US, US, US, US, US, US, US, US, US, US, US, US, GB, US, US, US, GB, GB, DE, KR, CL, CL, IR, US, US, US, US, US, US] → US",
-      "citations": 195,
+      "countryEvidence": "institution country codes [US, US, CZ, US, CZ, US, US, US, CL, US, US, US, US, CL, US, CL, GB, GB, CZ, CZ, US, US, GB, GB, DK, GB, US, US, US, US, US, US, US, US, US, US, GB, US, US, US, GB, GB, DE, KR, CL, CL, IR, US, US, US, US, US, US] → US",
+      "citations": 196,
       "collaboratingCountries": [
         "CL",
         "CZ",
@@ -59945,8 +59950,8 @@
       "org": "Bahauddin Zakariya University",
       "date": "2021-01-01",
       "url": "https://doi.org/10.1109/access.2021.3112104",
-      "countryEvidence": "institution country codes [PK, PK, SA, NZ, SA, PK] → PK",
-      "citations": 170,
+      "countryEvidence": "institution country codes [PK, PK, SA, NZ, NZ, SA, PK] → PK",
+      "citations": 169,
       "collaboratingCountries": [
         "NZ",
         "PK",
@@ -60007,8 +60012,8 @@
       "org": "University of Science and Technology of China",
       "date": "2025-03-19",
       "url": "https://doi.org/10.1038/s41586-025-08739-z",
-      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, ZA, ZA, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
-      "citations": 260,
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, ZA, ZA, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 262,
       "collaboratingCountries": [
         "CN",
         "ZA"
@@ -60049,7 +60054,7 @@
       "date": "2023-01-01",
       "url": "https://doi.org/10.1109/taes.2023.3268610",
       "countryEvidence": "institution country codes [US, US, US, US] → US",
-      "citations": 239,
+      "citations": 241,
       "ingestedAt": "2026-10-06T20:45:27.505Z",
       "orgId": "the university of texas at austin",
       "relevanceScore": 0.6
@@ -60097,7 +60102,7 @@
       "date": "2022-01-20",
       "url": "https://doi.org/10.1186/s40623-021-01545-7",
       "countryEvidence": "institution country codes [JP, JP, JP, JP, JP, JP, JP, JP, FR, FR, JP, JP, JP, JP, DE, JP, JP, JP, JP, JP, US, JP, JP, FR, FR, FR, FR, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, GB, JP, JP, JP, JP, JP, JP, JP, JP, DE, JP, JP, JP, JP, JP] → JP",
-      "citations": 189,
+      "citations": 186,
       "collaboratingCountries": [
         "DE",
         "FR",
@@ -60217,7 +60222,7 @@
       "org": "Southwest Research Institute",
       "date": "2021-08-24",
       "url": "https://doi.org/10.3847/psj/abf840",
-      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, DE, DE, DE, US, US, US, US, US, US, US, US] → US",
+      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, DE, DE, US, US, US, US, US, US, US] → US",
       "citations": 171,
       "collaboratingCountries": [
         "DE",
@@ -60259,7 +60264,7 @@
       "org": "Chinese Academy of Sciences",
       "date": "2021-05-25",
       "url": "https://doi.org/10.1007/s11214-021-00832-9",
-      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, AT, AT, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, AT, AT, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 151,
       "collaboratingCountries": [
         "AT",
@@ -60487,7 +60492,7 @@
       "date": "2021-10-22",
       "url": "https://doi.org/10.1080/10095020.2021.1978277",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, DE] → CN",
-      "citations": 161,
+      "citations": 162,
       "collaboratingCountries": [
         "CN",
         "DE"
@@ -60595,17 +60600,17 @@
       "provenance": "live",
       "source": "paper",
       "title": "LICIACube - The Light Italian Cubesat for Imaging of Asteroids In support of the NASA DART mission towards asteroid (65803) Didymos",
-      "org": "National Institute for Astrophysics",
+      "org": "Politecnico di Milano",
       "date": "2021-02-15",
       "url": "https://doi.org/10.1016/j.pss.2021.105185",
-      "countryEvidence": "institution country codes [IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, US, US, IT, IT, IT, IT, IT, IT, IT, US, US, IT, IT, US, US, IT, IT, US, US, IT, IT, US, US, IT, IT, IT, IT, IT] → IT",
+      "countryEvidence": "institution country codes [IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, US, US, IT, IT, IT, IT, IT, IT, IT, US, US, IT, IT, US, US, IT, IT, US, US, IT, IT, US, US, IT, IT, IT, IT] → IT",
       "citations": 150,
       "collaboratingCountries": [
         "IT",
         "US"
       ],
       "ingestedAt": "2026-10-06T20:45:27.505Z",
-      "orgId": "national institute for astrophysics",
+      "orgId": "politecnico di milano",
       "relevanceScore": 0.6
     },
     {
@@ -60758,7 +60763,7 @@
       "date": "2023-11-09",
       "url": "https://doi.org/10.1109/tvt.2023.3331363",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
-      "citations": 156,
+      "citations": 155,
       "ingestedAt": "2026-10-06T20:45:27.505Z",
       "orgId": "communication university of china",
       "relevanceScore": 0.6
@@ -60786,13 +60791,13 @@
       "provenance": "live",
       "source": "paper",
       "title": "Space Weather Environment During the SpaceX Starlink Satellite Loss in February 2022",
-      "org": "National Oceanic and Atmospheric Administration",
+      "org": "NOAA Space Weather Prediction Center",
       "date": "2022-11-01",
       "url": "https://doi.org/10.1029/2022sw003193",
-      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
+      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
       "citations": 153,
       "ingestedAt": "2026-10-06T20:45:27.505Z",
-      "orgId": "national oceanic and atmospheric administration",
+      "orgId": "noaa space weather prediction center",
       "relevanceScore": 0.6
     },
     {
@@ -62846,8 +62851,8 @@
       "org": "University of Arizona",
       "date": "2022-07-07",
       "url": "https://doi.org/10.1126/science.abm1018",
-      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, JP, US, US, US, US, CA, US, US, US, US, US, US, US, US, US, US, US, US, JP, US, IT, IT, US, US, US, US, GB, US, JP, CA, US, US, JP, US, US, US, JP] → US",
-      "citations": 148,
+      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, JP, US, US, US, US, US, CA, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, JP, US, US, IT, US, US, US, US, GB, US, JP, CA, US, US, US, JP, US, US, US, JP] → US",
+      "citations": 147,
       "collaboratingCountries": [
         "CA",
         "GB",
@@ -65087,10 +65092,9 @@
       "org": "Ericsson (Sweden)",
       "date": "2021-12-01",
       "url": "https://doi.org/10.1109/mcomstd.0001.1900021",
-      "countryEvidence": "institution country codes [SE, SE, SE, SE, SE, SE, DE, JP] → SE",
+      "countryEvidence": "institution country codes [SE, SE, SE, SE, SE, SE, JP] → SE",
       "citations": 182,
       "collaboratingCountries": [
-        "DE",
         "JP",
         "SE"
       ],
@@ -74028,7 +74032,7 @@
       "date": "2024-07-01",
       "url": "https://doi.org/10.1109/comst.2024.3421523",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CA, SG] → CN",
-      "citations": 176,
+      "citations": 177,
       "collaboratingCountries": [
         "CA",
         "CN",
@@ -85864,7 +85868,7 @@
       "date": "2025-08-20",
       "url": "https://doi.org/10.1109/tccn.2025.3601015",
       "countryEvidence": "institution country codes [CN, CN, CN, SG, CN, SG, CN, CN, CN, CN, SG, SG, SG, KR] → CN",
-      "citations": 189,
+      "citations": 190,
       "collaboratingCountries": [
         "CN",
         "KR",
@@ -87835,7 +87839,7 @@
       "org": "University of Minnesota",
       "date": "2026-11-09",
       "url": "https://doi.org/10.31274/jhab.26706",
-      "countryEvidence": "institution country codes [US, US, US, US, US] → US",
+      "countryEvidence": "institution country codes [US, US, US, US, US, US] → US",
       "citations": 0,
       "abstract": "In the summer of 2020, the stratospheric ballooning team at xxx developed a versatile flight computer named PTERODACTYL (Payload To Enable Recording Of Data And Communication Telemetry Y (While) Lofted). PTERODACTYL is built on a custom,…",
       "authors": [
@@ -87887,7 +87891,7 @@
       "org": "University of Helsinki",
       "date": "2026-12-01",
       "url": "https://doi.org/10.1051/0004-6361/202662244",
-      "countryEvidence": "institution country codes [FI, FI, CZ, CZ, FI, FI, FI] → FI",
+      "countryEvidence": "institution country codes [FI, FI, CZ, FI, FI, FI] → FI",
       "citations": 0,
       "abstract": "Context. Space weathering (SW) progressively modifies the optical properties of bodies with no atmosphere, enabling surface exposure ages to be inferred from time-dependent spectral changes. Aims. In this study, we develop a…",
       "authors": [
@@ -88557,7 +88561,7 @@
       "date": "2026-11-09",
       "url": "https://doi.org/10.1016/j.actaastro.2026.11.002",
       "countryEvidence": "institution country codes [NL, NL, NL] → NL",
-      "citations": 0,
+      "citations": 1,
       "abstract": "This paper proposes a motion planning approach for a robotic manipulator on a free-floating spacecraft to capture tumbling space debris. The approach combines an improved Proximal Policy Optimization (PPO) algorithm with the…",
       "authors": [
         "Ruipeng Liu",
@@ -89217,7 +89221,7 @@
       "org": "Université de Toulouse",
       "date": "2026-11-09",
       "url": "https://doi.org/10.1002/sat.70095",
-      "countryEvidence": "institution country codes [FR, FR, FR, FR, FR, FR] → FR",
+      "countryEvidence": "institution country codes [FR, FR, FR, FR, FR, FR, FR, FR] → FR",
       "citations": 0,
       "abstract": "Satellite communication services increasingly require more bandwidth to support the growth of capacity‐hungry applications. In response, operators are deploying or exploring higher frequency bands to meet this demand. However, these…",
       "authors": [
@@ -91773,14 +91777,14 @@
     {
       "id": "oa-W4316881791",
       "stage": "innovation",
-      "country": "IT",
+      "country": "CH",
       "provenance": "live",
       "source": "paper",
       "title": "Gaia Data Release 3: Astrometric orbit determination with Markov chain Monte Carlo and genetic algorithms: Systems with stellar, sub-stellar, and planetary mass companions",
       "org": "University of Geneva",
       "date": "2023-06-01",
       "url": "https://doi.org/10.1051/0004-6361/202244161",
-      "countryEvidence": "institution country codes [CH, IT, IT, FR, ES, IT, IT, CH, CH, CH, CH, IT, IT, IT, IT, IT, IT, CH] → IT",
+      "countryEvidence": "institution country codes [CH, IT, FR, ES, IT, CH, CH, CH, CH, IT, IT, IT, CH] → CH",
       "citations": 202,
       "collaboratingCountries": [
         "CH",
@@ -91936,7 +91940,7 @@
       "authors": [
         "Domenico Edoardo Sfasciamuro",
         "Leonardo Pappalardo",
-        "Marco Luigi Ottavi",
+        "Marco Ottavi",
         "Erica Scantamburlo",
         "Emanuele Di Marino",
         "Ivano Verzola"
@@ -91985,7 +91989,6 @@
       "url": "https://doi.org/10.1016/j.vacuum.2026.115930",
       "countryEvidence": "institution country codes [JP, JP, JP, JP, JP] → JP",
       "citations": 0,
-      "abstract": "Performance enhancement is required for the practical application of 100 W -class Hall thrusters using water, a promising propellant for small satellite propulsion systems, as previous studies have shown that their efficiency is typically…",
       "authors": [
         "Masayuki Matsuura",
         "Kento Shirasu",
@@ -93436,7 +93439,7 @@
       "date": "2023-08-08",
       "url": "https://doi.org/10.1109/jiot.2023.3303346",
       "countryEvidence": "institution country codes [CN, CN, CN] → CN",
-      "citations": 148,
+      "citations": 149,
       "ingestedAt": "2026-11-16T22:17:45.454Z",
       "orgId": "beijing university of posts and telecommunications",
       "relevanceScore": 0.6
@@ -93451,7 +93454,7 @@
       "org": "Samsung Semiconductor (United States)",
       "date": "2021-08-01",
       "url": "https://doi.org/10.1109/maes.2021.3072690",
-      "countryEvidence": "institution country codes [US, KR, KR, KR, KR] → KR",
+      "countryEvidence": "institution country codes [US, KR, KR, KR] → KR",
       "citations": 148,
       "collaboratingCountries": [
         "KR",
@@ -93472,7 +93475,7 @@
       "date": "2023-01-16",
       "url": "https://doi.org/10.1038/s42005-022-01123-7",
       "countryEvidence": "institution country codes [FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR] → FR",
-      "citations": 143,
+      "citations": 144,
       "ingestedAt": "2026-11-16T22:17:45.454Z",
       "orgId": "centre national de la recherche scientifique",
       "relevanceScore": 0.6
@@ -93939,10 +93942,10 @@
       "provenance": "live",
       "source": "paper",
       "title": "The Jupiter ICy moons Explorer (JUICE) Mission: Post-Launch Status and Mission Overview",
-      "org": "Centre National de la Recherche Scientifique",
+      "org": "European Space Agency",
       "date": "2026-11-16",
       "url": "https://doi.org/10.1007/s11214-026-01336-0",
-      "countryEvidence": "institution country codes [FR, NL, FR, NL, FR, NL, FR, NL, FR, ES, FR, ES, FR, ES, FR, ES, DE, DE, DE, DE, FR, FR, FR, FR, IT, IT, FR, FR, FR, IT, IT, FR, FR, FR, US, US, US, DE, IT, DE, NL, NL, NL, IT, GB, SE, SE, FR, FR, FR, FR, GB, DE, IT, DE, IL, US, NL, US, US, US, CH, FR, FR, FR, FR, FR, FR, GB, PL, PL, CZ, PT, CH, GB, BE, BE, FR, FR, FR, FR, DE, IT, IT, IT, IT, FR, FR, FR, GB, FR, FR, DE, FR, FR, FR, DE, DE, DE, FR, FR, FR, FR, FR, FR, NL, CN, FR, FR, FR, FR] → FR",
+      "countryEvidence": "institution country codes [FR, NL, FR, NL, FR, NL, FR, NL, FR, ES, FR, ES, FR, ES, FR, ES, DE, FR, DE, FR, DE, FR, DE, FR, FR, FR, FR, FR, IT, IT, FR, FR, FR, IT, IT, FR, FR, FR, US, US, US, DE, IT, DE, NL, NL, NL, IT, GB, SE, SE, FR, FR, FR, GB, DE, IT, DE, IL, US, NL, US, US, US, CH, FR, FR, FR, FR, FR, FR, GB, PL, PL, CZ, PT, CH, GB, BE, BE, FR, FR, FR, DE, IT, IT, IT, IT, FR, FR, FR, GB, FR, FR, DE, FR, FR, FR, DE, DE, DE, FR, FR, FR, FR, FR, FR, NL, CN, FR, FR, FR, FR] → FR",
       "citations": 0,
       "abstract": "The JUpiter ICy Moons Explorer (JUICE) is the first large-class mission in ESA’s Cosmic Vision programme. Proposed in 2007 and selected in 2012, it was launched on 14 April 2023 from Kourou and is now en route towards Jupiter. After…",
       "authors": [
@@ -93972,7 +93975,7 @@
         "US"
       ],
       "ingestedAt": "2026-11-17T16:02:41.378Z",
-      "orgId": "centre national de la recherche scientifique",
+      "orgId": "european space agency",
       "relevanceScore": 0.6
     },
     {
@@ -94121,7 +94124,7 @@
       "org": "National Research Council",
       "date": "2026-11-16",
       "url": "https://doi.org/10.3389/frspt.2026.2011589",
-      "countryEvidence": "institution country codes [IT, IT, IT, IT, IT, IT, IT, IT] → IT",
+      "countryEvidence": "institution country codes [IT, IT, IT, IT, IT, IT, IT] → IT",
       "citations": 0,
       "abstract": "Commercial human spaceflight is broadening access to in-orbit research and enabling a wider range of organizations to evaluate technologies in crewed space environments. For soft radiation shielding, this creates a validation challenge…",
       "authors": [
@@ -94513,9 +94516,9 @@
       "country": "FR",
       "provenance": "live",
       "source": "paper",
-      "title": "Funding Moonshots: Venture Capital & IPOs for Lunar Technology Start-Ups",
+      "title": "Funding moonshots: Venture capital & IPOs for lunar technology start-ups",
       "org": "International Space University",
-      "date": "2026-11-01",
+      "date": "2026-11-17",
       "url": "https://doi.org/10.1016/j.actaastro.2026.11.017",
       "countryEvidence": "institution country codes [FR] → FR",
       "citations": 0,
@@ -94747,7 +94750,7 @@
       "date": "2021-01-04",
       "url": "https://doi.org/10.1038/s41534-020-00327-5",
       "countryEvidence": "institution country codes [US, US, US, US, US, CN, CN, CN, JP] → US",
-      "citations": 142,
+      "citations": 143,
       "collaboratingCountries": [
         "CN",
         "JP",
@@ -98126,7 +98129,7 @@
       "org": "University of Jinan",
       "date": "2026-11-19",
       "url": "https://doi.org/10.1080/00102202.2026.2767153",
-      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
       "abstract": "Boron shows great potential in the high-performance propellant fields due to its high energy density and high calorific value (58.30 kJ/g). But the application of boron is limited by the difficulty of ignition and insufficient combustion.…",
       "authors": [
@@ -98540,7 +98543,7 @@
       "org": "Physical Research Laboratory",
       "date": "2026-11-16",
       "url": "https://doi.org/10.1088/1674-4527/ae9041",
-      "countryEvidence": "institution country codes [IN, IN, IN, IN, IN, IN, IN, IN, US, IN] → IN",
+      "countryEvidence": "institution country codes [IN, IN, IN, IN, IN, IN, IN, US, US, IN] → IN",
       "citations": 0,
       "abstract": "The Imaging Infra-Red Spectrometer (IIRS) on-board Chandrayaan-2 has provided high-resolution images (80 m pixel −1) of the lunar surface since 2019. Utilizing the instrument’s extended spectral range (0.7–5.0 μ m), this study retrieves…",
       "authors": [
@@ -98960,7 +98963,7 @@
       "org": "Space Sciences Laboratory",
       "date": "2026-11-20",
       "url": "https://doi.org/10.1007/s11214-026-01339-x",
-      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, BE, BE, BE] → US",
+      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, BE, BE, BE] → US",
       "citations": 2,
       "abstract": "The GeoCoronal Imager (GCI) onboard the Carruthers Geocorona Observatory is the primary scientific instrument of the mission. It is designed to measure far ultraviolet light at 121.6 nm Lyman- $\\alpha $ α (Ly- $\\alpha $ α) emitted by…",
       "authors": [
@@ -99673,14 +99676,14 @@
     {
       "id": "oa-W7237085909",
       "stage": "innovation",
-      "country": "TW",
+      "country": "VN",
       "provenance": "live",
       "source": "paper",
       "title": "A QOS-aware satellite handover method for the LEO satellite network using the analytic hierarchy process",
       "org": "National Cheng Kung University",
       "date": "2026-11-20",
       "url": "https://doi.org/10.1016/j.phycom.2026.103477",
-      "countryEvidence": "institution country codes [TW, TW, VN, VN] → TW",
+      "countryEvidence": "institution country codes [TW, TW, VN, VN, VN] → VN",
       "citations": 0,
       "authors": [
         "Chung-Ming Huang",
@@ -99835,24 +99838,20 @@
     {
       "id": "oa-W7237345591",
       "stage": "innovation",
-      "country": "AR",
+      "country": "IT",
       "provenance": "live",
       "source": "paper",
       "title": "The Italian Space Legislation amid the Constellation of National Space Laws: Which direction does it point to?",
       "org": "University of Palermo",
       "date": "2026-11-18",
       "url": "https://doi.org/10.1163/22116133-03501017",
-      "countryEvidence": "institution country codes [AR, IT] → AR",
+      "countryEvidence": "institution country codes [IT] → IT",
       "citations": 0,
       "abstract": "This article examines Italy’s Law No. 89/2025 as both a vehicle for implementing obligations under the international space treaties and a strategic instrument shaping Italy’s role within the expanding landscape of national space laws. The…",
       "authors": [
         "Diego Mauri"
       ],
       "venue": "The Italian Yearbook of International Law Online",
-      "collaboratingCountries": [
-        "AR",
-        "IT"
-      ],
       "ingestedAt": "2026-11-22T19:39:55.836Z",
       "orgId": "university of palermo",
       "relevanceScore": 0.6
@@ -100931,7 +100930,7 @@
         "Yaram, Sai Deepika Reddy"
       ],
       "classification": "C12M35/04, C12M41/40, C12M41/46, C12M41/48, B64G7/00",
-      "abstract": "[0000]    Various examples are provided for characterization of various biophysical properties of biological cells exposed to microgravity conditions. In one example, a method includes placing a cell sample into one or more microcentrifuge…",
+      "abstract": "Various examples are provided for characterization of various biophysical properties of biological cells exposed to microgravity conditions. In one example, a method includes placing a cell sample into one or more microcentrifuge tubes;…",
       "ingestedAt": "2026-11-24T08:32:24.648Z",
       "orgId": "west virginia university board of governors on behalf of west virginia university",
       "relevanceScore": 0.85
@@ -101685,9 +101684,9 @@
       "country": "DE",
       "provenance": "live",
       "source": "paper",
-      "title": "Influence of lunar regolith simulant type on Plume-regolith ejecta kinematics under hypersonic jet impingement in near vacuum",
+      "title": "Influence of lunar regolith simulant type on plume-regolith ejecta kinematics under hypersonic jet impingement in near vacuum",
       "org": "Technische Universität Dresden",
-      "date": "2026-11-01",
+      "date": "2026-11-23",
       "url": "https://doi.org/10.1016/j.actaastro.2026.11.021",
       "countryEvidence": "institution country codes [GB, GB, DE, DE, DE, DE, FR, NL, FR, NL] → DE",
       "citations": 0,
@@ -102518,7 +102517,7 @@
       "org": "Goddard Space Flight Center",
       "date": "2026-11-25",
       "url": "https://doi.org/10.1029/2026ja035994",
-      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
+      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US] → US",
       "citations": 0,
       "abstract": "Earth's atmosphere is constantly bombarded by micrometeoroids originating from asteroids and comets. Upon atmospheric entry, these particles undergo ablation, a process in which they are eroded and vaporized. In collisions with air…",
       "authors": [
@@ -102667,7 +102666,7 @@
       "org": "National Observatory",
       "date": "2026-11-25",
       "url": "https://doi.org/10.3847/2041-8213/aebec9",
-      "countryEvidence": "institution country codes [BR, BR, BR, BR, FR, BR, BR, BR, BR, BR, BR, CN, CN, TW, TW, FR, TW, CN, IL, TW, TW, TR, ID, TR, ID, TR, ID] → BR",
+      "countryEvidence": "institution country codes [BR, BR, BR, FR, BR, BR, BR, BR, CN, CN, TW, TW, FR, TW, CN, IL, TW, TW, TR, ID, TR, ID, TR, ID] → BR",
       "citations": 0,
       "abstract": "Neptune Trojans, which are small solar system objects at the Lagrangian points of this ice giant, are a key piece in understanding the dynamical evolution of Neptune and the formation of the solar system. Despite the very limited knowledge…",
       "authors": [
@@ -103730,11 +103729,11 @@
       "country": "IN",
       "provenance": "live",
       "source": "paper",
-      "title": "Ergodic Capacity Analysis of UAV Assisted STAR-RIS-NOMA System with Hardware Impairments",
+      "title": "Ergodic capacity analysis of UAV assisted STAR-RIS-NOMA system with hardware impairments",
       "org": "Jawaharlal Nehru Technological University, Kakinada",
-      "date": "2026-11-26",
+      "date": "2026-12-01",
       "url": "https://doi.org/10.1088/2631-8695/aec764",
-      "countryEvidence": "institution country codes [IN, IN, IN, IN] → IN",
+      "countryEvidence": "institution country codes [IN, IN, IN, IN, IN] → IN",
       "citations": 0,
       "abstract": "Unmanned aerial vehicles (UAVs), Simultaneously Transmitting and Reflecting Reconfigurable Intelligent Surfaces (SRIS), and non-orthogonal multiple access (NOMA) are advanced technologies that enhance coverage, spectral efficiency, and…",
       "authors": [
@@ -104599,7 +104598,7 @@
       "org": "Chinese Academy of Sciences",
       "date": "2026-11-27",
       "url": "https://doi.org/10.1007/s40328-026-00525-1",
-      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN] → CN",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
       "authors": [
         "Zhouming Yang",
@@ -105117,17 +105116,17 @@
       "provenance": "live",
       "source": "paper",
       "title": "Cybersecurity of Satellite Communications Systems: A Comprehensive Survey of the Space, Ground, and Links Segments",
-      "org": "UNSW Canberra",
+      "org": "UNSW Sydney",
       "date": "2024-06-03",
       "url": "https://doi.org/10.1109/comst.2024.3408277",
-      "countryEvidence": "institution country codes [AU, AU, US] → AU",
+      "countryEvidence": "institution country codes [AU, AU, AU, AU, US] → AU",
       "citations": 147,
       "collaboratingCountries": [
         "AU",
         "US"
       ],
       "ingestedAt": "2026-11-28T11:57:16.876Z",
-      "orgId": "unsw canberra",
+      "orgId": "unsw sydney",
       "relevanceScore": 0.6
     },
     {
@@ -105149,14 +105148,14 @@
     {
       "id": "oa-W7240554109",
       "stage": "innovation",
-      "country": "MY",
+      "country": "IR",
       "provenance": "live",
       "source": "paper",
       "title": "Energy-efficient resource allocation for aerial-assisted internet of things networks using deep reinforcement learning",
       "org": "Tun Hussein Onn University of Malaysia",
       "date": "2026-12-01",
       "url": "https://doi.org/10.11591/ijai.v15.i6.pp5299-5311",
-      "countryEvidence": "institution country codes [IR, IN, CN, MY, JO, US, PK, MY] → MY",
+      "countryEvidence": "institution country codes [IR, IN, CN, MY, JO, US, IR, PK, MY] → IR",
       "citations": 0,
       "abstract": "Networks based on the internet of things (IoT) face many challenges, including the battery power limitation and the transmission sensors range. Also, a new technology mode is needed to spread the IoT platform, reduce delay, optimize costs,…",
       "authors": [
@@ -105780,7 +105779,7 @@
       "title": "The Starlink spacecraft radar cross-section diurnal dynamics study based on Irkutsk Incoherent Scatter Radar data",
       "org": "Institute of Solar-Terrestrial Physics",
       "date": "2026-11-28",
-      "url": "https://doi.org/10.12737/szf-124202615",
+      "url": "https://doi.org/10.12737/stp-124202615",
       "countryEvidence": "institution country codes [RU, RU] → RU",
       "citations": 0,
       "abstract": "Starlink satellite radar measurements conducted with the Irkutsk Incoherent Scatter Radar (IISR) from 2019 to 2025 were analyzed. The echo power mean diurnal dynamics was derived and found to have a bimodal structure. Since the analysis…",
@@ -105788,7 +105787,7 @@
         "Vladimir Ivonin",
         "В. П. Лебедев"
       ],
-      "venue": "Solnechno-Zemnaya Fizika",
+      "venue": "Solar-Terrestrial Physics",
       "ingestedAt": "2026-11-30T13:33:00.891Z",
       "orgId": "institute of solar terrestrial physics",
       "relevanceScore": 0.6
@@ -106369,8 +106368,8 @@
       "org": "National Observatory",
       "date": "2026-11-30",
       "url": "https://doi.org/10.3847/1538-4357/aeb804",
-      "countryEvidence": "institution country codes [BR, BR, BR, BR, BR, BR, BR, BR, BR, BR, BR, BR, BR, BR, BR, ES, FR] → BR",
-      "citations": 1,
+      "countryEvidence": "institution country codes [BR, BR, BR, BR, BR, BR, BR, BR, BR, BR, ES, FR] → BR",
+      "citations": 2,
       "abstract": "The 3D shapes of trans-Neptunian objects (TNOs) are notoriously difficult to determine due to their slow orbital motion and minimal variations in aspect angle over human timescales. To overcome this geometric degeneracy, we developed a…",
       "authors": [
         "G. Margoti",
@@ -106673,10 +106672,10 @@
       "provenance": "live",
       "source": "paper",
       "title": "Characterization of thermal control coatings under 95 keV electron exposure",
-      "org": "Kirtland Air Force Base",
+      "org": "U.S. Air Force Research Laboratory Space Vehicles Directorate",
       "date": "2026-11-30",
       "url": "https://doi.org/10.1007/s12567-026-00785-1",
-      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US] → US",
+      "countryEvidence": "institution country codes [US, US, US, US, US, US] → US",
       "citations": 0,
       "abstract": "External spacecraft materials play an important role in satellite protection from the harsh space environment. Thermal control coatings (TCCs) are key components of a spacecraft’s thermal control system, establishing a required temperature…",
       "authors": [
@@ -106689,7 +106688,7 @@
       ],
       "venue": "CEAS Space Journal",
       "ingestedAt": "2026-12-02T01:34:52.878Z",
-      "orgId": "kirtland air force base",
+      "orgId": "u s air force research laboratory space vehicles directorate",
       "relevanceScore": 0.6
     },
     {
@@ -107249,14 +107248,14 @@
     {
       "id": "oa-W7241984667",
       "stage": "innovation",
-      "country": null,
+      "country": "FR",
       "provenance": "live",
       "source": "paper",
       "title": "Breaking the threshold barrier in orbital similarity metrics",
-      "org": "",
+      "org": "Centre National de la Recherche Scientifique",
       "date": "2026-12-02",
       "url": "https://doi.org/10.1051/0004-6361/202660379",
-      "countryEvidence": "no institution country on record",
+      "countryEvidence": "institution country codes [FR, FR, FR, FR, FR, RO, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR] → FR",
       "citations": 0,
       "abstract": "Meteor shower identification relies on D-criteria or D-metrics --- functions that measure how similar two orbits are. Despite decades of use, no consensus exists on which criterion performs best, because published comparisons evaluate only…",
       "authors": [
@@ -107266,7 +107265,12 @@
         "Jérémie Vaubaillon"
       ],
       "venue": "Astronomy and Astrophysics",
+      "collaboratingCountries": [
+        "FR",
+        "RO"
+      ],
       "ingestedAt": "2026-12-03T02:12:02.173Z",
+      "orgId": "centre national de la recherche scientifique",
       "relevanceScore": 0.6
     },
     {
@@ -108398,7 +108402,7 @@
       "date": "2024-11-27",
       "url": "https://doi.org/10.1109/comst.2024.3507019",
       "countryEvidence": "institution country codes [US, US, US] → US",
-      "citations": 138,
+      "citations": 140,
       "ingestedAt": "2026-12-03T02:12:02.173Z",
       "orgId": "new jersey institute of technology",
       "relevanceScore": 0.6
@@ -109500,7 +109504,7 @@
       "org": "NSF NOIRLab",
       "date": "2026-12-03",
       "url": "https://doi.org/10.3847/2041-8213/aec1cc",
-      "countryEvidence": "institution country codes [US, FR, FR, FR, US, US, US, US, ES, ES, US, US, US, US, CL, US, US, CL, US, DE, CL] → US",
+      "countryEvidence": "institution country codes [US, US, US, US, US, ES, ES, US, US, US, US, CL, US, US, CL, US, DE, CL] → US",
       "citations": 0,
       "abstract": "Asteroid 2026 LO4 is the first known object that is co-orbital with Venus with a low to moderate eccentricity of 0.19, making it a rare Atira-type asteroid that does not cross Earth’s or Mercury’s orbit. This is unlike the other known…",
       "authors": [
@@ -109516,7 +109520,6 @@
         "CL",
         "DE",
         "ES",
-        "FR",
         "US"
       ],
       "ingestedAt": "2026-12-04T14:58:14.637Z",
@@ -110029,7 +110032,7 @@
       "source": "paper",
       "title": "Multi-rate cooperative attitude control for variable-center-of-mass satellites in very low Earth orbit",
       "org": "Dalian University of Technology",
-      "date": "2026-12-01",
+      "date": "2026-12-04",
       "url": "https://doi.org/10.1016/j.actaastro.2026.12.003",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
@@ -110089,6 +110092,7 @@
       "url": "https://doi.org/10.1016/j.actaastro.2026.11.037",
       "countryEvidence": "institution country codes [DE, DE, DE] → DE",
       "citations": 0,
+      "abstract": "Exploring small celestial bodies, such as comets and asteroids, is a growing area of interest within the research community. Characterizing the body’s properties, such as its gravitational field, is often linked to orbit determination for…",
       "authors": [
         "David Meßmann",
         "Ramin T. Geshnizjani",
@@ -110967,7 +110971,7 @@
       "source": "paper",
       "title": "Electrostatic GEO debris collector: design, dynamics, and prospects",
       "org": "Samara National Research University",
-      "date": "2026-12-01",
+      "date": "2026-12-04",
       "url": "https://doi.org/10.1016/j.actaastro.2026.12.006",
       "countryEvidence": "institution country codes [RU, RU] → RU",
       "citations": 0,
@@ -111265,7 +111269,7 @@
       "source": "paper",
       "title": "Durable and Regenerable complex multi-metal oxides for hybrid rocket engines: a step beyond noble metal catalysts",
       "org": "University of Naples Federico II",
-      "date": "2026-12-01",
+      "date": "2026-12-05",
       "url": "https://doi.org/10.1016/j.ast.2026.114511",
       "countryEvidence": "institution country codes [IT, IT, IT, IT, IT, IT, IT] → IT",
       "citations": 0,
@@ -111312,7 +111316,7 @@
       "source": "paper",
       "title": "A Hybrid Deep Zebra-Driven Reinforcement Learning for task offloading in UAV-enabled Multi-Access Edge Computing",
       "org": "Haliç University",
-      "date": "2026-12-01",
+      "date": "2026-12-05",
       "url": "https://doi.org/10.1016/j.future.2026.108954",
       "countryEvidence": "institution country codes [TR, TR] → TR",
       "citations": 0,
@@ -111365,7 +111369,7 @@
       "source": "paper",
       "title": "Joint 3D deployment and offloading optimization for latency minimization in UAV-assisted MEC systems",
       "org": "Xi’an University of Posts and Telecommunications",
-      "date": "2026-12-01",
+      "date": "2026-12-05",
       "url": "https://doi.org/10.1016/j.comnet.2026.112994",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
@@ -111515,13 +111519,13 @@
       "id": "oa-W7223793912",
       "stage": "innovation",
       "country": "CN",
-      "provenance": "auto",
+      "provenance": "live",
       "source": "paper",
       "title": "Robust LEO gateway-region planning for 6G NTN return paths under spatial service-priority uncertainty",
-      "org": "School of Transportation Information Engineering",
+      "org": "Yunnan Jiaotong Polytechnic University",
       "date": "2026-12-06",
       "url": "https://doi.org/10.1038/s41598-026-82318-8",
-      "countryEvidence": "inferred from raw affiliation text \"School of Transportation Information Engineering, Yunnan Jiaotong Polytechnic University, Kunming, China\" → CN",
+      "countryEvidence": "institution country codes [CN, CN, CN] → CN",
       "citations": 0,
       "abstract": "Gateway-region planning depends on orbital opportunity and spatial service priorities. We compare established objectives across three low-Earth-orbit references, four priority maps, 368 demand nodes and 400 candidate regions. Independent…",
       "authors": [
@@ -111531,7 +111535,7 @@
       ],
       "venue": "Scientific Reports",
       "ingestedAt": "2026-12-07T18:48:29.861Z",
-      "orgId": "school of transportation information engineering",
+      "orgId": "yunnan jiaotong polytechnic university",
       "relevanceScore": 0.6
     },
     {
@@ -111928,6 +111932,718 @@
       "countryEvidence": "matched \"Australia\" (auto-classified from Google News RSS, unverified)",
       "abstract": "Viasat wins $80M AUD Australia defence satellite contract Investing.com",
       "ingestedAt": "2026-12-08T06:46:47.329Z",
+      "relevanceScore": 0.7
+    },
+    {
+      "id": "oa-W7130711071",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "HAP networks for the future: Applications in sensing, computing, and communication",
+      "org": "",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.1016/j.compeleceng.2026.111704",
+      "countryEvidence": "no institution country on record",
+      "citations": 3,
+      "authors": [
+        "Sultan Çoğay",
+        "Talip Tolga Sarı",
+        "Muhammad Nadeem Ali",
+        "Byung-Seo Kim",
+        "Gökhan Seçinti"
+      ],
+      "venue": "Computers & Electrical Engineering",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247535934",
+      "stage": "innovation",
+      "country": "IN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Dynamic character of volatile sequestration at lunar polar simple craters",
+      "org": "Indian Institute of Technology Kanpur",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.1038/s44453-026-00067-4",
+      "countryEvidence": "institution country codes [IN, IN] → IN",
+      "citations": 0,
+      "abstract": "Volatile sequestration at the lunar poles is being actively explored due to its resource potential. The absence of direct sunlight in permanently shadowed regions (PSRs) leads to very low surface temperatures (<110 K), making PSRs suitable…",
+      "authors": [
+        "Mishal K T",
+        "D. Dhingra"
+      ],
+      "venue": "npj Space Exploration",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "indian institute of technology kanpur",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247538119",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "Collinear equilibrium points and periodic orbits using PSO technique in the framework of the modified ER3BP",
+      "org": "",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.1007/s12648-026-04284-1",
+      "countryEvidence": "no institution country on record",
+      "citations": 0,
+      "authors": [
+        "Bangaru Ramaprasadu",
+        "Rajib Mia",
+        "Vijil Kumar"
+      ],
+      "venue": "Indian Journal of Physics",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247540394",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Cooperative Adaptive Encirclement Algorithm for Multi-Spacecraft with Online Evasion Index Identification",
+      "org": "Space Engineering University",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.3390/aerospace13121153",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
+      "citations": 0,
+      "abstract": "To address the problem of multiple spacecraft cooperatively encircling a non-cooperative target with unknown evasion strategies, this paper proposes a receding-horizon optimization-based encirclement method that integrates online escape…",
+      "authors": [
+        "Ruixin Wang",
+        "Lurui Xia",
+        "Hua Chai",
+        "Lin Lu",
+        "Hang Ding"
+      ],
+      "venue": "Aerospace",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "space engineering university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247551651",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "СИНТЕЗ АНАЛИТИЧЕСКОГО ЗАКОНА ЗАДЕРЖКИ ПАКЕТОВ В ГИБРИДНЫХ СИСТЕМАХ СВЯЗИ МЕТОДОМ ГРАММАТИЧЕСКОЙ ЭВОЛЮЦИИ",
+      "org": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Сибирский государственный университет науки и технологий имени академика М. Ф. Решетнева»",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.17513/snt.41021",
+      "countryEvidence": "no institution country on record",
+      "citations": 0,
+      "abstract": "Многие современные системы связи являются гибридными и обычно включают наземный, стратосферный и космический сегменты, что приводит к неравномерному распределению трафика, ограниченной пропускной способности каналов. Для проектирования…",
+      "authors": [
+        "А.Е. Сопов",
+        "Е.А. Сопов",
+        "К.Э. Гаипов"
+      ],
+      "venue": "Современные наукоемкие технологии (Modern High Technologies)",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "федеральное государственное бюджетное образовательное учреждение высшего образования сибирский государственный университет науки и технологий имени академика м ф решетнева",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247559718",
+      "stage": "innovation",
+      "country": "LU",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Convergence of Non-Terrestrial to 6G Mobile Technology: An Outlook from Satellite Operators",
+      "org": "University of Luxembourg",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.3390/network6040113",
+      "countryEvidence": "institution country codes [IT, IT, IT, IT, LU, LU, LU, LU, LU, LU, ES, LU, ES, ES, ES, ES, DE, DE] → LU",
+      "citations": 0,
+      "abstract": "3GPP Release 17 initiated the integration of non-terrestrial networks (NTNs) into the 5G radio access network (RAN), advancing the convergence of terrestrial and non-terrestrial systems toward 5G-Advanced and 6G. This outlook paper…",
+      "authors": [
+        "Alberto Gotta",
+        "Pietro Cassará",
+        "Mohammed Al-Ansi",
+        "Jorge Querol",
+        "Eva Lagunas",
+        "Nuria Trujillo"
+      ],
+      "venue": "Network",
+      "collaboratingCountries": [
+        "DE",
+        "ES",
+        "IT",
+        "LU"
+      ],
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "university of luxembourg",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247604932",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Irradiation of Radiator Working Fluids Relevant to Fission Surface Power",
+      "org": "Glenn Research Center",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.1080/00295450.2026.2751328",
+      "countryEvidence": "institution country codes [US, US, US, US, US] → US",
+      "citations": 0,
+      "abstract": "Thermal radiators are an essential component of thermal management in space systems. They can be designed to operate under various conditions: temperature levels, working fluids, gravity, atmospheres, orientations, and so on. Modern…",
+      "authors": [
+        "Greeta J. Thaikattil",
+        "Tyler R. Steiner",
+        "James L. Sanzi",
+        "Brandon Augustus Wilson"
+      ],
+      "venue": "Nuclear Technology",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "glenn research center",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247626903",
+      "stage": "innovation",
+      "country": "ID",
+      "provenance": "live",
+      "source": "paper",
+      "title": "MENDORONG BANDAR ANTARIKSA BIAK SEBAGAI PENGUNGKIT EKONOMI INDONESIA TIMUR",
+      "org": "National Research and Innovation Agency",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.37145/jak.v10i2.1053",
+      "countryEvidence": "institution country codes [ID, ID] → ID",
+      "citations": 0,
+      "abstract": "Pengembangan Bandar Antariksa di Kabupaten Biak Numfor Provinsi Papua merupakan bagian dari agenda strategis Indonesia untuk memperkuat kemandirian nasional di bidang teknologi antariksa sekaligus sebagai strategi untuk mendorong…",
+      "authors": [
+        "Ade Purwanto",
+        "Agitta Rianaris"
+      ],
+      "venue": "Jurnal Analis Kebijakan",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "national research and innovation agency",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247632740",
+      "stage": "innovation",
+      "country": "IT",
+      "provenance": "live",
+      "source": "paper",
+      "title": "CubeSat experiment for magnetic shielding",
+      "org": "Free University of Bozen-Bolzano",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.1007/s12567-026-00795-z",
+      "countryEvidence": "institution country codes [IT, IT] → IT",
+      "citations": 0,
+      "authors": [
+        "Rosario Pullano",
+        "Daniela Zendoli"
+      ],
+      "venue": "CEAS Space Journal",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "free university of bozen bolzano",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247670300",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "Sovereignty in Orbit: Re-engineering National Space Security for Defense Ministries in the Era of Combat Space",
+      "org": "",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.54878/fg1r4h93",
+      "countryEvidence": "no institution country on record",
+      "citations": 0,
+      "abstract": "This paper re-engineers the concept of national space security in light of the geostrategic shift from “civilian space” to “combat space” as the fifth operational domain. It focuses on the requirements for defense ministries to build…",
+      "authors": [
+        "Mohamed Abdelhakam"
+      ],
+      "venue": "Emirati Journal of Law and Policing Studies",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247684245",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "Comparative Analysis of Metaheuristic Optimization Methods for Launch Vehicle Design",
+      "org": "",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.21528/lnlm-vol24-no2-art3",
+      "countryEvidence": "no institution country on record",
+      "citations": 0,
+      "abstract": "This study investigates the minimization of Gross Lift-Off Weight (GLOW) in a two-stage launch vehicle using bio-inspired optimization. A physics-based rocket model was developed by coupling propulsion calculations from NASA Chemical…",
+      "authors": [
+        "Pedro Costa",
+        "Filipe Ieda Fazanaro",
+        "Romis Attux"
+      ],
+      "venue": "Learning and Nonlinear Models",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247784701",
+      "stage": "innovation",
+      "country": "SK",
+      "provenance": "live",
+      "source": "paper",
+      "title": "On the Relationship between Meteor Showers 20/COM, 32/DLM, 90/JCO, and 506/FEV",
+      "org": "Astronomical Institute of the Slovak Academy of Sciences",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.3847/1538-3881/aec1d4",
+      "countryEvidence": "institution country codes [SK, SK, PL, FR, NL] → SK",
+      "citations": 0,
+      "abstract": "This article examines a hypothesis concerning a group of similar meteor showers comprising the 20/COM, 32/DLM, 90/JCO, and 506/FEV streams. In the academic literature, various views on this matter can be found, ranging from the view that…",
+      "authors": [
+        "L. Neslušan",
+        "Mária Hajduková Jr.",
+        "Tadeusz Jan Jopek",
+        "Regina Rudawska"
+      ],
+      "venue": "The Astronomical Journal",
+      "collaboratingCountries": [
+        "FR",
+        "NL",
+        "PL",
+        "SK"
+      ],
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "astronomical institute of the slovak academy of sciences",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247802666",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+      "org": "",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.1038/d41586-026-03733-5",
+      "countryEvidence": "no institution country on record",
+      "citations": 0,
+      "authors": [
+        "Alexandra Witze"
+      ],
+      "venue": "Nature",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247804561",
+      "stage": "innovation",
+      "country": "KR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Vision-Guided Autonomous Capture of a Free-Floating Payload Using Geometry-Consistent Velocity Estimation and Model-Propagated Safety Braking",
+      "org": "Kunsan National University",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.3390/app162312130",
+      "countryEvidence": "institution country codes [KR, KR, KR, KR] → KR",
+      "citations": 0,
+      "abstract": "Vision-based capture of cooperative free-floating payloads requires reliable relative-motion estimates and constraint-compliant braking during terminal approach. We present a MuJoCo-evaluated architecture combining geometry-consistent…",
+      "authors": [
+        "Ilhak Ban",
+        "Gwangmin Kim",
+        "Hyunbum Park",
+        "Kilsu Park"
+      ],
+      "venue": "Applied Sciences",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "kunsan national university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247588831",
+      "stage": "innovation",
+      "country": "IN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Investigation on Thermocatalytic Activity of High Entropy Oxide for the Decomposition of Ammonium Perchlorate",
+      "org": "Sardar Patel University",
+      "date": "2026-12-06",
+      "url": "https://doi.org/10.1002/prep.70329",
+      "countryEvidence": "institution country codes [IN, IN, IN, IN] → IN",
+      "citations": 0,
+      "abstract": "Ammonium perchlorate (AP) is an oxidizer used in solid propellants, and its thermal decomposition behaviour critically governs the burning rate, ignition characteristics, and overall propellant properties. This study investigates the…",
+      "authors": [
+        "Ketan Chillal",
+        "Ruksana R. Sirach",
+        "Pragnesh N. Dave",
+        "Jignesh Valand"
+      ],
+      "venue": "Propellants Explosives Pyrotechnics",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "sardar patel university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247604487",
+      "stage": "innovation",
+      "country": "UA",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Distributed-To-Lumped Nonlinear Modeling of Low-Frequency Combustion Instability in Liquid-Propellant Rocket Engines",
+      "org": "National Academy of Sciences of Ukraine",
+      "date": "2026-12-06",
+      "url": "https://doi.org/10.1080/00102202.2026.2768403",
+      "countryEvidence": "institution country codes [UA] → UA",
+      "citations": 0,
+      "abstract": "A chamber-level framework is developed for compact, low-frequency combustion instability in liquid-propellant rocket engines. Cross-sectional averaging identifies acoustic inertance and compliance as spatial integrals; a scaled…",
+      "authors": [
+        "В. В. Гоцуленко"
+      ],
+      "venue": "Combustion Science and Technology",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "national academy of sciences of ukraine",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247655092",
+      "stage": "innovation",
+      "country": "AU",
+      "provenance": "live",
+      "source": "paper",
+      "title": "The rights of the Moon and a ‘planetary turn’ for archaeology",
+      "org": "Flinders University",
+      "date": "2026-12-06",
+      "url": "https://doi.org/10.1080/03122417.2026.2749959",
+      "countryEvidence": "institution country codes [AU] → AU",
+      "citations": 0,
+      "abstract": "This response looks at the rights of the Moon in the face of proposals for lunar mining and permanent habitation. The Moon can be regarded as a being with agency and ecology, rather than an aggregate of minerals to be exploited. I propose…",
+      "authors": [
+        "Alice Gorman"
+      ],
+      "venue": "Australian Archaeology",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "flinders university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247698588",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "A Frequency-Aware xLSTM–Transformer Model for Satellite Solar-Array Current Prediction",
+      "org": "Innovation Academy for Microsatellites of Chinese Academy of Sciences",
+      "date": "2026-12-06",
+      "url": "https://doi.org/10.3390/a19121081",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 0,
+      "abstract": "Under the combined effects of solar incidence angle, solar-array temperature, and orbital conditions, the output current of a satellite solar array varies in a highly nonlinear and nonstationary manner. This study develops an…",
+      "authors": [
+        "Zhendong Gao",
+        "Wen Chen",
+        "Lu Li"
+      ],
+      "venue": "Algorithms",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "innovation academy for microsatellites of chinese academy of sciences",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247763956",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "Challenges in Human Exploration of Mars: A Short Review",
+      "org": "",
+      "date": "2026-12-06",
+      "url": "https://doi.org/10.63148/01.2026046",
+      "countryEvidence": "no institution country on record",
+      "citations": 0,
+      "abstract": "Human missions to Mars have been studied for decades, yet no crew has travelled beyond the Moon. This short review synthesises the technical literature on four challenges that most constrain near-term crewed exploration: interplanetary…",
+      "authors": [
+        "Alan Aylward"
+      ],
+      "venue": "Journal of Interdisciplinary and Multidisciplinary Research",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247705344",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Multi-step versus one-step precise orbit and clock determination of CENTISPACE™ LEO satellites for LeGNSS PPP using a regional ground network",
+      "org": "Wuhan University",
+      "date": "2026-12-05",
+      "url": "https://doi.org/10.1007/s10291-026-02189-4",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 0,
+      "authors": [
+        "Qiang Li",
+        "Tao Geng",
+        "Xie Xin",
+        "Long Yang",
+        "Ya’nan Qin",
+        "Hanlin Chen"
+      ],
+      "venue": "GPS Solutions",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "wuhan university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247595010",
+      "stage": "innovation",
+      "country": "RU",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Regarding the Need for International Legal Regulation of Satellite Mega-Constellations in Low Earth Orbit",
+      "org": "Moscow State Institute of International Relations",
+      "date": "2026-12-03",
+      "url": "https://doi.org/10.24833/2073-8420-2026-3-80-84-92",
+      "countryEvidence": "institution country codes [RU] → RU",
+      "citations": 0,
+      "abstract": "Introduction. The article substantiates the need to establish a special international legal regime governing the operation of satellite mega-constellations in low Earth orbit. The rapid increase in the number of space objects operated…",
+      "authors": [
+        "N. E. Avakyan"
+      ],
+      "venue": "Journal of Law and Administration",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "moscow state institute of international relations",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247575598",
+      "stage": "innovation",
+      "country": "KR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Analytical solution to maximize the stabilization period for spin-to-spin maneuvers",
+      "org": "Agency for Defense Development",
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.asr.2026.12.010",
+      "countryEvidence": "institution country codes [KR, KR] → KR",
+      "citations": 0,
+      "authors": [
+        "Shinhye Moon",
+        "Donghun Lee"
+      ],
+      "venue": "Advances in Space Research",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "agency for defense development",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247576611",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "The Artemis II heat shield decision: Research culture and capability, the construction of risk, and organizational responses to ambiguous threats",
+      "org": "",
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.jsse.2026.11.009",
+      "countryEvidence": "no institution country on record",
+      "citations": 0,
+      "authors": [
+        "Charles J. Camarda"
+      ],
+      "venue": "Journal of Space Safety Engineering",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247673359",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Editorial from Guest Editors of Special Issue on Space Robots: Dynamics, Perception, Planning, and Control",
+      "org": "Harbin Institute of Technology",
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1007/s42064-026-0345-1",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
+      "citations": 0,
+      "authors": [
+        "Meibao Yao",
+        "Xueming Xiao",
+        "Guangtao Ran",
+        "Youmin Gong"
+      ],
+      "venue": "Astrodynamics",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "harbin institute of technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247806172",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "Challenges in developing means for protecting spacecraft against space debris particles",
+      "org": "",
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.12.016",
+      "countryEvidence": "no institution country on record",
+      "citations": 0,
+      "authors": [
+        "Victoria V. Svotina"
+      ],
+      "venue": "Acta Astronautica",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247680980",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "On-orbit demonstration of co-frequency co-time full-duplex for satellite communications",
+      "org": "Peking University",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.1007/s11432-026-5130-7",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 0,
+      "authors": [
+        "Bingli Jiao",
+        "Jingze Ding",
+        "Shihao Han",
+        "Lifeng Lin",
+        "Chenbo Wang",
+        "Zijian Zhou"
+      ],
+      "venue": "Science China Information Sciences",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "peking university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7247810366",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "User-level cooperative beam hopping and resource allocation in multi-layer LEO satellite networks",
+      "org": "Huazhong University of Science and Technology",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.1007/s11432-026-5218-y",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 0,
+      "authors": [
+        "Zhuang Yao",
+        "Lixia Xiao",
+        "Jiaxi Zhou",
+        "Yue Cao",
+        "Zhengyu Song",
+        "Tao Jiang"
+      ],
+      "venue": "Science China Information Sciences",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "huazhong university of science and technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7237005298",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "A Distributed Routing and Load Balancing Optimization Method for Inclined-Orbit Constellations",
+      "org": "Harbin Institute of Technology",
+      "date": "2026-11-20",
+      "url": "https://doi.org/10.1109/tnsm.2026.3756107",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, SG] → CN",
+      "citations": 0,
+      "abstract": "Traditional distributed routing algorithms do not explicitly account for the virtual-node displacement introduced by nonzero phase factors in inclined-orbit constellations. This mismatch can cause routing deviation, while uneven traffic…",
+      "authors": [
+        "Chenyu Wu",
+        "Kexin Zhang",
+        "Shuai Han",
+        "Qiuyue Nie",
+        "Tony Q. S. Quek"
+      ],
+      "venue": "IEEE Transactions on Network and Service Management",
+      "collaboratingCountries": [
+        "CN",
+        "SG"
+      ],
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "harbin institute of technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "nsf-2629027",
+      "stage": "investment",
+      "country": "US",
+      "provenance": "live",
+      "source": "grant",
+      "title": "EAGER: Feynman Path Integral Development of Quantum Q-Learning and Quantum Adaptive Critic Methods",
+      "org": "Wichita State University",
+      "date": "2026-12-07",
+      "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2629027",
+      "amountUsd": 300000,
+      "countryEvidence": "NSF awardee country US",
+      "abstract": "Reinforcement learning is becoming increasingly important in science and engineering applications and involves receiving rewards for good decisions and penalties for bad ones. The fundamental issue is that as the number of possible…",
+      "authors": [
+        "JAMES E STECK"
+      ],
+      "venue": "FET: Foundations of Emerging Technologie, EAGER, QUANTUM COMPUTING, EXP PROG TO STIM COMP RES",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "orgId": "wichita state university",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "rss-arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation",
+      "stage": "adoption",
+      "country": "FR",
+      "provenance": "auto",
+      "source": "deployment",
+      "title": "ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation",
+      "org": "",
+      "date": "2026-12-08",
+      "url": "https://europeanspaceflight.com/arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation/",
+      "publisher": "European Spaceflight",
+      "countryEvidence": "matched \"France\" (auto-classified from European Spaceflight RSS, unverified)",
+      "abstract": "ArianeGroup has confirmed that it requested a meeting with French lawmaker Arnaud Saint-Martin, whose political party, La France Insoumise (LFI), has proposed bringing the company under state control. French news outlet BFM Business first…",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "gnews-lpwY05RWTctczJSZ0otNUtHbHh6UUdzYVdhWlhlZEhVTTRqNG9ockgyd0NJeWJyYw-oc-5",
+      "stage": "investment",
+      "country": null,
+      "provenance": "auto",
+      "source": "news",
+      "title": "NASA grant funds tactile space models for blind students - News-Medical",
+      "org": "",
+      "date": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUVpVbnJSa01JSi1ENklwUS1wZmN1VVhKUnYyTTRlRmJtcC1uLXBvb0EyemVnMEZkMnhuVW1Qcnc2Q25UMkUybEJoeEFNYVAzTUgyY3E2MnFKTDFBN0RqZXpjSHhvVzVVRHY1UHZRZ3RqbTBCSThFWlpwY05RWTctczJSZ0otNUtHbHh6UUdzYVdhWlhlZEhVTTRqNG9ockgyd0NJeWJyYw?oc=5",
+      "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
+      "abstract": "NASA grant funds tactile space models for blind students News-Medical",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
+      "relevanceScore": 0.7
+    },
+    {
+      "id": "gnews-WtqRXBEV3RGZUMzM01uSHpJY0lTN005cmJlTGx4LUFETWluSDA2MWVRWUhMQUkwaw-oc-5",
+      "stage": "investment",
+      "country": null,
+      "provenance": "auto",
+      "source": "news",
+      "title": "Amendment 85: No Interagency Awards from E.3 Space Biology: Research Studies - Space Crop Biosensors",
+      "org": "",
+      "date": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOenUwWFhpbzA1WXczaDlwRmtrUk5zUkVaa1NrY3A2WUZYRl9UN281emNXcDlKRllGNGpDWXE2SUdGQzl2cXFmZVBnTXdxZjJ1WE1raVBuaEtsMEVEVnBLMmJzREI2MEN2cjdUcFJaNDNmR2hxY0MtVHNrMFhlZ09PbnBFRExJMXBPQ1JCdTBnQWtqRXBEV3RGZUMzM01uSHpJY0lTN005cmJlTGx4LUFETWluSDA2MWVRWUhMQUkwaw?oc=5",
+      "publisher": "NASA Science (.gov)",
+      "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
+      "abstract": "Amendment 85: No Interagency Awards from E.3 Space Biology: Research Studies - Space Crop Biosensors NASA Science (.gov)",
+      "ingestedAt": "2026-12-08T18:28:17.602Z",
       "relevanceScore": 0.7
     }
   ],
@@ -118480,55 +119196,55 @@
     {
       "date": "2026-12-08",
       "counts": {
-        "CN": 195,
+        "CN": 201,
         "ID": 8,
-        "AU": 9,
+        "AU": 10,
         "IN": 30,
+        "LU": 1,
+        "US": 61,
+        "IT": 18,
+        "SK": 2,
+        "KR": 29,
         "TR": 8,
+        "UA": 3,
         "PE": 1,
         "PL": 2,
-        "KR": 27,
-        "RU": 14,
+        "RU": 13,
         "IQ": 1,
         "JO": 1,
-        "US": 61,
         "SA": 3,
         "MX": 3,
-        "IR": 4,
-        "IT": 16,
+        "IR": 5,
         "RO": 2,
-        "FR": 9,
+        "FR": 10,
         "KZ": 5,
-        "GB": 17,
+        "GB": 16,
         "PT": 1,
         "DZ": 4,
         "FI": 4,
-        "NL": 6,
-        "ES": 12,
-        "MY": 4,
+        "NL": 5,
+        "ES": 10,
         "JP": 9,
+        "MY": 3,
         "NG": 3,
-        "DE": 6,
+        "DE": 5,
         "ZA": 2,
         "CA": 5,
         "BR": 11,
-        "UZ": 3,
-        "VN": 4,
+        "UZ": 2,
+        "VN": 5,
         "HK": 1,
         "NO": 1,
-        "AR": 2,
+        "AR": 1,
         "HU": 4,
         "LY": 1,
         "CH": 2,
         "SE": 1,
         "AZ": 1,
         "GR": 2,
-        "TW": 1,
-        "PK": 2,
+        "PK": 1,
         "NP": 1,
         "BE": 5,
-        "UA": 2,
-        "SK": 1,
         "AE": 1,
         "QA": 1,
         "MA": 1,
@@ -118537,13 +119253,13 @@
         "SI": 1
       },
       "stageCounts": {
-        "innovation": 436,
+        "innovation": 466,
         "scaling": 17,
-        "adoption": 17,
-        "investment": 41
+        "adoption": 18,
+        "investment": 44
       },
-      "fundingUsd": 0,
-      "totalEntries": 5587,
+      "fundingUsd": 300000,
+      "totalEntries": 5619,
       "windowCap": 600
     }
   ],
@@ -118580,7 +119296,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-12-08T06:46:47.329Z",
+      "lastSuccessfulPull": "2026-12-08T18:28:17.602Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -118780,7 +119496,7 @@
     },
     {
       "sourceName": "EPO Patents",
-      "lastSuccessfulPull": "2026-12-08T06:46:47.329Z",
+      "lastSuccessfulPull": "2026-12-08T18:28:17.602Z",
       "pollCadence": "every 3 hours (the same GitHub Actions run as every other automated source)",
       "structuralLag": "~18 months typical (patent office filing-to-publication lag)",
       "coverageGaps": "needs EPO_KEY/EPO_SECRET — skipped entirely (soft-fail) if unset",
@@ -118789,7 +119505,7 @@
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-12-08T06:46:47.329Z",
+      "lastSuccessfulPull": "2026-12-08T18:28:17.602Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -118798,7 +119514,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-12-08T06:46:47.329Z",
+      "lastSuccessfulPull": "2026-12-08T18:28:17.602Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -118807,7 +119523,7 @@
     },
     {
       "sourceName": "Federal research grants by program (USASpending)",
-      "lastSuccessfulPull": "2026-12-08T06:46:47.329Z",
+      "lastSuccessfulPull": "2026-12-08T18:28:17.602Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key; only configured for verticals where NSF's keyword search is measurably the wrong instrument",
       "structuralLag": "USASpending typically posts within days to weeks of award execution",
       "coverageGaps": "US federal assistance awards only, so the same US weighting NSF carries. Filtered by the funder's own CFDA program number rather than by keyword, which is why it is on-topic where NSF is not — but it is a top-100-by-award-size sample rather than a census, since the real result set is larger than one page. Only space is configured (NASA 43.012 Space Technology); NIH for biotechnology is the obvious next addition and is unbuilt.",
@@ -119007,7 +119723,7 @@
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-12-08T06:46:47.329Z",
+      "lastSuccessfulPull": "2026-12-08T18:28:17.602Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -119016,7 +119732,7 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-12-08T06:46:47.329Z",
+      "lastSuccessfulPull": "2026-12-08T18:28:17.602Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
@@ -119025,7 +119741,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-12-08T06:46:47.329Z",
+      "lastSuccessfulPull": "2026-12-08T18:28:17.602Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -119034,7 +119750,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-12-08T06:46:47.329Z",
+      "lastSuccessfulPull": "2026-12-08T18:28:17.602Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -119043,7 +119759,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-12-08T06:46:47.329Z",
+      "lastSuccessfulPull": "2026-12-08T18:28:17.602Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -119052,7 +119768,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-12-08T06:46:47.329Z",
+      "lastSuccessfulPull": "2026-12-08T18:28:17.602Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -119252,7 +119968,7 @@
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-12-08T06:46:47.329Z",
+      "lastSuccessfulPull": "2026-12-08T18:28:17.602Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -119264,246 +119980,246 @@
     {
       "symbol": "RKLB",
       "name": "Rocket Lab Corporation Common Stock",
-      "marketCapUsd": 37639333188.45,
-      "asOf": "2026-12-08T06:37:23.065Z",
+      "marketCapUsd": 36670253270.85,
+      "asOf": "2026-12-08T18:18:27.315Z",
       "url": "https://www.rocketlabusa.com"
     },
     {
       "symbol": "LUNR",
       "name": "Intuitive Machines, Inc. Class A Common Stock",
-      "marketCapUsd": 1857321535.2900002,
-      "asOf": "2026-12-08T06:37:38.241Z",
+      "marketCapUsd": 1750884771.09,
+      "asOf": "2026-12-08T18:18:42.555Z",
       "url": "https://www.intuitivemachines.com"
     },
     {
       "symbol": "RDW",
       "name": "Redwire Corporation",
-      "marketCapUsd": 1716504507.76,
-      "asOf": "2026-12-08T06:37:53.436Z",
+      "marketCapUsd": 1658954065.08,
+      "asOf": "2026-12-08T18:18:57.854Z",
       "url": "https://www.rdw.com"
     },
     {
       "symbol": "SPCE",
       "name": "Virgin Galactic Holdings, Inc.",
-      "marketCapUsd": 201737048.03,
-      "asOf": "2026-12-08T06:38:08.571Z",
+      "marketCapUsd": 182018389.2,
+      "asOf": "2026-12-08T18:19:13.061Z",
       "url": "https://www.virgingalactic.com"
     },
     {
       "symbol": "MNTS",
       "name": "Momentus Inc. Class A Common Stock",
-      "marketCapUsd": 46201729.92,
-      "asOf": "2026-12-08T06:38:23.743Z",
+      "marketCapUsd": 45239193.879999995,
+      "asOf": "2026-12-08T18:19:28.295Z",
       "url": "https://www.momentus.space"
     },
     {
       "symbol": "VOYG",
       "name": "Voyager Technologies, Inc.",
-      "marketCapUsd": 1332631342.1000001,
-      "asOf": "2026-12-08T06:38:38.881Z",
+      "marketCapUsd": 1324558552.05,
+      "asOf": "2026-12-08T18:19:43.518Z",
       "url": "https://www.voyagertechnologies.com"
     },
     {
       "symbol": "SIDU",
       "name": "Sidus Space, Inc. Class A Common Stock",
-      "marketCapUsd": 117421378.16,
-      "asOf": "2026-12-08T06:38:54.026Z",
+      "marketCapUsd": 106286592.30000001,
+      "asOf": "2026-12-08T18:19:58.816Z",
       "url": "https://www.sidusspace.com"
     },
     {
       "symbol": "ASTS",
       "name": "AST SpaceMobile, Inc. Class A Common Stock",
-      "marketCapUsd": 8699113356.12,
-      "asOf": "2026-12-08T06:39:09.146Z",
+      "marketCapUsd": 8372196068.22,
+      "asOf": "2026-12-08T18:20:14.051Z",
       "url": "https://www.ast-science.com"
     },
     {
       "symbol": "PL",
       "name": "Planet Labs PBC",
-      "marketCapUsd": 4115120755.59,
-      "asOf": "2026-12-08T06:39:24.326Z",
+      "marketCapUsd": 3911365881.75,
+      "asOf": "2026-12-08T18:20:29.282Z",
       "url": "https://www.planet.com"
     },
     {
       "symbol": "BKSY",
       "name": "BlackSky Technology Inc.",
-      "marketCapUsd": 660915464.64,
-      "asOf": "2026-12-08T06:39:39.509Z",
+      "marketCapUsd": 617758671.24,
+      "asOf": "2026-12-08T18:20:44.496Z",
       "url": "https://www.blacksky.com"
     },
     {
       "symbol": "SPIR",
       "name": "Spire Global, Inc.",
-      "marketCapUsd": 313304503.68,
-      "asOf": "2026-12-08T06:39:54.665Z",
+      "marketCapUsd": 281502918.71999997,
+      "asOf": "2026-12-08T18:20:59.730Z",
       "url": "https://www.spire.com"
     },
     {
       "symbol": "VSAT",
       "name": "Viasat Inc",
-      "marketCapUsd": 9936744044.81,
-      "asOf": "2026-12-08T06:40:09.821Z",
+      "marketCapUsd": 9963190064.82,
+      "asOf": "2026-12-08T18:21:14.966Z",
       "url": "https://www.viasat.com"
     },
     {
       "symbol": "IRDM",
       "name": "Iridium Communications Inc.",
-      "marketCapUsd": 4845476557.44,
-      "asOf": "2026-12-08T06:40:25.053Z",
+      "marketCapUsd": 4804143752.16,
+      "asOf": "2026-12-08T18:21:30.207Z",
       "url": "https://www.iridium.com"
     },
     {
       "symbol": "GSAT",
       "name": "Globalstar, Inc. Common Stock",
-      "marketCapUsd": 11170596358.62,
-      "asOf": "2026-12-08T06:40:40.227Z",
+      "marketCapUsd": 11190039262.47,
+      "asOf": "2026-12-08T18:21:45.401Z",
       "url": "https://www.globalstar.com"
     },
     {
       "symbol": "TSAT",
       "name": "Telesat Corporation Class A Common Shares and Class B Variable Voting Shares",
-      "marketCapUsd": 677395276.6999999,
-      "asOf": "2026-12-08T06:40:55.415Z",
+      "marketCapUsd": 702818658.1,
+      "asOf": "2026-12-08T18:22:00.607Z",
       "url": "https://www.telesat.com"
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corp.",
-      "marketCapUsd": 144865319790.4,
-      "asOf": "2026-12-08T06:41:10.588Z",
+      "marketCapUsd": 142816308633.6,
+      "asOf": "2026-12-08T18:22:15.840Z",
       "url": "https://www.lockheedmartin.com"
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman Corp.",
-      "marketCapUsd": 83363442145.2,
-      "asOf": "2026-12-08T06:41:25.783Z",
+      "marketCapUsd": 81699866979.01001,
+      "asOf": "2026-12-08T18:22:31.088Z",
       "url": "https://www.northropgrumman.com"
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
-      "marketCapUsd": 278335607430.48,
-      "asOf": "2026-12-08T06:41:40.933Z",
+      "marketCapUsd": 274152341731.68,
+      "asOf": "2026-12-08T18:22:46.337Z",
       "url": "https://www.rtx.com"
     },
     {
       "symbol": "BA",
       "name": "Boeing Company",
-      "marketCapUsd": 134312340330.6,
-      "asOf": "2026-12-08T06:41:56.102Z",
+      "marketCapUsd": 130746315600.6,
+      "asOf": "2026-12-08T18:23:01.546Z",
       "url": "https://www.boeing.com"
     },
     {
       "symbol": "GD",
       "name": "General Dynamics Corporation",
-      "marketCapUsd": 101904062900.99,
-      "asOf": "2026-12-08T06:42:11.259Z",
+      "marketCapUsd": 100663736076.68,
+      "asOf": "2026-12-08T18:23:16.777Z",
       "url": "https://www.gd.com"
     },
     {
       "symbol": "LHX",
       "name": "L3Harris Technologies, Inc.",
-      "marketCapUsd": 50302128019.95,
-      "asOf": "2026-12-08T06:42:26.443Z",
+      "marketCapUsd": 49184923621.95,
+      "asOf": "2026-12-08T18:23:32.057Z",
       "url": "https://www.l3harris.com"
     },
     {
       "symbol": "LDOS",
       "name": "Leidos Holdings, Inc.",
-      "marketCapUsd": 17160994026.989998,
-      "asOf": "2026-12-08T06:42:41.611Z",
+      "marketCapUsd": 16816968981.449999,
+      "asOf": "2026-12-08T18:23:47.263Z",
       "url": "https://www.leidos.com"
     },
     {
       "symbol": "HII",
       "name": "Huntington Ingalls Industries, Inc.",
-      "marketCapUsd": 12417637627.2,
-      "asOf": "2026-12-08T06:42:56.751Z",
+      "marketCapUsd": 12079139571.8,
+      "asOf": "2026-12-08T18:24:02.474Z",
       "url": "https://www.hii.com"
     },
     {
       "symbol": "KTOS",
       "name": "Kratos Defense & Security Solutions, Inc.",
-      "marketCapUsd": 5815768662.12,
-      "asOf": "2026-12-08T06:43:11.929Z",
+      "marketCapUsd": 5584192247.28,
+      "asOf": "2026-12-08T18:24:17.745Z",
       "url": "https://www.kratosdefense.com"
     },
     {
       "symbol": "AVAV",
       "name": "AeroVironment, Inc.",
-      "marketCapUsd": 5288402250.12,
-      "asOf": "2026-12-08T06:43:27.111Z",
+      "marketCapUsd": 5061233712.18,
+      "asOf": "2026-12-08T18:24:32.985Z",
       "url": "https://www.avinc.com"
     },
     {
       "symbol": "TXT",
       "name": "Textron, Inc.",
-      "marketCapUsd": 14109324250.910002,
-      "asOf": "2026-12-08T06:43:42.266Z",
+      "marketCapUsd": 13689212302.99,
+      "asOf": "2026-12-08T18:24:48.206Z",
       "url": "https://www.textron.com"
     },
     {
       "symbol": "ESLT",
       "name": "Elbit Systems Ltd",
-      "marketCapUsd": 34400729147.13,
-      "asOf": "2026-12-08T06:43:57.405Z",
+      "marketCapUsd": 33765944578.870003,
+      "asOf": "2026-12-08T18:25:03.429Z",
       "url": "https://www.elbitsystems.com"
     },
     {
       "symbol": "HEI",
       "name": "HEICO Corporation",
-      "marketCapUsd": 51223884080.6,
-      "asOf": "2026-12-08T06:44:12.582Z",
+      "marketCapUsd": 49409832963.700005,
+      "asOf": "2026-12-08T18:25:18.668Z",
       "url": "https://www.heico.com"
     },
     {
       "symbol": "TDG",
       "name": "TransDigm Group Incorporated",
-      "marketCapUsd": 66426004241.52,
-      "asOf": "2026-12-08T06:44:27.743Z",
+      "marketCapUsd": 65173713403.68001,
+      "asOf": "2026-12-08T18:25:33.906Z",
       "url": "https://www.transdigm.com"
     },
     {
       "symbol": "ATRO",
       "name": "Astronics Corp",
-      "marketCapUsd": 2773478655.79,
-      "asOf": "2026-12-08T06:44:42.900Z",
+      "marketCapUsd": 2721295337.9,
+      "asOf": "2026-12-08T18:25:49.112Z",
       "url": "https://www.astronics.com"
     },
     {
       "symbol": "CW",
       "name": "Curtiss-Wright Corp.",
-      "marketCapUsd": 17098017918.8,
-      "asOf": "2026-12-08T06:44:58.075Z",
+      "marketCapUsd": 16783537424.599998,
+      "asOf": "2026-12-08T18:26:04.354Z",
       "url": "https://www.curtisswright.com"
     },
     {
       "symbol": "TDY",
       "name": "Teledyne Technologies Incorporated",
-      "marketCapUsd": 31019337774.6,
-      "asOf": "2026-12-08T06:45:13.211Z",
+      "marketCapUsd": 29905716847.37,
+      "asOf": "2026-12-08T18:26:19.551Z",
       "url": "https://www.teledyne.com"
     },
     {
       "symbol": "BWXT",
       "name": "BWX Technologies, Inc.",
-      "marketCapUsd": 12005649562.91,
-      "asOf": "2026-12-08T06:45:28.384Z",
+      "marketCapUsd": 11873709279.23,
+      "asOf": "2026-12-08T18:26:34.785Z",
       "url": "https://www.bwxt.com"
     },
     {
       "symbol": "HWM",
       "name": "Howmet Aerospace Inc.",
-      "marketCapUsd": 90921094433.59999,
-      "asOf": "2026-12-08T06:45:43.544Z",
+      "marketCapUsd": 90459808265.2,
+      "asOf": "2026-12-08T18:26:50.015Z",
       "url": "https://www.howmet.com"
     },
     {
       "symbol": "TRMB",
       "name": "Trimble Inc. Common Stock",
-      "marketCapUsd": 12470819254.4,
-      "asOf": "2026-12-08T06:45:58.704Z",
+      "marketCapUsd": 12567101314.82,
+      "asOf": "2026-12-08T18:27:05.251Z",
       "url": "https://www.trimble.com"
     }
   ],
