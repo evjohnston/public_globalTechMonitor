@@ -1,6 +1,6 @@
 {
   "technology": "space",
-  "generatedAt": "2026-12-12T13:52:56.537Z",
+  "generatedAt": "2026-12-13T06:36:50.062Z",
   "entries": [
     {
       "id": "seed-falcon9-first-landing-2015",
@@ -22694,7 +22694,7 @@
       "org": "L3 TECHNOLOGIES, INC.",
       "date": "2022-09-30",
       "url": "https://www.usaspending.gov/award/CONT_AWD_47QFLA22F0245_4732_47QFLA20D0014_4732",
-      "amountUsd": 26398800.29,
+      "amountUsd": 26488800.29,
       "countryEvidence": "US federal award recipient (USASpending.gov)",
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "l3 technologies",
@@ -33523,7 +33523,6 @@
       "url": "https://www.satellitetoday.com/connectivity/2026/09/14/elveo-mobile-partners-with-apex-to-scale-up-d2d-constellation-production-in-the-u-s/",
       "publisher": "Via Satellite",
       "countryEvidence": "matched \"United States\" (auto-classified from Via Satellite RSS, unverified)",
-      "abstract": "Elveo Mobile entered into a strategic partnership with spacecraft manufacturer Apex to establish a dedicated spacecraft factory in the United States for Elveo’s planned Low-Earth Orbit direct-to-device (D2D) constellation. Elveo, […] The…",
       "ingestedAt": "2026-09-14T16:42:49.063Z",
       "relevanceScore": 0.75
     },
@@ -33539,7 +33538,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGpSY09LX2NrS3RUYW1fdTRkT192NXpiN2xHLXlDekl1eEZqTlpVR1c5dExqMkdfY1E0bWwzbURPQWhSaFg1SEZaalFUTEkyM3haUnR6cVdONVlpUzR6X0hKRWpnRkluSTBZcDNzTFdUWnBpQm5TLW5tSUVwdERVVEVhWTE1VVVWWkZHaVpSdko5azBDX1E4c09pYjRrRmhuXzRaaHBjckxsWksxaUxFZW1yelhmZkJOUTZJ?oc=5",
       "publisher": "Broadband Breakfast",
       "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
-      "abstract": "North Carolina Launches $1 Million Satellite Grant to Harden Broadband Against Disasters Broadband Breakfast",
       "ingestedAt": "2026-09-14T22:19:35.616Z",
       "relevanceScore": 0.7
     },
@@ -33666,7 +33664,6 @@
       "org": "",
       "date": "2026-09-14",
       "url": "https://sam.gov/workspace/contract/opp/3111fa3b57b645e69fbfdd03421c3f4e/view",
-      "venue": "DEPT OF DEFENSE.DEFENSE LOGISTICS AGENCY.DLA AVIATION.DLA AVIATION PHILADELPHIA.DLA AVIATION AT PHILADELPHIA, PA",
       "countryEvidence": "US federal solicitation (SAM.gov)",
       "ingestedAt": "2026-09-15T03:33:16.455Z",
       "relevanceScore": 0.75
@@ -33682,7 +33679,6 @@
       "org": "",
       "date": "2026-09-14",
       "url": "https://sam.gov/workspace/contract/opp/121423aa12da4a18899737200c9276a5/view",
-      "venue": "INTERIOR, DEPARTMENT OF THE.US GEOLOGICAL SURVEY.OFC OF ACQUSITION  GRANTS-NATIONAL",
       "countryEvidence": "US federal solicitation (SAM.gov)",
       "ingestedAt": "2026-09-15T03:33:16.455Z",
       "relevanceScore": 0.75
@@ -33699,10 +33695,6 @@
       "url": "https://doi.org/10.1080/18752160.2026.2713317",
       "countryEvidence": "institution country codes [JP] → JP",
       "citations": 0,
-      "authors": [
-        "Akira Kurosaki"
-      ],
-      "venue": "East Asian Science Technology and Society An International Journal",
       "ingestedAt": "2026-09-15T09:06:13.542Z",
       "orgId": "fukushima university",
       "relevanceScore": 0.6
@@ -33719,13 +33711,6 @@
       "url": "https://doi.org/10.3390/electronics15184162",
       "countryEvidence": "institution country codes [ES, ES, ES, ES, ES] → ES",
       "citations": 0,
-      "abstract": "This work presents a spatial multi-feed beam steering reflectarray concept intended for compact small satellite payloads with adapted field of view (FoV) coverage. Unlike conventional reflectarray beam steering approaches based on tunable…",
-      "authors": [
-        "Carlos Martínez Herreros",
-        "Miguel A. Salas‐Natera",
-        "Elena Roibás-Millán"
-      ],
-      "venue": "Electronics",
       "ingestedAt": "2026-09-15T09:06:13.542Z",
       "orgId": "universidad politécnica de madrid",
       "relevanceScore": 0.6
@@ -33742,16 +33727,6 @@
       "url": "https://doi.org/10.3390/math14183325",
       "countryEvidence": "institution country codes [ES, ES, ES, ES, ES, ES, ES] → ES",
       "citations": 0,
-      "abstract": "Artificial satellite trails are becoming an increasingly important challenge for ground-based telescopes, as they affect the quality of the observations needed for scientific analysis. In this work, we present a machine learning approach…",
-      "authors": [
-        "Santiago Iglesias Álvarez",
-        "Ramon hevia diaz",
-        "E. Díez-Alonso",
-        "Francisco Javier Iglesias Rodríguez",
-        "Julia Fernández",
-        "Javier Rodríguez Rodríguez"
-      ],
-      "venue": "Mathematics",
       "ingestedAt": "2026-09-15T09:06:13.542Z",
       "orgId": "universidad de oviedo",
       "relevanceScore": 0.6
@@ -33768,12 +33743,6 @@
       "url": "https://doi.org/10.3389/frspt.2026.1894104",
       "countryEvidence": "institution country codes [US, US, US, US, US, GB, US] → US",
       "citations": 0,
-      "abstract": "We show that, with reasonable consumption rate estimates, that (1) power is not a strong constraint on the lunar population but (2) the roughly 1 billion tons of water potentially present in the Permanently Shadowed Regions near the lunar…",
-      "authors": [
-        "Martin E. Elvis",
-        "Jonathan C. McDowell"
-      ],
-      "venue": "Frontiers in Space Technologies",
       "collaboratingCountries": [
         "GB",
         "US"
@@ -33794,15 +33763,6 @@
       "url": "https://doi.org/10.69687/vaf.2026.1.5",
       "countryEvidence": "inferred from raw affiliation text \"Students, Delhi Public School, Miyapur, Hyderabad, Telangana, India\" → IN",
       "citations": 0,
-      "abstract": "Introduction: Low Earth Orbit (LEO) is currently overcrowded with over 130 million pieces of orbital debris, ranging from defunct spacecraft to shattered upper rocket stages. At orbital velocities exceeding 7.8 km/s, even millimetre-sized…",
-      "authors": [
-        "Dinesh Javvaji",
-        "Swapnil Banerjee",
-        "Tvisha Gaddigopula",
-        "Yashasvin Kagitha",
-        "Sree Vardhan"
-      ],
-      "venue": "IntelliMindEd",
       "ingestedAt": "2026-09-15T09:06:13.542Z",
       "orgId": "students",
       "relevanceScore": 0.6
@@ -33819,14 +33779,6 @@
       "url": "https://doi.org/10.1186/s11671-026-04932-9",
       "countryEvidence": "institution country codes [SA, IN, ET] → SA",
       "citations": 0,
-      "abstract": "Abstract MXene-silicon heterojunction solar cells (Ti 3 C 2 T x -Si) have become a potential candidate for radiation-tolerant photovoltaic (PV) applications, specifically in harsh space conditions. In this study, a combination of…",
-      "authors": [
-        "K. Deepthi Jayan",
-        "Elsaeedy H I",
-        "Krishna Prasad S",
-        "Gabr Goshu Syum"
-      ],
-      "venue": "Discover Nano",
       "collaboratingCountries": [
         "ET",
         "IN",
@@ -33900,15 +33852,6 @@
       "url": "https://doi.org/10.1016/j.ast.2026.113793",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Zhi Xu",
-        "Zelin Zhang",
-        "Fei Qin",
-        "Tingting Jing",
-        "Xing Sun",
-        "Yinlong Liu"
-      ],
-      "venue": "Aerospace Science and Technology",
       "ingestedAt": "2026-09-15T09:06:13.542Z",
       "orgId": "northwestern polytechnical university",
       "relevanceScore": 0.6
@@ -33941,14 +33884,6 @@
       "url": "https://doi.org/10.1016/j.nexres.2026.102411",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "紀敏思",
-        "Yue Zhou",
-        "Zonglai Mo",
-        "Shuo Han",
-        "J. Li"
-      ],
-      "venue": "Next research.",
       "ingestedAt": "2026-09-15T09:06:13.542Z",
       "relevanceScore": 0.6
     },
@@ -33964,12 +33899,6 @@
       "url": "https://doi.org/10.1016/j.actaastro.2026.09.016",
       "countryEvidence": "institution country codes [CA] → CA",
       "citations": 0,
-      "abstract": "This paper investigates the implementation of small orbital inclination adjustments to enforce repeating ground-track requirements alongside local formation corrections for distributed space systems. By exploiting the sensitivity of nodal…",
-      "authors": [
-        "Ijaz Qureshi",
-        "Anton H. J. de Ruiter"
-      ],
-      "venue": "Acta Astronautica",
       "ingestedAt": "2026-09-15T09:06:13.542Z",
       "orgId": "toronto metropolitan university",
       "relevanceScore": 0.6
@@ -33986,14 +33915,6 @@
       "url": "https://doi.org/10.1016/j.ast.2026.113800",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "The burning surface regression of a solid rocket motor (SRM) propellant grain is a critical process in the prediction of zero-dimensional internal ballistic performance. To improve computational efficiency, data-driven surrogate models are…",
-      "authors": [
-        "Jiaren Ren",
-        "Ran Wei",
-        "Futing Bao",
-        "Xiao Hou"
-      ],
-      "venue": "Aerospace Science and Technology",
       "ingestedAt": "2026-09-15T09:06:13.542Z",
       "orgId": "northwestern polytechnical university",
       "relevanceScore": 0.6
@@ -34010,12 +33931,6 @@
       "url": "https://doi.org/10.1016/j.actaastro.2026.09.014",
       "countryEvidence": "institution country codes [US, US, US] → US",
       "citations": 0,
-      "authors": [
-        "Antonio Rizza",
-        "Justin Kruger",
-        "Simone D’Amico"
-      ],
-      "venue": "Acta Astronautica",
       "ingestedAt": "2026-09-15T09:06:13.542Z",
       "orgId": "stanford university",
       "relevanceScore": 0.6
@@ -34056,11 +33971,6 @@
       "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2629018",
       "amountUsd": 1216068,
       "countryEvidence": "NSF awardee country US",
-      "abstract": "The broader impact/commercial potential of this Small Business Innovation Research (SBIR) Phase II project is a new class of lightweight, flexible solar panels for the rapidly growing space economy. Satellites, spacecraft, and…",
-      "authors": [
-        "Koosha Nassiri Nazif"
-      ],
-      "venue": "Other Energy Research",
       "ingestedAt": "2026-09-15T09:06:13.542Z",
       "orgId": "arinna",
       "relevanceScore": 0.85
@@ -34094,7 +34004,6 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUklpSS1QM0dOU2MxcWZzYk4wSy1kYkdsaHBKTVBVUXYyRjlCcnliY1QzQmZPbVRvVVRMVjVnZXk1d0dtZnZfWDdrV1RWR3YwR2VkanVOWGJ2UjlURnpsRmY5TUIyc0FoUXV0SzNpZlF0V0dLZFhMQXNQVlhTdjdvd3ZPQU5jWTdvaGtVbGh4T0NxMlptbXliX1cyZG5ieTJqOFFOTTAtM0RGcHJuODNVclV2WQ?oc=5",
       "publisher": "SpaceNews",
       "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
-      "abstract": "U.S. allies commit $302 million to complete funding for Space Force communications satellite SpaceNews",
       "ingestedAt": "2026-09-15T19:41:06.640Z",
       "relevanceScore": 0.7
     },
@@ -57108,13 +57017,6 @@
       "url": "https://doi.org/10.69687/vaf.2026.1.2",
       "countryEvidence": "inferred from raw affiliation text \"Student, Delhi Public School, Miyapur, Hyderabad, Telangana, India\" → IN",
       "citations": 0,
-      "abstract": "Introduction: Extraterrestrial surface exploration faces severe logistical constraints; primarily high payload launches costs and operational downtime driven by crew fatigue. Traditional planetary exploration missions separate crewed…",
-      "authors": [
-        "Akindu Adel",
-        "Priyanshu Saini",
-        "Chilla Kesava Sai"
-      ],
-      "venue": "IntelliMindEd",
       "ingestedAt": "2026-10-06T20:45:27.505Z",
       "orgId": "student",
       "relevanceScore": 0.6
@@ -57131,10 +57033,6 @@
       "url": "https://doi.org/10.1016/j.ast.2026.113785",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Omer Burak Iskender"
-      ],
-      "venue": "Aerospace Science and Technology",
       "ingestedAt": "2026-10-06T20:45:27.505Z",
       "relevanceScore": 0.6
     },
@@ -57150,12 +57048,6 @@
       "url": "https://doi.org/10.1134/s0021364026607633",
       "countryEvidence": "institution country codes [RU, RU, RU, RU] → RU",
       "citations": 0,
-      "abstract": "We consider and explain the Encke and Keeler Gaps in the A ring of Saturn as Chirikov–Wisdom effects, namely, as due to accumulation and overlap of the first-order mean-motion resonances of the ring particles with satellites Pan and…",
-      "authors": [
-        "И. И. Шевченко",
-        "S. A. Drobchik"
-      ],
-      "venue": "Journal of Experimental and Theoretical Physics Letters",
       "ingestedAt": "2026-10-06T20:45:27.505Z",
       "orgId": "st petersburg university",
       "relevanceScore": 0.6
@@ -57172,16 +57064,6 @@
       "url": "https://doi.org/10.3390/en19184350",
       "countryEvidence": "institution country codes [MA, MA, MA, MA, MA, MA, MA] → MA",
       "citations": 0,
-      "abstract": "Thermal management in deep-space environments remains a critical bottleneck for miniaturized energy systems due to the inherent absence of convective heat transfer. This study investigates the thermo-electrochemical coupling of a…",
-      "authors": [
-        "Rabab El Attar",
-        "Hanane Karmouss",
-        "Mouad Bahij",
-        "Abdellah Bah",
-        "Said Kardellass",
-        "Mustapha Malha"
-      ],
-      "venue": "Energies",
       "ingestedAt": "2026-10-06T20:45:27.505Z",
       "orgId": "mohammed v university",
       "relevanceScore": 0.6
@@ -123131,6 +123013,79 @@
       "fundingUsd": 300000,
       "totalEntries": 5810,
       "windowCap": 600
+    },
+    {
+      "date": "2026-12-13",
+      "counts": {
+        "CN": 194,
+        "ID": 7,
+        "AU": 10,
+        "IN": 29,
+        "IT": 20,
+        "CH": 3,
+        "RU": 18,
+        "AT": 2,
+        "US": 51,
+        "LT": 1,
+        "FR": 13,
+        "ES": 12,
+        "PL": 4,
+        "HK": 3,
+        "MY": 3,
+        "KZ": 5,
+        "TR": 10,
+        "TH": 1,
+        "CO": 1,
+        "JP": 12,
+        "MX": 3,
+        "GB": 14,
+        "CZ": 2,
+        "AR": 2,
+        "CY": 1,
+        "BR": 13,
+        "PT": 2,
+        "AE": 1,
+        "IR": 5,
+        "HU": 3,
+        "EG": 3,
+        "LU": 1,
+        "SK": 2,
+        "KR": 21,
+        "VN": 4,
+        "SG": 1,
+        "CA": 5,
+        "UA": 2,
+        "PE": 1,
+        "IQ": 1,
+        "JO": 1,
+        "SA": 2,
+        "RO": 1,
+        "DZ": 3,
+        "NL": 5,
+        "FI": 3,
+        "NG": 2,
+        "DE": 5,
+        "ZA": 2,
+        "UZ": 3,
+        "BE": 5,
+        "NO": 1,
+        "LY": 1,
+        "SE": 1,
+        "AZ": 1,
+        "GR": 2,
+        "TW": 1,
+        "PK": 1,
+        "NP": 1
+      },
+      "stageCounts": {
+        "innovation": 506,
+        "scaling": 21,
+        "adoption": 21,
+        "investment": 49
+      },
+      "fundingUsd": 300000,
+      "totalEntries": 5810,
+      "windowCap": 600
     }
   ],
   "notes": [
@@ -123166,7 +123121,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-12-12T13:52:56.537Z",
+      "lastSuccessfulPull": "2026-12-13T06:36:50.062Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -123183,10 +123138,6 @@
       "lastRunOutcome": "not-attempted",
       "recentMisses": [
         {
-          "date": "2026-10-29",
-          "outcome": "not-attempted"
-        },
-        {
           "date": "2026-10-30",
           "outcome": "not-attempted"
         },
@@ -123361,12 +123312,16 @@
         {
           "date": "2026-12-12",
           "outcome": "not-attempted"
+        },
+        {
+          "date": "2026-12-13",
+          "outcome": "not-attempted"
         }
       ]
     },
     {
       "sourceName": "EPO Patents",
-      "lastSuccessfulPull": "2026-12-12T13:52:56.537Z",
+      "lastSuccessfulPull": "2026-12-13T06:36:50.062Z",
       "pollCadence": "every 3 hours (the same GitHub Actions run as every other automated source)",
       "structuralLag": "~18 months typical (patent office filing-to-publication lag)",
       "coverageGaps": "needs EPO_KEY/EPO_SECRET — skipped entirely (soft-fail) if unset",
@@ -123375,7 +123330,7 @@
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-12-12T13:52:56.537Z",
+      "lastSuccessfulPull": "2026-12-13T06:36:50.062Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -123384,7 +123339,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-12-12T13:52:56.537Z",
+      "lastSuccessfulPull": "2026-12-13T06:36:50.062Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -123393,7 +123348,7 @@
     },
     {
       "sourceName": "Federal research grants by program (USASpending)",
-      "lastSuccessfulPull": "2026-12-12T13:52:56.537Z",
+      "lastSuccessfulPull": "2026-12-13T06:36:50.062Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key; only configured for verticals where NSF's keyword search is measurably the wrong instrument",
       "structuralLag": "USASpending typically posts within days to weeks of award execution",
       "coverageGaps": "US federal assistance awards only, so the same US weighting NSF carries. Filtered by the funder's own CFDA program number rather than by keyword, which is why it is on-topic where NSF is not — but it is a top-100-by-award-size sample rather than a census, since the real result set is larger than one page. Only space is configured (NASA 43.012 Space Technology); NIH for biotechnology is the obvious next addition and is unbuilt.",
@@ -123410,10 +123365,6 @@
       "lastRunOutcome": "failed",
       "recentMisses": [
         {
-          "date": "2026-10-29",
-          "outcome": "failed"
-        },
-        {
           "date": "2026-10-30",
           "outcome": "failed"
         },
@@ -123588,12 +123539,16 @@
         {
           "date": "2026-12-12",
           "outcome": "failed"
+        },
+        {
+          "date": "2026-12-13",
+          "outcome": "failed"
         }
       ]
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-12-12T13:52:56.537Z",
+      "lastSuccessfulPull": "2026-12-13T06:36:50.062Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -123602,12 +123557,12 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-12-11T23:31:29.835Z",
+      "lastSuccessfulPull": "2026-12-13T06:36:50.062Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
       "key": "rss-investment",
-      "lastRunOutcome": "failed",
+      "lastRunOutcome": "ok",
       "recentMisses": [
         {
           "date": "2026-12-12",
@@ -123617,7 +123572,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-12-12T13:52:56.537Z",
+      "lastSuccessfulPull": "2026-12-13T06:36:50.062Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -123626,7 +123581,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-12-12T13:52:56.537Z",
+      "lastSuccessfulPull": "2026-12-13T06:36:50.062Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -123635,7 +123590,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-12-12T13:52:56.537Z",
+      "lastSuccessfulPull": "2026-12-13T06:36:50.062Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -123644,7 +123599,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-12-12T13:52:56.537Z",
+      "lastSuccessfulPull": "2026-12-13T06:36:50.062Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -123661,10 +123616,6 @@
       "lastRunOutcome": "not-attempted",
       "recentMisses": [
         {
-          "date": "2026-10-29",
-          "outcome": "not-attempted"
-        },
-        {
           "date": "2026-10-30",
           "outcome": "not-attempted"
         },
@@ -123839,12 +123790,16 @@
         {
           "date": "2026-12-12",
           "outcome": "not-attempted"
+        },
+        {
+          "date": "2026-12-13",
+          "outcome": "not-attempted"
         }
       ]
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-12-12T13:52:56.537Z",
+      "lastSuccessfulPull": "2026-12-13T06:36:50.062Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -123857,245 +123812,245 @@
       "symbol": "RKLB",
       "name": "Rocket Lab Corporation Common Stock",
       "marketCapUsd": 37578765693.600006,
-      "asOf": "2026-12-12T13:43:30.595Z",
+      "asOf": "2026-12-13T06:27:19.724Z",
       "url": "https://www.rocketlabusa.com"
     },
     {
       "symbol": "LUNR",
       "name": "Intuitive Machines, Inc. Class A Common Stock",
       "marketCapUsd": 1669283251.8700001,
-      "asOf": "2026-12-12T13:43:45.821Z",
+      "asOf": "2026-12-13T06:27:34.875Z",
       "url": "https://www.intuitivemachines.com"
     },
     {
       "symbol": "RDW",
       "name": "Redwire Corporation",
       "marketCapUsd": 1673967224.0400002,
-      "asOf": "2026-12-12T13:44:01.029Z",
+      "asOf": "2026-12-13T06:27:50.023Z",
       "url": "https://www.rdw.com"
     },
     {
       "symbol": "SPCE",
       "name": "Virgin Galactic Holdings, Inc.",
       "marketCapUsd": 175951109.56,
-      "asOf": "2026-12-12T13:44:16.256Z",
+      "asOf": "2026-12-13T06:28:05.157Z",
       "url": "https://www.virgingalactic.com"
     },
     {
       "symbol": "MNTS",
       "name": "Momentus Inc. Class A Common Stock",
       "marketCapUsd": 38020173.58,
-      "asOf": "2026-12-12T13:44:31.536Z",
+      "asOf": "2026-12-13T06:28:20.345Z",
       "url": "https://www.momentus.space"
     },
     {
       "symbol": "VOYG",
       "name": "Voyager Technologies, Inc.",
       "marketCapUsd": 1325800519.75,
-      "asOf": "2026-12-12T13:44:46.738Z",
+      "asOf": "2026-12-13T06:28:35.487Z",
       "url": "https://www.voyagertechnologies.com"
     },
     {
       "symbol": "SIDU",
       "name": "Sidus Space, Inc. Class A Common Stock",
       "marketCapUsd": 87610519.65300001,
-      "asOf": "2026-12-12T13:45:01.947Z",
+      "asOf": "2026-12-13T06:28:50.648Z",
       "url": "https://www.sidusspace.com"
     },
     {
       "symbol": "ASTS",
       "name": "AST SpaceMobile, Inc. Class A Common Stock",
       "marketCapUsd": 7444373670.18,
-      "asOf": "2026-12-12T13:45:17.142Z",
+      "asOf": "2026-12-13T06:29:05.785Z",
       "url": "https://www.ast-science.com"
     },
     {
       "symbol": "PL",
       "name": "Planet Labs PBC",
       "marketCapUsd": 4350181321.65,
-      "asOf": "2026-12-12T13:45:32.365Z",
+      "asOf": "2026-12-13T06:29:20.957Z",
       "url": "https://www.planet.com"
     },
     {
       "symbol": "BKSY",
       "name": "BlackSky Technology Inc.",
       "marketCapUsd": 678178182,
-      "asOf": "2026-12-12T13:45:47.646Z",
+      "asOf": "2026-12-13T06:29:36.114Z",
       "url": "https://www.blacksky.com"
     },
     {
       "symbol": "SPIR",
       "name": "Spire Global, Inc.",
       "marketCapUsd": 268939329.59999996,
-      "asOf": "2026-12-12T13:46:02.889Z",
+      "asOf": "2026-12-13T06:29:51.256Z",
       "url": "https://www.spire.com"
     },
     {
       "symbol": "VSAT",
       "name": "Viasat Inc",
       "marketCapUsd": 8947106138.12,
-      "asOf": "2026-12-12T13:46:18.096Z",
+      "asOf": "2026-12-13T06:30:06.398Z",
       "url": "https://www.viasat.com"
     },
     {
       "symbol": "IRDM",
       "name": "Iridium Communications Inc.",
       "marketCapUsd": 4841237295.36,
-      "asOf": "2026-12-12T13:46:33.308Z",
+      "asOf": "2026-12-13T06:30:21.552Z",
       "url": "https://www.iridium.com"
     },
     {
       "symbol": "GSAT",
       "name": "Globalstar, Inc. Common Stock",
       "marketCapUsd": 11169300165.03,
-      "asOf": "2026-12-12T13:46:48.499Z",
+      "asOf": "2026-12-13T06:30:36.687Z",
       "url": "https://www.globalstar.com"
     },
     {
       "symbol": "TSAT",
       "name": "Telesat Corporation Class A Common Shares and Class B Variable Voting Shares",
       "marketCapUsd": 700215058.8,
-      "asOf": "2026-12-12T13:47:03.709Z",
+      "asOf": "2026-12-13T06:30:51.860Z",
       "url": "https://www.telesat.com"
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corp.",
       "marketCapUsd": 140991371977.6,
-      "asOf": "2026-12-12T13:47:18.902Z",
+      "asOf": "2026-12-13T06:31:07.013Z",
       "url": "https://www.lockheedmartin.com"
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman Corp.",
       "marketCapUsd": 80762241351.61,
-      "asOf": "2026-12-12T13:47:34.123Z",
+      "asOf": "2026-12-13T06:31:22.179Z",
       "url": "https://www.northropgrumman.com"
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
       "marketCapUsd": 278038730509.92,
-      "asOf": "2026-12-12T13:47:49.326Z",
+      "asOf": "2026-12-13T06:31:37.330Z",
       "url": "https://www.rtx.com"
     },
     {
       "symbol": "BA",
       "name": "Boeing Company",
       "marketCapUsd": 126688971907.8,
-      "asOf": "2026-12-12T13:48:04.520Z",
+      "asOf": "2026-12-13T06:31:52.517Z",
       "url": "https://www.boeing.com"
     },
     {
       "symbol": "GD",
       "name": "General Dynamics Corporation",
       "marketCapUsd": 100588073438.16,
-      "asOf": "2026-12-12T13:48:19.711Z",
+      "asOf": "2026-12-13T06:32:07.657Z",
       "url": "https://www.gd.com"
     },
     {
       "symbol": "LHX",
       "name": "L3Harris Technologies, Inc.",
       "marketCapUsd": 49508912897.369995,
-      "asOf": "2026-12-12T13:48:34.960Z",
+      "asOf": "2026-12-13T06:32:22.825Z",
       "url": "https://www.l3harris.com"
     },
     {
       "symbol": "LDOS",
       "name": "Leidos Holdings, Inc.",
       "marketCapUsd": 17272009201.260002,
-      "asOf": "2026-12-12T13:48:50.163Z",
+      "asOf": "2026-12-13T06:32:37.990Z",
       "url": "https://www.leidos.com"
     },
     {
       "symbol": "HII",
       "name": "Huntington Ingalls Industries, Inc.",
       "marketCapUsd": 12163468540.2,
-      "asOf": "2026-12-12T13:49:05.388Z",
+      "asOf": "2026-12-13T06:32:53.138Z",
       "url": "https://www.hii.com"
     },
     {
       "symbol": "KTOS",
       "name": "Kratos Defense & Security Solutions, Inc.",
       "marketCapUsd": 6101944394.28,
-      "asOf": "2026-12-12T13:49:20.588Z",
+      "asOf": "2026-12-13T06:33:08.285Z",
       "url": "https://www.kratosdefense.com"
     },
     {
       "symbol": "AVAV",
       "name": "AeroVironment, Inc.",
       "marketCapUsd": 6902058519.98,
-      "asOf": "2026-12-12T13:49:35.830Z",
+      "asOf": "2026-12-13T06:33:23.458Z",
       "url": "https://www.avinc.com"
     },
     {
       "symbol": "TXT",
       "name": "Textron, Inc.",
       "marketCapUsd": 13731562297.74,
-      "asOf": "2026-12-12T13:49:51.024Z",
+      "asOf": "2026-12-13T06:33:38.592Z",
       "url": "https://www.textron.com"
     },
     {
       "symbol": "ESLT",
       "name": "Elbit Systems Ltd",
       "marketCapUsd": 37107705585.19,
-      "asOf": "2026-12-12T13:50:06.216Z",
+      "asOf": "2026-12-13T06:33:53.726Z",
       "url": "https://www.elbitsystems.com"
     },
     {
       "symbol": "HEI",
       "name": "HEICO Corporation",
       "marketCapUsd": 50863309975.7,
-      "asOf": "2026-12-12T13:50:21.420Z",
+      "asOf": "2026-12-13T06:34:08.922Z",
       "url": "https://www.heico.com"
     },
     {
       "symbol": "TDG",
       "name": "TransDigm Group Incorporated",
       "marketCapUsd": 70184514450.12001,
-      "asOf": "2026-12-12T13:50:36.628Z",
+      "asOf": "2026-12-13T06:34:24.089Z",
       "url": "https://www.transdigm.com"
     },
     {
       "symbol": "ATRO",
       "name": "Astronics Corp",
       "marketCapUsd": 3023182300.8999996,
-      "asOf": "2026-12-12T13:50:51.846Z",
+      "asOf": "2026-12-13T06:34:39.252Z",
       "url": "https://www.astronics.com"
     },
     {
       "symbol": "CW",
       "name": "Curtiss-Wright Corp.",
       "marketCapUsd": 17440790775.8,
-      "asOf": "2026-12-12T13:51:07.024Z",
+      "asOf": "2026-12-13T06:34:54.404Z",
       "url": "https://www.curtisswright.com"
     },
     {
       "symbol": "TDY",
       "name": "Teledyne Technologies Incorporated",
       "marketCapUsd": 30212319384.59,
-      "asOf": "2026-12-12T13:51:22.210Z",
+      "asOf": "2026-12-13T06:35:09.541Z",
       "url": "https://www.teledyne.com"
     },
     {
       "symbol": "BWXT",
       "name": "BWX Technologies, Inc.",
       "marketCapUsd": 11531031042.449999,
-      "asOf": "2026-12-12T13:51:37.421Z",
+      "asOf": "2026-12-13T06:35:24.707Z",
       "url": "https://www.bwxt.com"
     },
     {
       "symbol": "HWM",
       "name": "Howmet Aerospace Inc.",
       "marketCapUsd": 93159922992.3,
-      "asOf": "2026-12-12T13:51:52.632Z",
+      "asOf": "2026-12-13T06:35:39.887Z",
       "url": "https://www.howmet.com"
     },
     {
       "symbol": "TRMB",
       "name": "Trimble Inc. Common Stock",
       "marketCapUsd": 12126954752.9,
-      "asOf": "2026-12-12T13:52:07.827Z",
+      "asOf": "2026-12-13T06:35:55.066Z",
       "url": "https://www.trimble.com"
     }
   ],
