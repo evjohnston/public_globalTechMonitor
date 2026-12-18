@@ -1,6 +1,6 @@
 {
   "technology": "quantum-computing",
-  "generatedAt": "2026-12-18T00:11:29.754Z",
+  "generatedAt": "2026-12-18T09:07:35.237Z",
   "entries": [
     {
       "id": "seed-ibm-roadmap-2025",
@@ -23470,7 +23470,7 @@
       "date": "2025-02-05",
       "url": "https://doi.org/10.1038/s41586-024-08404-x",
       "countryEvidence": "institution country codes [GB, GB, GB, GB, GB, GB, GB, GB, GB] → GB",
-      "citations": 485,
+      "citations": 486,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "university of oxford",
       "relevanceScore": 0.6
@@ -23486,7 +23486,7 @@
       "date": "2025-01-22",
       "url": "https://doi.org/10.1038/s41586-024-08406-9",
       "countryEvidence": "institution country codes [CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA] → CA",
-      "citations": 404,
+      "citations": 405,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "xanadu quantum technologies canada",
       "relevanceScore": 0.6
@@ -23517,7 +23517,7 @@
       "date": "2025-04-01",
       "url": "https://doi.org/10.1007/s11227-025-07047-7",
       "countryEvidence": "institution country codes [EG] → EG",
-      "citations": 363,
+      "citations": 364,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "ain shams university",
       "relevanceScore": 0.6
@@ -23549,7 +23549,7 @@
       "date": "2025-03-12",
       "url": "https://doi.org/10.1126/science.ado6285",
       "countryEvidence": "institution country codes [CA, CA, CA, PL, PL, CA, CA, CA, CA, CA, CA, CA, CA, DE, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, US, US, CA, CA, CA, CH, CA, CA, CH, CA, CA, CA, CA] → CA",
-      "citations": 410,
+      "citations": 412,
       "collaboratingCountries": [
         "CA",
         "CH",
@@ -23773,7 +23773,7 @@
       "date": "2025-11-01",
       "url": "https://doi.org/10.1016/j.physrep.2025.10.001",
       "countryEvidence": "institution country codes [JP, JP, CA, CA, JP, JP, DE, JP, JP, DE, PL, JP, JP, JP, JP, GB, IN, JP, JP, DE, US, US, JP, SE, GB, US, JP, JP] → JP",
-      "citations": 450,
+      "citations": 451,
       "collaboratingCountries": [
         "CA",
         "DE",
@@ -24827,7 +24827,7 @@
       "date": "2024-12-09",
       "url": "https://doi.org/10.1038/s41586-024-08449-y",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, GB, US, US, GB, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, GB, US, US, US, US, US, US, US, US, US, US, US, GB, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, GB, US, US, US, US, US, GB, US, US, US, US] → US",
-      "citations": 2278,
+      "citations": 2283,
       "collaboratingCountries": [
         "GB",
         "US"
@@ -24847,7 +24847,7 @@
       "date": "2024-03-27",
       "url": "https://doi.org/10.1038/s41586-024-07107-7",
       "countryEvidence": "institution country codes [US, US, US, US, US, US] → US",
-      "citations": 1339,
+      "citations": 1340,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "ibm research thomas j watson research center",
       "relevanceScore": 0.6
@@ -24942,7 +24942,7 @@
       "date": "2024-08-08",
       "url": "https://doi.org/10.1016/j.comnet.2024.110672",
       "countryEvidence": "institution country codes [IT, IT, IT, IT, IT, IT, IT] → IT",
-      "citations": 534,
+      "citations": 535,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "university of naples federico ii",
       "relevanceScore": 0.6
@@ -24958,7 +24958,7 @@
       "date": "2024-08-05",
       "url": "https://doi.org/10.1103/prxquantum.5.037001",
       "countryEvidence": "institution country codes [CH, CY, DE, CH, CY, CY, US, US, DE, DE, IT, IT, CH, DE, DE, NL, NL, US, US, NL, NL, CH, ES, DE, DE, CH, DE, AT, AT, AT, CH, DE, DE, CH, DE, FR, FR, FR, FR, CA, IT, CH, NL, NL, DE, US, IT, CH, JP, JP, US, DE, ES, ES, ES, IT, IT, CH, PT, PT, IT, CH, US, CH, US, JP, JP, NL, NL, DE, DE, CH, CH, US, CA, CA] → DE",
-      "citations": 529,
+      "citations": 531,
       "collaboratingCountries": [
         "AT",
         "CA",
@@ -25053,7 +25053,7 @@
       "date": "2024-03-01",
       "url": "https://doi.org/10.1088/2632-2153/ad2aef",
       "countryEvidence": "institution country codes [CH, CH, CH, CH, CH] → CH",
-      "citations": 326,
+      "citations": 328,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "terra quantum switzerland",
       "relevanceScore": 0.6
@@ -25457,7 +25457,7 @@
       "date": "2024-06-18",
       "url": "https://doi.org/10.1038/s41467-024-49287-w",
       "countryEvidence": "institution country codes [SG, TH, SG, CH, GB, US, US, US, CH] → US",
-      "citations": 484,
+      "citations": 486,
       "collaboratingCountries": [
         "CH",
         "GB",
@@ -25800,7 +25800,7 @@
       "date": "2024-01-17",
       "url": "https://doi.org/10.1126/sciadv.adk4321",
       "countryEvidence": "institution country codes [US, US, US] → US",
-      "citations": 315,
+      "citations": 316,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "california institute of technology",
       "relevanceScore": 0.6
@@ -26216,7 +26216,7 @@
       "date": "2023-02-22",
       "url": "https://doi.org/10.1038/s41586-022-05434-1",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, AU, US, AU, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 1973,
+      "citations": 1977,
       "collaboratingCountries": [
         "AU",
         "US"
@@ -26236,7 +26236,7 @@
       "date": "2023-12-06",
       "url": "https://doi.org/10.1038/s41586-023-06927-3",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 2343,
+      "citations": 2346,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "harvard university",
       "relevanceScore": 0.6
@@ -26252,7 +26252,7 @@
       "date": "2023-06-14",
       "url": "https://doi.org/10.1038/s41586-023-06096-3",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, JP, JP, US, US, US, US, US] → US",
-      "citations": 2026,
+      "citations": 2031,
       "collaboratingCountries": [
         "JP",
         "US"
@@ -26272,7 +26272,7 @@
       "date": "2023-12-13",
       "url": "https://doi.org/10.1103/revmodphys.95.045005",
       "countryEvidence": "institution country codes [GB, US, GB, GB, JP, GB, US, GB, CN, GB, CN, US, GB, US, GB] → GB",
-      "citations": 1234,
+      "citations": 1236,
       "collaboratingCountries": [
         "CN",
         "GB",
@@ -26294,7 +26294,7 @@
       "date": "2023-12-20",
       "url": "https://doi.org/10.1103/revmodphys.95.045006",
       "countryEvidence": "institution country codes [JP, JP, JP, JP, US, JP, JP, JP, NL, NL, JP, JP, FR, US, JP, US, JP, CA, JP, JP, CA, HK, CA, JP, JP] → JP",
-      "citations": 972,
+      "citations": 974,
       "collaboratingCountries": [
         "CA",
         "FR",
@@ -26318,7 +26318,7 @@
       "date": "2023-10-11",
       "url": "https://doi.org/10.1038/s41586-023-06481-y",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 1038,
+      "citations": 1039,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "harvard university",
       "relevanceScore": 0.6
@@ -26334,7 +26334,7 @@
       "date": "2023-03-22",
       "url": "https://doi.org/10.1038/s41586-023-05782-6",
       "countryEvidence": "institution country codes [US, US, US, CA, US, CA, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 762,
+      "citations": 763,
       "collaboratingCountries": [
         "CA",
         "US"
@@ -26390,7 +26390,7 @@
       "date": "2023-12-18",
       "url": "https://doi.org/10.1103/physrevx.13.041052",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 684,
+      "citations": 686,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "quantinuum united states",
       "relevanceScore": 0.6
@@ -26406,7 +26406,7 @@
       "date": "2023-05-03",
       "url": "https://doi.org/10.1103/prxquantum.4.027001",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, GB, US, US, US, CN, CN, US, US, US, US, US, US, US, US, US, JP, JP, IT, IT, US, US, US, US, US, US, US, US, CA, US, US, US] → US",
-      "citations": 643,
+      "citations": 645,
       "collaboratingCountries": [
         "CA",
         "CN",
@@ -26550,7 +26550,7 @@
       "date": "2023-04-19",
       "url": "https://doi.org/10.1038/s41586-023-05867-2",
       "countryEvidence": "institution country codes [CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, US, CA, CA] → CA",
-      "citations": 411,
+      "citations": 412,
       "collaboratingCountries": [
         "CA",
         "US"
@@ -26570,7 +26570,7 @@
       "date": "2023-01-01",
       "url": "https://doi.org/10.1109/comst.2023.3254481",
       "countryEvidence": "institution country codes [US, US, US] → US",
-      "citations": 326,
+      "citations": 327,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "washington university in st louis",
       "relevanceScore": 0.6
@@ -26630,7 +26630,7 @@
       "date": "2023-06-29",
       "url": "https://doi.org/10.1103/physrevlett.130.267001",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, CH, US] → US",
-      "citations": 441,
+      "citations": 442,
       "collaboratingCountries": [
         "CH",
         "US"
@@ -26848,7 +26848,7 @@
       "date": "2023-11-22",
       "url": "https://doi.org/10.22331/q-2023-11-22-1188",
       "countryEvidence": "institution country codes [US, ES, ES, ES, US, US, US, US, US] → US",
-      "citations": 602,
+      "citations": 603,
       "collaboratingCountries": [
         "ES",
         "US"
@@ -27734,7 +27734,7 @@
       "date": "2022-02-15",
       "url": "https://doi.org/10.1103/revmodphys.94.015004",
       "countryEvidence": "institution country codes [SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG] → SG",
-      "citations": 2889,
+      "citations": 2894,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "centre for quantum technologies",
       "relevanceScore": 0.6
@@ -27749,7 +27749,7 @@
       "org": "University of Science and Technology of China",
       "date": "2021-10-25",
       "url": "https://doi.org/10.1103/physrevlett.127.180501",
-      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 1509,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "university of science and technology of china",
@@ -27766,7 +27766,7 @@
       "date": "2021-03-19",
       "url": "https://doi.org/10.1038/s41467-021-21728-w",
       "countryEvidence": "institution country codes [US, US, US, US, US] → US",
-      "citations": 1950,
+      "citations": 1951,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "los alamos national laboratory",
       "relevanceScore": 0.6
@@ -27798,7 +27798,7 @@
       "date": "2021-01-06",
       "url": "https://doi.org/10.1038/s41586-020-03093-8",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
-      "citations": 1392,
+      "citations": 1393,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "university of science and technology of china",
       "relevanceScore": 0.6
@@ -27855,7 +27855,7 @@
       "date": "2021-04-07",
       "url": "https://doi.org/10.1103/revmodphys.93.025001",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 1063,
+      "citations": 1064,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "national institute of standards and technology",
       "relevanceScore": 0.6
@@ -27887,7 +27887,7 @@
       "date": "2021-03-24",
       "url": "https://doi.org/10.1103/physreva.103.032430",
       "countryEvidence": "institution country codes [CA, DE, DE] → DE",
-      "citations": 1393,
+      "citations": 1396,
       "collaboratingCountries": [
         "CA",
         "DE"
@@ -27929,7 +27929,7 @@
       "date": "2021-05-11",
       "url": "https://doi.org/10.1038/s41467-021-22539-9",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US] → US",
-      "citations": 1555,
+      "citations": 1557,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "google united states",
       "relevanceScore": 0.6
@@ -27967,7 +27967,7 @@
       "date": "2021-04-15",
       "url": "https://doi.org/10.22331/q-2021-04-15-433",
       "countryEvidence": "institution country codes [US, SE, SE] → SE",
-      "citations": 1568,
+      "citations": 1572,
       "collaboratingCountries": [
         "SE",
         "US"
@@ -28007,7 +28007,7 @@
       "date": "2021-04-15",
       "url": "https://doi.org/10.1126/science.abg1919",
       "countryEvidence": "institution country codes [NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL] → NL",
-      "citations": 1053,
+      "citations": 1055,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "qutech",
       "relevanceScore": 0.6
@@ -28061,7 +28061,7 @@
       "date": "2021-04-07",
       "url": "https://doi.org/10.1038/s41586-021-03318-4",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 923,
+      "citations": 924,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "honeywell united states",
       "relevanceScore": 0.6
@@ -28194,7 +28194,7 @@
       "date": "2022-06-09",
       "url": "https://doi.org/10.1126/science.abn7293",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, AT, US, US, US] → US",
-      "citations": 946,
+      "citations": 947,
       "collaboratingCountries": [
         "AT",
         "US"
@@ -28230,7 +28230,7 @@
       "date": "2021-01-31",
       "url": "https://doi.org/10.7566/jpsj.90.032001",
       "countryEvidence": "institution country codes [JP, GB, GB, CN, US] → GB",
-      "citations": 869,
+      "citations": 870,
       "collaboratingCountries": [
         "CN",
         "GB",
@@ -28252,7 +28252,7 @@
       "date": "2022-01-17",
       "url": "https://doi.org/10.1038/s41566-021-00928-2",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
-      "citations": 644,
+      "citations": 645,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "university of science and technology of china",
       "relevanceScore": 0.6
@@ -28288,7 +28288,7 @@
       "date": "2022-01-01",
       "url": "https://doi.org/10.1109/comst.2022.3144219",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, GB, GB] → CN",
-      "citations": 694,
+      "citations": 695,
       "collaboratingCountries": [
         "CN",
         "GB"
@@ -28328,7 +28328,7 @@
       "date": "2021-02-01",
       "url": "https://doi.org/10.1103/physrevx.11.011020",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 1004,
+      "citations": 1006,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "joint center for quantum information and computer science",
       "relevanceScore": 0.6
@@ -28385,7 +28385,7 @@
       "date": "2022-05-05",
       "url": "https://doi.org/10.1126/science.abo6587",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, CA, CA, US, US, US, US, US, US, US, US, US, US, US, US, AT, AT, AT, US, US, US, US] → US",
-      "citations": 688,
+      "citations": 689,
       "collaboratingCountries": [
         "AT",
         "CA",
@@ -28467,7 +28467,7 @@
       "date": "2022-09-28",
       "url": "https://doi.org/10.1038/s41586-022-05117-x",
       "countryEvidence": "institution country codes [NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL] → NL",
-      "citations": 619,
+      "citations": 620,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "qutech",
       "relevanceScore": 0.6
@@ -28523,7 +28523,7 @@
       "date": "2021-04-28",
       "url": "https://doi.org/10.1103/prxquantum.2.020310",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US] → US",
-      "citations": 670,
+      "citations": 672,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "virginia tech",
       "relevanceScore": 0.6
@@ -28555,7 +28555,7 @@
       "date": "2022-06-29",
       "url": "https://doi.org/10.1103/revmodphys.94.025008",
       "countryEvidence": "no institution country on record",
-      "citations": 618,
+      "citations": 619,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "concordium ag",
       "relevanceScore": 0.6
@@ -28570,7 +28570,7 @@
       "org": "Stanford University",
       "date": "2021-02-24",
       "url": "https://doi.org/10.1103/prxquantum.2.017002",
-      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
+      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
       "citations": 544,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "stanford university",
@@ -28698,7 +28698,7 @@
       "date": "2022-07-21",
       "url": "https://doi.org/10.1038/s41567-022-01658-0",
       "countryEvidence": "institution country codes [AT, AT, AT, AT, AT, AT, AT, AT, AT, AT, AT] → AT",
-      "citations": 556,
+      "citations": 558,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "universität innsbruck",
       "relevanceScore": 0.6
@@ -28755,7 +28755,7 @@
       "date": "2021-07-06",
       "url": "https://doi.org/10.22331/q-2021-07-06-497",
       "countryEvidence": "institution country codes [US] → US",
-      "citations": 1212,
+      "citations": 1213,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "google united states",
       "relevanceScore": 0.6
@@ -28803,7 +28803,7 @@
       "date": "2021-09-29",
       "url": "https://doi.org/10.1126/sciadv.abh0952",
       "countryEvidence": "institution country codes [JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP, JP] → JP",
-      "citations": 479,
+      "citations": 480,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "ntt japan",
       "relevanceScore": 0.6
@@ -28835,7 +28835,7 @@
       "date": "2022-10-26",
       "url": "https://doi.org/10.1063/5.0082975",
       "countryEvidence": "institution country codes [US, US, US, US, US] → US",
-      "citations": 520,
+      "citations": 521,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "ibm research thomas j watson research center",
       "relevanceScore": 0.6
@@ -29069,7 +29069,7 @@
       "date": "2022-07-27",
       "url": "https://doi.org/10.1038/s41586-022-04891-y",
       "countryEvidence": "institution country codes [DE, DE, DE, DE, DE, DE, DE, DE, SG, DE, DE, DE, DE, DE, DE, DE, SG, SG, SG, SG, DE, DE, DE] → DE",
-      "citations": 431,
+      "citations": 432,
       "collaboratingCountries": [
         "DE",
         "SG"
@@ -29105,7 +29105,7 @@
       "date": "2021-10-28",
       "url": "https://doi.org/10.1126/science.abg5029",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 418,
+      "citations": 419,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "google united states",
       "relevanceScore": 0.6
@@ -29121,7 +29121,7 @@
       "date": "2021-05-12",
       "url": "https://doi.org/10.1038/s41586-021-03469-4",
       "countryEvidence": "institution country codes [NL, NL, NL, NL, NL, NL, NL, NL, NL, US, NL, NL, NL, NL, US, US, US, US, US, US, US, US, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, US, US, NL, CH, NL, US, NL, NL] → NL",
-      "citations": 420,
+      "citations": 422,
       "collaboratingCountries": [
         "CH",
         "NL",
@@ -29158,7 +29158,7 @@
       "date": "2022-04-07",
       "url": "https://doi.org/10.1007/s10479-022-04634-2",
       "countryEvidence": "institution country codes [US] → US",
-      "citations": 506,
+      "citations": 507,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "university of colorado denver",
       "relevanceScore": 0.6
@@ -29216,7 +29216,7 @@
       "date": "2022-07-06",
       "url": "https://doi.org/10.1103/revmodphys.94.035001",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN] → CN",
-      "citations": 412,
+      "citations": 413,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "university of science and technology of china",
       "relevanceScore": 0.6
@@ -29252,7 +29252,7 @@
       "date": "2021-07-08",
       "url": "https://doi.org/10.1103/prxquantum.2.030305",
       "countryEvidence": "institution country codes [US, AU, US, US, US, US, US, US] → US",
-      "citations": 579,
+      "citations": 581,
       "collaboratingCountries": [
         "AU",
         "US"
@@ -29271,8 +29271,8 @@
       "org": "Singapore University of Technology and Design",
       "date": "2021-08-04",
       "url": "https://doi.org/10.1007/s11433-021-1734-3",
-      "countryEvidence": "institution country codes [SG, SG, US, CN, CN, CN, CN, CN] → CN",
-      "citations": 384,
+      "countryEvidence": "institution country codes [SG, SG, US, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 385,
       "collaboratingCountries": [
         "CN",
         "SG",
@@ -29313,7 +29313,7 @@
       "org": "University of Science and Technology of China",
       "date": "2021-10-25",
       "url": "https://doi.org/10.1016/j.scib.2021.10.017",
-      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 416,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "university of science and technology of china",
@@ -29378,7 +29378,7 @@
       "date": "2022-02-04",
       "url": "https://doi.org/10.1103/physrevlett.128.050402",
       "countryEvidence": "institution country codes [US, US, FR, US, FR, FR] → US",
-      "citations": 684,
+      "citations": 686,
       "collaboratingCountries": [
         "FR",
         "US"
@@ -29491,7 +29491,7 @@
       "org": "University of Science and Technology of China",
       "date": "2021-08-27",
       "url": "https://doi.org/10.1103/physrevapplied.16.024051",
-      "countryEvidence": "institution country codes [CN, CN, CN, AU, CN, CN, CN, CN, CN, CN, CN, CN, CN, AU, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, AU, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, AU, CN, CN, CN, CN, CN, CN] → CN",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, AU, CN, CN, CN, CN, CN, CN, CN, CN, CN, AU, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, AU, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, AU, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 404,
       "collaboratingCountries": [
         "AU",
@@ -29534,7 +29534,7 @@
       "date": "2022-07-27",
       "url": "https://doi.org/10.1038/s41586-022-04941-5",
       "countryEvidence": "institution country codes [GB, GB, GB, GB, GB, GB, GB, GB, CH, CH, CH, CH, CH, CH, CH, FR, FR, FR, FR, FR, FR, FR, FR] → GB",
-      "citations": 416,
+      "citations": 417,
       "collaboratingCountries": [
         "CH",
         "FR",
@@ -29689,7 +29689,7 @@
       "date": "2021-07-16",
       "url": "https://doi.org/10.1103/physrevresearch.3.033055",
       "countryEvidence": "institution country codes [CH, CH, US, CH, CH, CH, CH, US, US] → CH",
-      "citations": 417,
+      "citations": 418,
       "collaboratingCountries": [
         "CH",
         "US"
@@ -30273,7 +30273,7 @@
       "date": "2022-09-15",
       "url": "https://doi.org/10.1038/s41567-022-01741-6",
       "countryEvidence": "institution country codes [CA, JP, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, US, JP, JP, JP, JP, CA, CA] → CA",
-      "citations": 335,
+      "citations": 334,
       "collaboratingCountries": [
         "CA",
         "JP",
@@ -30330,7 +30330,7 @@
       "date": "2021-05-04",
       "url": "https://doi.org/10.1103/physrevd.103.094501",
       "countryEvidence": "institution country codes [US, US, US] → US",
-      "citations": 318,
+      "citations": 319,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "university of washington",
       "relevanceScore": 0.6
@@ -30346,7 +30346,7 @@
       "date": "2022-07-11",
       "url": "https://doi.org/10.1103/physrevresearch.4.033029",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US] → US",
-      "citations": 337,
+      "citations": 339,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "virginia tech",
       "relevanceScore": 0.6
@@ -30776,7 +30776,7 @@
       "date": "2021-03-19",
       "url": "https://doi.org/10.1038/s41534-021-00379-1",
       "countryEvidence": "institution country codes [CH, CH, CH, CH, CH, CH, CH, CH] → CH",
-      "citations": 433,
+      "citations": 434,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "ibm",
       "relevanceScore": 0.6
@@ -31297,7 +31297,7 @@
       "date": "2021-01-20",
       "url": "https://doi.org/10.22331/q-2021-01-20-385",
       "countryEvidence": "institution country codes [GB, GB, GB, US, US, GB, GB, GB, GB] → GB",
-      "citations": 337,
+      "citations": 338,
       "collaboratingCountries": [
         "GB",
         "US"
@@ -107325,7 +107325,7 @@
       "date": "2021-06-24",
       "url": "https://doi.org/10.1038/s43588-021-00084-1",
       "countryEvidence": "institution country codes [CH, ZA, CH, CH, CH, CH, CH, CH] → CH",
-      "citations": 1758,
+      "citations": 1760,
       "collaboratingCountries": [
         "CH",
         "ZA"
@@ -107345,7 +107345,7 @@
       "date": "2021-11-29",
       "url": "https://doi.org/10.1038/s41467-021-27045-6",
       "countryEvidence": "institution country codes [US, GB, US, GB, GB, US, US, US, US, US, US, US, US] → US",
-      "citations": 1404,
+      "citations": 1405,
       "collaboratingCountries": [
         "GB",
         "US"
@@ -107387,7 +107387,7 @@
       "date": "2021-12-03",
       "url": "https://doi.org/10.1103/prxquantum.2.040203",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US] → US",
-      "citations": 804,
+      "citations": 806,
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "massachusetts institute of technology",
       "relevanceScore": 0.6
@@ -107444,7 +107444,7 @@
       "date": "2021-10-15",
       "url": "https://doi.org/10.1103/physrevx.11.041011",
       "countryEvidence": "institution country codes [US, GB, US, US, GB, US, US, US] → US",
-      "citations": 563,
+      "citations": 564,
       "collaboratingCountries": [
         "GB",
         "US"
@@ -107464,7 +107464,7 @@
       "date": "2021-11-08",
       "url": "https://doi.org/10.1103/prxquantum.2.040326",
       "countryEvidence": "institution country codes [US, US, US, US] → US",
-      "citations": 464,
+      "citations": 465,
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "ibm",
       "relevanceScore": 0.6
@@ -107496,7 +107496,7 @@
       "date": "2022-09-06",
       "url": "https://doi.org/10.1145/3505636",
       "countryEvidence": "institution country codes [US, US, US, GB, US, US, US, US, US, US, US] → US",
-      "citations": 507,
+      "citations": 508,
       "collaboratingCountries": [
         "GB",
         "US"
@@ -107516,7 +107516,7 @@
       "date": "2021-12-02",
       "url": "https://doi.org/10.22331/q-2021-12-02-595",
       "countryEvidence": "institution country codes [US, US, US, GB] → US",
-      "citations": 490,
+      "citations": 491,
       "collaboratingCountries": [
         "GB",
         "US"
@@ -120108,7 +120108,7 @@
       "date": "2022-03-07",
       "url": "https://doi.org/10.1002/wcms.1606",
       "countryEvidence": "institution country codes [DE] → DE",
-      "citations": 6106,
+      "citations": 6108,
       "ingestedAt": "2026-10-06T12:35:06.729Z",
       "orgId": "max planck institut für kohlenforschung",
       "relevanceScore": 0.6
@@ -120124,7 +120124,7 @@
       "date": "2025-03-01",
       "url": "https://doi.org/10.1002/wcms.70019",
       "countryEvidence": "institution country codes [DE] → DE",
-      "citations": 2145,
+      "citations": 2152,
       "ingestedAt": "2026-10-06T12:35:06.729Z",
       "orgId": "max planck institut für kohlenforschung",
       "relevanceScore": 0.6
@@ -120156,7 +120156,7 @@
       "date": "2022-06-09",
       "url": "https://doi.org/10.1002/jcc.26942",
       "countryEvidence": "institution country codes [DE] → DE",
-      "citations": 680,
+      "citations": 681,
       "ingestedAt": "2026-10-06T12:35:06.729Z",
       "orgId": "max planck institut für kohlenforschung",
       "relevanceScore": 0.6
@@ -120192,7 +120192,7 @@
       "date": "2021-02-10",
       "url": "https://doi.org/10.1038/s41586-021-03226-7",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 599,
+      "citations": 601,
       "ingestedAt": "2026-10-06T12:35:06.729Z",
       "orgId": "yale university",
       "relevanceScore": 0.6
@@ -126399,7 +126399,7 @@
       "date": "2022-08-23",
       "url": "https://doi.org/10.21468/scipostphyscodeb.4",
       "countryEvidence": "institution country codes [US, US, US] → US",
-      "citations": 1814,
+      "citations": 1815,
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "orgId": "flatiron institute",
       "relevanceScore": 0.6
@@ -126459,7 +126459,7 @@
       "date": "2021-01-28",
       "url": "https://doi.org/10.1038/s41565-020-00831-x",
       "countryEvidence": "institution country codes [CH, CH, CH, CH, CH, CH, DE, DE, DE, DE, DE, CH] → CH",
-      "citations": 773,
+      "citations": 774,
       "collaboratingCountries": [
         "CH",
         "DE"
@@ -126621,7 +126621,7 @@
       "date": "2022-08-23",
       "url": "https://doi.org/10.21468/scipostphyscodeb.4-r0.3",
       "countryEvidence": "institution country codes [US, US, US] → US",
-      "citations": 412,
+      "citations": 413,
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "orgId": "flatiron institute",
       "relevanceScore": 0.6
@@ -126637,7 +126637,7 @@
       "date": "2025-02-26",
       "url": "https://doi.org/10.1038/s41586-025-08820-7",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 541,
+      "citations": 542,
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "orgId": "psiquantum united states",
       "relevanceScore": 0.6
@@ -177390,7 +177390,7 @@
       "date": "2025-09-24",
       "url": "https://doi.org/10.1038/s41586-025-09641-4",
       "countryEvidence": "institution country codes [US, US, US, US, CN, CN, US, US] → US",
-      "citations": 530,
+      "citations": 532,
       "collaboratingCountries": [
         "CN",
         "US"
@@ -189554,7 +189554,7 @@
       "date": "2022-04-20",
       "url": "https://doi.org/10.1038/s41586-022-04592-6",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, AT, AT, AT, US, US, US] → US",
-      "citations": 1243,
+      "citations": 1245,
       "collaboratingCountries": [
         "AT",
         "US"
@@ -189594,7 +189594,7 @@
       "date": "2025-11-10",
       "url": "https://doi.org/10.1038/s41586-025-09848-5",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 473,
+      "citations": 474,
       "ingestedAt": "2026-11-16T21:34:23.356Z",
       "orgId": "harvard university",
       "relevanceScore": 0.6
@@ -189697,7 +189697,7 @@
       "date": "2022-10-12",
       "url": "https://doi.org/10.1103/prxquantum.3.040305",
       "countryEvidence": "institution country codes [US, US, US, US] → US",
-      "citations": 312,
+      "citations": 313,
       "ingestedAt": "2026-11-16T21:34:23.356Z",
       "orgId": "university of california berkeley",
       "relevanceScore": 0.6
@@ -215464,7 +215464,7 @@
       "date": "2021-03-29",
       "url": "https://doi.org/10.1103/prxquantum.2.010103",
       "countryEvidence": "institution country codes [US, US, US, US, US, US] → US",
-      "citations": 319,
+      "citations": 320,
       "ingestedAt": "2026-12-03T01:28:31.994Z",
       "orgId": "google united states",
       "relevanceScore": 0.6
@@ -241644,6 +241644,22 @@
       "abstract": "JILA researchers introduced a cavity QED quantum simulator to explore topological superconductors and their competing chiral p_x + ip_y and d_(x^2-y^2) + id_(xy) orders. The simulator engineers these orders by tailoring cavity-mediated…",
       "ingestedAt": "2026-12-18T00:11:29.754Z",
       "relevanceScore": 0.75
+    },
+    {
+      "id": "gnews-uWEZsbU04RkkyVmU0bkNaOVlvUFFxcGRKU3ZhZ2c0STNLaWNvaV8zeUI5dzEzRDln-oc-5",
+      "stage": "investment",
+      "country": null,
+      "provenance": "auto",
+      "source": "news",
+      "title": "Post-quantum cryptography startup Q.security launches with $11.5M in funding",
+      "org": "",
+      "date": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZG1WRVlMU0Y0ODJOQkFEVGVPdy00RWNOd2NISnhYbGJhZWhqZ2RuYWIwOFFGbldWTHg2OFpzTXZvYzFYSkpEMlU1a045Q21HRTNFY3dFZkJqZ2h4NFJrbkRpU2xFeFBrQzktTjFHSUxQdl9DVFI2X0JLeFZyYWNoYWZuWEZsbU04RkkyVmU0bkNaOVlvUFFxcGRKU3ZhZ2c0STNLaWNvaV8zeUI5dzEzRDln?oc=5",
+      "publisher": "SiliconANGLE",
+      "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
+      "abstract": "Post-quantum cryptography startup Q.security launches with $11.5M in funding SiliconANGLE",
+      "ingestedAt": "2026-12-18T09:07:35.237Z",
+      "relevanceScore": 0.7
     }
   ],
   "trend": [
@@ -254366,7 +254382,7 @@
         "investment": 109
       },
       "fundingUsd": 9399239,
-      "totalEntries": 12956,
+      "totalEntries": 12957,
       "windowCap": 600
     }
   ],
@@ -254403,7 +254419,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-12-18T00:11:29.754Z",
+      "lastSuccessfulPull": "2026-12-18T09:07:35.237Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -254603,7 +254619,7 @@
     },
     {
       "sourceName": "EPO Patents",
-      "lastSuccessfulPull": "2026-12-18T00:11:29.754Z",
+      "lastSuccessfulPull": "2026-12-18T09:07:35.237Z",
       "pollCadence": "every 3 hours (the same GitHub Actions run as every other automated source)",
       "structuralLag": "~18 months typical (patent office filing-to-publication lag)",
       "coverageGaps": "needs EPO_KEY/EPO_SECRET — skipped entirely (soft-fail) if unset",
@@ -254618,7 +254634,7 @@
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-12-18T00:11:29.754Z",
+      "lastSuccessfulPull": "2026-12-18T09:07:35.237Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -254627,7 +254643,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-12-18T00:11:29.754Z",
+      "lastSuccessfulPull": "2026-12-18T09:07:35.237Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -255018,7 +255034,7 @@
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-12-18T00:11:29.754Z",
+      "lastSuccessfulPull": "2026-12-18T09:07:35.237Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -255027,7 +255043,7 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-12-18T00:11:29.754Z",
+      "lastSuccessfulPull": "2026-12-18T09:07:35.237Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
@@ -255042,7 +255058,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-12-18T00:11:29.754Z",
+      "lastSuccessfulPull": "2026-12-18T09:07:35.237Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -255051,7 +255067,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-12-18T00:11:29.754Z",
+      "lastSuccessfulPull": "2026-12-18T09:07:35.237Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -255060,7 +255076,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-12-18T00:11:29.754Z",
+      "lastSuccessfulPull": "2026-12-18T09:07:35.237Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -255069,7 +255085,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-12-18T00:11:29.754Z",
+      "lastSuccessfulPull": "2026-12-18T09:07:35.237Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -255078,7 +255094,7 @@
     },
     {
       "sourceName": "PitchBook via WRDS (VC + PE funding)",
-      "lastSuccessfulPull": "2026-12-18T00:11:29.754Z",
+      "lastSuccessfulPull": "2026-12-18T09:07:35.237Z",
       "pollCadence": "manual — re-run `npm run import-pitchbook -- <vertical-id>` locally against WRDS whenever fresh data is wanted; deliberately never automated (see scripts/import-pitchbook.ts's header comment on why this stays a personal-credential, manual pull, not a CI-scheduled one)",
       "structuralLag": "however current the last manual import was — WRDS itself 'does not maintain historical snapshots,' so a real deal that ages out of PitchBook's current-state view isn't detected, just never updated further",
       "coverageGaps": "entity-consolidated by the same heuristic as CapIQ (entityResolution.ts) — a company may appear as a separate row from its CapIQ counterpart rather than one merged entity; quantum coverage is a keyword search against company text (no dedicated PitchBook tag exists), a weaker precision tier than AI's real vertical-tag match",
@@ -255087,7 +255103,7 @@
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-12-18T00:11:29.754Z",
+      "lastSuccessfulPull": "2026-12-18T09:07:35.237Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -255100,182 +255116,182 @@
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
       "marketCapUsd": 13423574984,
-      "asOf": "2026-12-18T00:04:20.350Z",
+      "asOf": "2026-12-18T09:00:43.847Z",
       "url": "https://www.ionq.com"
     },
     {
       "symbol": "RGTI",
       "name": "Rigetti Computing, Inc. Common Stock",
       "marketCapUsd": 3520381594.8599997,
-      "asOf": "2026-12-18T00:04:35.593Z",
+      "asOf": "2026-12-18T09:00:59.124Z",
       "url": "https://www.rigetti.com"
     },
     {
       "symbol": "QBTS",
       "name": "D-Wave Quantum Inc. Common Stock",
       "marketCapUsd": 3283744259.52,
-      "asOf": "2026-12-18T00:04:50.825Z",
+      "asOf": "2026-12-18T09:01:14.326Z",
       "url": "https://www.dwavequantum.com"
     },
     {
       "symbol": "QUBT",
       "name": "Quantum Computing Inc. Common",
       "marketCapUsd": 1239047398.68,
-      "asOf": "2026-12-18T00:05:06.058Z",
+      "asOf": "2026-12-18T09:01:29.586Z",
       "url": "https://www.quantumcomputinginc.com"
     },
     {
       "symbol": "ARQQ",
       "name": "Arqit Quantum Inc. Ordinary Shares",
       "marketCapUsd": 282441130.53000003,
-      "asOf": "2026-12-18T00:05:21.298Z",
+      "asOf": "2026-12-18T09:01:44.843Z",
       "url": "https://www.arqit.uk"
     },
     {
       "symbol": "LAES",
       "name": "SEALSQ Corp Ordinary Shares",
       "marketCapUsd": 761824275.9200001,
-      "asOf": "2026-12-18T00:05:36.505Z",
+      "asOf": "2026-12-18T09:02:00.075Z",
       "url": "https://www.sealsq.com"
     },
     {
       "symbol": "IBM",
       "name": "International Business Machines Corporation",
       "marketCapUsd": 260191757616.5,
-      "asOf": "2026-12-18T00:05:51.761Z",
+      "asOf": "2026-12-18T09:02:15.295Z",
       "url": "https://www.ibm.com"
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc. Class A Common Stock",
       "marketCapUsd": 3305241900000.0005,
-      "asOf": "2026-12-18T00:06:06.994Z",
+      "asOf": "2026-12-18T09:02:30.502Z",
       "url": "https://www.abc.xyz"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
       "marketCapUsd": 3266857245370.3203,
-      "asOf": "2026-12-18T00:06:22.242Z",
+      "asOf": "2026-12-18T09:02:45.744Z",
       "url": "https://www.microsoft.com"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.Com Inc",
       "marketCapUsd": 2729127977051.34,
-      "asOf": "2026-12-18T00:06:37.462Z",
+      "asOf": "2026-12-18T09:03:00.980Z",
       "url": "https://www.amazon.com"
     },
     {
       "symbol": "HON",
       "name": "Honeywell International, Inc.",
       "marketCapUsd": 72281576059.68,
-      "asOf": "2026-12-18T00:06:52.670Z",
+      "asOf": "2026-12-18T09:03:16.214Z",
       "url": "https://www.honeywell.com"
     },
     {
       "symbol": "INTC",
       "name": "Intel Corp",
       "marketCapUsd": 290464750000,
-      "asOf": "2026-12-18T00:07:07.905Z",
+      "asOf": "2026-12-18T09:03:31.446Z",
       "url": "https://www.intel.com"
     },
     {
       "symbol": "NVDA",
       "name": "Nvidia Corp",
       "marketCapUsd": 3060720000000,
-      "asOf": "2026-12-18T00:07:23.158Z",
+      "asOf": "2026-12-18T09:03:46.679Z",
       "url": "https://www.nvidia.com"
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corp.",
       "marketCapUsd": 140991371977.6,
-      "asOf": "2026-12-18T00:07:38.366Z",
+      "asOf": "2026-12-18T09:04:01.885Z",
       "url": "https://www.lockheedmartin.com"
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman Corp.",
       "marketCapUsd": 80762241351.61,
-      "asOf": "2026-12-18T00:07:53.580Z",
+      "asOf": "2026-12-18T09:04:17.125Z",
       "url": "https://www.northropgrumman.com"
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
       "marketCapUsd": 278038730509.92,
-      "asOf": "2026-12-18T00:08:08.825Z",
+      "asOf": "2026-12-18T09:04:32.329Z",
       "url": "https://www.rtx.com"
     },
     {
       "symbol": "GD",
       "name": "General Dynamics Corporation",
       "marketCapUsd": 100588073438.16,
-      "asOf": "2026-12-18T00:08:24.073Z",
+      "asOf": "2026-12-18T09:04:47.558Z",
       "url": "https://www.gd.com"
     },
     {
       "symbol": "LHX",
       "name": "L3Harris Technologies, Inc.",
       "marketCapUsd": 49508912897.369995,
-      "asOf": "2026-12-18T00:08:39.296Z",
+      "asOf": "2026-12-18T09:05:02.764Z",
       "url": "https://www.l3harris.com"
     },
     {
       "symbol": "LDOS",
       "name": "Leidos Holdings, Inc.",
       "marketCapUsd": 17272009201.260002,
-      "asOf": "2026-12-18T00:08:54.502Z",
+      "asOf": "2026-12-18T09:05:17.973Z",
       "url": "https://www.leidos.com"
     },
     {
       "symbol": "BAH",
       "name": "Booz Allen Hamilton Holding Corporation",
       "marketCapUsd": 12747411532.24,
-      "asOf": "2026-12-18T00:09:09.740Z",
+      "asOf": "2026-12-18T09:05:33.181Z",
       "url": "https://www.boozallen.com"
     },
     {
       "symbol": "AMAT",
       "name": "Applied Materials Inc",
       "marketCapUsd": 245912039662.41,
-      "asOf": "2026-12-18T00:09:24.973Z",
+      "asOf": "2026-12-18T09:05:48.418Z",
       "url": "https://www.appliedmaterials.com"
     },
     {
       "symbol": "ASML",
       "name": "ASML Holding NV",
       "marketCapUsd": 506095891197.61993,
-      "asOf": "2026-12-18T00:09:40.178Z",
+      "asOf": "2026-12-18T09:06:03.629Z",
       "url": "https://www.asml.com"
     },
     {
       "symbol": "HPE",
       "name": "Hewlett Packard Enterprise Company",
       "marketCapUsd": 55456240000,
-      "asOf": "2026-12-18T00:09:55.418Z",
+      "asOf": "2026-12-18T09:06:18.853Z",
       "url": "https://www.hpe.com"
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems, Inc. Common Stock (DE)",
       "marketCapUsd": 463553057474.72,
-      "asOf": "2026-12-18T00:10:10.626Z",
+      "asOf": "2026-12-18T09:06:34.091Z",
       "url": "https://www.cisco.com"
     },
     {
       "symbol": "NOK",
       "name": "Nokia Corporation",
       "marketCapUsd": 42272249073.93,
-      "asOf": "2026-12-18T00:10:25.861Z",
+      "asOf": "2026-12-18T09:06:49.335Z",
       "url": "https://www.nokia.com"
     },
     {
       "symbol": "SKM",
       "name": "SK Telecom Co., Ltd.  American Depositary Shares (Each representing 5/9th of a Ordinary Share of SK Telecom Co., LTD.)",
       "marketCapUsd": 11724001821.6,
-      "asOf": "2026-12-18T00:10:41.098Z",
+      "asOf": "2026-12-18T09:07:04.554Z",
       "url": "https://www.sktelecom.com"
     }
   ],
