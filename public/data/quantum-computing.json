@@ -1,6 +1,6 @@
 {
   "technology": "quantum-computing",
-  "generatedAt": "2026-12-19T16:25:12.419Z",
+  "generatedAt": "2026-12-19T20:51:31.782Z",
   "entries": [
     {
       "id": "seed-ibm-roadmap-2025",
@@ -245550,6 +245550,124 @@
       "ingestedAt": "2026-12-19T11:22:39.763Z",
       "orgId": "microsoft united states",
       "relevanceScore": 0.6
+    },
+    {
+      "id": "epo-US20260377423",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "patent",
+      "title": "Generating Query Output via Filtering and Retrieval of Encoded Data Structures of a Data Processing System",
+      "org": "Dinmor Limited",
+      "date": "2026-11-26",
+      "url": "https://worldwide.espacenet.com/patent/search?q=US20260377423",
+      "countryEvidence": "EPO filing country US",
+      "authors": [
+        "Rom, Kim",
+        "Oumanski, Darina"
+      ],
+      "classification": "G06F16/212, G06F16/2379, G06F16/24578, G06F16/258, G06F16/275, G06F16/285, G06F16/9024, G06F16/906, G06F3/0608, G06F3/0655, G06F3/0679, G06N10/00, G06N10/20, G06N10/40, G06N10/60, G06N10/80, G06N20/00, G06N3/006, G06N3/044, G06N3/0442, G06N3/045, G06N3/0455, G06N3/047, G06N3/0475, G06N3/0495, G06N3/08, G06N3/084, G06N3/088, G06N3/092, G06N5/01, G06N5/02, G06N5/022, G06N5/025, G06N5/04, G06N5/041, G06N5/043, G06N5/045, G06N5/048, G06N7/01",
+      "abstract": "A symbolic compression-based memory encoding and retrieval system is operable to encode input data extracted from at least one input signal collected over a temporal period to generate a plurality of compressed symbolic memory nodes…",
+      "ingestedAt": "2026-12-19T20:51:31.782Z",
+      "orgId": "dinmor limited",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "rss-anomaly-transport-signatures-in-cmos-compatible-group-iv-semiconductor",
+      "stage": "adoption",
+      "country": null,
+      "provenance": "auto",
+      "source": "deployment",
+      "title": "Forschungszentrum Jülich and NTT Discover Chiral-Anomaly Transport Signatures in CMOS-Compatible Group-IV Semiconductor",
+      "org": "",
+      "date": "2026-12-19",
+      "url": "https://quantumcomputingreport.com/forschungszentrum-julich-and-ntt-discover-chiral-anomaly-transport-signatures-in-cmos-compatible-group-iv-semiconductor/",
+      "publisher": "Quantum Computing Report",
+      "countryEvidence": "no location match (auto-classified from Quantum Computing Report RSS, unverified)",
+      "abstract": "Researchers from Forschungszentrum Jülich, NTT, and partner institutions demonstrated chiral-anomaly transport signatures—including negative longitudinal magnetoresistance and a robust planar Hall effect—in carbon-doped germanium-tin…",
+      "ingestedAt": "2026-12-19T20:51:31.782Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-rqa-consortium-to-accelerate-quantum-communication-technology-transfer",
+      "stage": "adoption",
+      "country": "DE",
+      "provenance": "auto",
+      "source": "deployment",
+      "title": "Germany Launches €9.08 Million ($9.7 Million USD) OrQa Consortium to Accelerate Quantum Communication Technology Transfer",
+      "org": "",
+      "date": "2026-12-19",
+      "url": "https://quantumcomputingreport.com/germany-launches-e9-08-million-9-7-million-usd-orqa-consortium-to-accelerate-quantum-communication-technology-transfer/",
+      "publisher": "Quantum Computing Report",
+      "countryEvidence": "matched \"Germany\" (auto-classified from Quantum Computing Report RSS, unverified)",
+      "abstract": "Germany has launched the €9.08 million OrQa consortium, a four-year initiative coordinated by Fraunhofer IOF and PTB to accelerate the integration of quantum communication research into operational networks. The 13-partner project focuses…",
+      "deploymentStatus": "deployed",
+      "ingestedAt": "2026-12-19T20:51:31.782Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-signal-shift-from-2d-benchmarking-to-3d-physics-and-adaptive-execution",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Quantinuum’s Three Helios Preprints Signal Shift From 2D Benchmarking to 3D Physics and Adaptive Execution",
+      "org": "",
+      "date": "2026-12-19",
+      "url": "https://quantumcomputingreport.com/quantinuums-three-helios-preprints-signal-shift-from-2d-benchmarking-to-3d-physics-and-adaptive-execution/",
+      "publisher": "Quantum Computing Report",
+      "countryEvidence": "no location match (auto-classified from Quantum Computing Report RSS, unverified)",
+      "abstract": "Quantinuum’s December 2026 preprints highlight breakthroughs on the 98-qubit Helios processor, moving beyond 2D benchmarks to 3D physics and adaptive execution. Two studies use all-to-all connectivity to simulate 3D spin ice and 3+1D…",
+      "ingestedAt": "2026-12-19T20:51:31.782Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-wered-go-feature-layer-across-quantinuums-helios-and-ibms-nighthawk-r2",
+      "stage": "adoption",
+      "country": "US",
+      "provenance": "auto",
+      "source": "deployment",
+      "title": "Moth Benchmarks Quantum-Powered Go Feature Layer Across Quantinuum’s Helios and IBM’s Nighthawk r2",
+      "org": "",
+      "date": "2026-12-19",
+      "url": "https://quantumcomputingreport.com/moth-benchmarks-quantum-powered-go-feature-layer-across-quantinuums-helios-and-ibms-nighthawk-r2/",
+      "publisher": "Quantum Computing Report",
+      "countryEvidence": "matched \"IBM\" (auto-classified from Quantum Computing Report RSS, unverified)",
+      "abstract": "Moth has benchmarked its hybrid Go-playing system, MothGo, on Quantinuum’s Helios and IBM’s Nighthawk r2 processors by integrating quantum-generated board-influence maps into a neural network. While the system currently matches an amateur…",
+      "ingestedAt": "2026-12-19T20:51:31.782Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-al-cat-qubits-can-compute-femoco-54-ground-state-energy-in-under-a-day",
+      "stage": "scaling",
+      "country": "FR",
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Alice & Bob Estimates 6,808 Physical Cat Qubits Can Compute FeMoco-54 Ground-State Energy in Under a Day",
+      "org": "",
+      "date": "2026-12-19",
+      "url": "https://quantumcomputingreport.com/alice-bob-estimates-6808-physical-cat-qubits-can-compute-femoco-54-ground-state-energy-in-under-a-day/",
+      "publisher": "Quantum Computing Report",
+      "countryEvidence": "matched \"Alice & Bob\" (auto-classified from Quantum Computing Report RSS, unverified)",
+      "abstract": "A joint study by Alice & Bob and academic partners estimates that an LDPC-cat quantum processor can compute the ground-state energy of FeMoco-54 in 23.6 hours using 6,808 physical qubits. This architecture reduces physical qubit…",
+      "ingestedAt": "2026-12-19T20:51:31.782Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "gnews-za2d1V3ZVZlkxcTR6MV80cnhLdTVqaW9QQWE2cFhBWGNvQXhhMk83dVhGVmQ3anJR-oc-5",
+      "stage": "investment",
+      "country": null,
+      "provenance": "auto",
+      "source": "news",
+      "title": "Quantinuum Announces Strategic Investment in Monarch Quantum to Strengthen U.S. Supply Chain for Utility-Scale Quantum Computing | Corporate",
+      "org": "",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOV1JxelhQUkg0c1BVMTd0a080ZXRfbEJXaGdMaUlLdzVYbnlWc2ROZzdYSUZLaFh6UU90QUhGWDdGNV9VdFRkbElmMTgxQmpITlE0NmExZnowWEJiZFkxS2NGNTZuUTlrRmEyZWYzR1NPVXlXR2FQZkRvWXJUN0ZHTWFUZm9RYjRQOXVzaUlVd3VseVZveGJ1RDc4a2xrODFQTjI1QWVkQ1lLLWtQVDBOaWh3Um5nakFoc1EwSlI4S3RNRWNaN1lId1FzcjRJZEpkWVBHa2w5YUNoXzRZNkxubGFMS3ZOUEVQVlYxMXFqcndjbkUxWUNROTZMWXlQYVEza2d1V3ZVZlkxcTR6MV80cnhLdTVqaW9QQWE2cFhBWGNvQXhhMk83dVhGVmQ3anJR?oc=5",
+      "publisher": "EQS News",
+      "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
+      "abstract": "Quantinuum Announces Strategic Investment in Monarch Quantum to Strengthen U.S. Supply Chain for Utility-Scale Quantum Computing | Corporate EQS News",
+      "ingestedAt": "2026-12-19T20:51:31.782Z",
+      "relevanceScore": 0.7
     }
   ],
   "trend": [
@@ -258339,12 +258457,12 @@
       },
       "stageCounts": {
         "innovation": 1255,
-        "scaling": 384,
-        "adoption": 174,
-        "investment": 112
+        "scaling": 386,
+        "adoption": 177,
+        "investment": 113
       },
       "fundingUsd": 9419239,
-      "totalEntries": 13136,
+      "totalEntries": 13143,
       "windowCap": 600
     }
   ],
@@ -258381,7 +258499,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-12-19T16:25:12.419Z",
+      "lastSuccessfulPull": "2026-12-19T20:51:31.782Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -258581,26 +258699,22 @@
     },
     {
       "sourceName": "EPO Patents",
-      "lastSuccessfulPull": "2026-12-19T03:20:25.638Z",
+      "lastSuccessfulPull": "2026-12-19T20:51:31.782Z",
       "pollCadence": "every 3 hours (the same GitHub Actions run as every other automated source)",
       "structuralLag": "~18 months typical (patent office filing-to-publication lag)",
       "coverageGaps": "needs EPO_KEY/EPO_SECRET — skipped entirely (soft-fail) if unset",
       "key": "epo",
-      "lastRunOutcome": "failed",
+      "lastRunOutcome": "ok",
       "recentMisses": [
         {
           "date": "2026-12-08",
-          "outcome": "failed"
-        },
-        {
-          "date": "2026-12-19",
           "outcome": "failed"
         }
       ]
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-12-19T16:25:12.419Z",
+      "lastSuccessfulPull": "2026-12-19T20:51:31.782Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -258609,7 +258723,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-12-19T16:25:12.419Z",
+      "lastSuccessfulPull": "2026-12-19T20:51:31.782Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -259000,7 +259114,7 @@
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-12-19T16:25:12.419Z",
+      "lastSuccessfulPull": "2026-12-19T20:51:31.782Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -259009,7 +259123,7 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-12-19T16:25:12.419Z",
+      "lastSuccessfulPull": "2026-12-19T20:51:31.782Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
@@ -259024,7 +259138,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-12-19T16:25:12.419Z",
+      "lastSuccessfulPull": "2026-12-19T20:51:31.782Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -259033,7 +259147,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-12-19T16:25:12.419Z",
+      "lastSuccessfulPull": "2026-12-19T20:51:31.782Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -259042,7 +259156,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-12-19T16:25:12.419Z",
+      "lastSuccessfulPull": "2026-12-19T20:51:31.782Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -259051,7 +259165,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-12-19T16:25:12.419Z",
+      "lastSuccessfulPull": "2026-12-19T20:51:31.782Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -259060,7 +259174,7 @@
     },
     {
       "sourceName": "PitchBook via WRDS (VC + PE funding)",
-      "lastSuccessfulPull": "2026-12-19T16:25:12.419Z",
+      "lastSuccessfulPull": "2026-12-19T20:51:31.782Z",
       "pollCadence": "manual — re-run `npm run import-pitchbook -- <vertical-id>` locally against WRDS whenever fresh data is wanted; deliberately never automated (see scripts/import-pitchbook.ts's header comment on why this stays a personal-credential, manual pull, not a CI-scheduled one)",
       "structuralLag": "however current the last manual import was — WRDS itself 'does not maintain historical snapshots,' so a real deal that ages out of PitchBook's current-state view isn't detected, just never updated further",
       "coverageGaps": "entity-consolidated by the same heuristic as CapIQ (entityResolution.ts) — a company may appear as a separate row from its CapIQ counterpart rather than one merged entity; quantum coverage is a keyword search against company text (no dedicated PitchBook tag exists), a weaker precision tier than AI's real vertical-tag match",
@@ -259069,7 +259183,7 @@
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-12-19T16:25:12.419Z",
+      "lastSuccessfulPull": "2026-12-19T20:51:31.782Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -259082,182 +259196,182 @@
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
       "marketCapUsd": 16997023221.119999,
-      "asOf": "2026-12-19T16:17:51.691Z",
+      "asOf": "2026-12-19T20:44:41.541Z",
       "url": "https://www.ionq.com"
     },
     {
       "symbol": "RGTI",
       "name": "Rigetti Computing, Inc. Common Stock",
       "marketCapUsd": 4528163667.780001,
-      "asOf": "2026-12-19T16:18:06.815Z",
+      "asOf": "2026-12-19T20:44:56.856Z",
       "url": "https://www.rigetti.com"
     },
     {
       "symbol": "QBTS",
       "name": "D-Wave Quantum Inc. Common Stock",
       "marketCapUsd": 3960256387.06,
-      "asOf": "2026-12-19T16:18:21.878Z",
+      "asOf": "2026-12-19T20:45:12.103Z",
       "url": "https://www.dwavequantum.com"
     },
     {
       "symbol": "QUBT",
       "name": "Quantum Computing Inc. Common",
       "marketCapUsd": 1402438264.4399998,
-      "asOf": "2026-12-19T16:18:36.944Z",
+      "asOf": "2026-12-19T20:45:27.330Z",
       "url": "https://www.quantumcomputinginc.com"
     },
     {
       "symbol": "ARQQ",
       "name": "Arqit Quantum Inc. Ordinary Shares",
       "marketCapUsd": 368583064.98,
-      "asOf": "2026-12-19T16:18:52.093Z",
+      "asOf": "2026-12-19T20:45:42.616Z",
       "url": "https://www.arqit.uk"
     },
     {
       "symbol": "LAES",
       "name": "SEALSQ Corp Ordinary Shares",
       "marketCapUsd": 736957608.16,
-      "asOf": "2026-12-19T16:19:07.154Z",
+      "asOf": "2026-12-19T20:45:57.822Z",
       "url": "https://www.sealsq.com"
     },
     {
       "symbol": "IBM",
       "name": "International Business Machines Corporation",
       "marketCapUsd": 261401512246.9,
-      "asOf": "2026-12-19T16:19:22.210Z",
+      "asOf": "2026-12-19T20:46:13.085Z",
       "url": "https://www.ibm.com"
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc. Class A Common Stock",
       "marketCapUsd": 3472932060000,
-      "asOf": "2026-12-19T16:19:37.278Z",
+      "asOf": "2026-12-19T20:46:28.335Z",
       "url": "https://www.abc.xyz"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
       "marketCapUsd": 3357753866686.8,
-      "asOf": "2026-12-19T16:19:52.355Z",
+      "asOf": "2026-12-19T20:46:43.637Z",
       "url": "https://www.microsoft.com"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.Com Inc",
       "marketCapUsd": 2858777505340.28,
-      "asOf": "2026-12-19T16:20:07.400Z",
+      "asOf": "2026-12-19T20:46:58.903Z",
       "url": "https://www.amazon.com"
     },
     {
       "symbol": "HON",
       "name": "Honeywell International, Inc.",
       "marketCapUsd": 72199062845,
-      "asOf": "2026-12-19T16:20:22.491Z",
+      "asOf": "2026-12-19T20:47:14.170Z",
       "url": "https://www.honeywell.com"
     },
     {
       "symbol": "INTC",
       "name": "Intel Corp",
       "marketCapUsd": 312522000000,
-      "asOf": "2026-12-19T16:20:37.545Z",
+      "asOf": "2026-12-19T20:47:29.421Z",
       "url": "https://www.intel.com"
     },
     {
       "symbol": "NVDA",
       "name": "Nvidia Corp",
       "marketCapUsd": 3389280000000,
-      "asOf": "2026-12-19T16:20:52.639Z",
+      "asOf": "2026-12-19T20:47:44.673Z",
       "url": "https://www.nvidia.com"
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corp.",
       "marketCapUsd": 138870749382.4,
-      "asOf": "2026-12-19T16:21:07.696Z",
+      "asOf": "2026-12-19T20:47:59.928Z",
       "url": "https://www.lockheedmartin.com"
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman Corp.",
       "marketCapUsd": 79651297047.62999,
-      "asOf": "2026-12-19T16:21:22.832Z",
+      "asOf": "2026-12-19T20:48:15.197Z",
       "url": "https://www.northropgrumman.com"
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
       "marketCapUsd": 272182158531.59998,
-      "asOf": "2026-12-19T16:21:37.895Z",
+      "asOf": "2026-12-19T20:48:30.414Z",
       "url": "https://www.rtx.com"
     },
     {
       "symbol": "GD",
       "name": "General Dynamics Corporation",
       "marketCapUsd": 99285595160.78,
-      "asOf": "2026-12-19T16:21:53.047Z",
+      "asOf": "2026-12-19T20:48:45.648Z",
       "url": "https://www.gd.com"
     },
     {
       "symbol": "LHX",
       "name": "L3Harris Technologies, Inc.",
       "marketCapUsd": 49158855519.33,
-      "asOf": "2026-12-19T16:22:08.111Z",
+      "asOf": "2026-12-19T20:49:00.876Z",
       "url": "https://www.l3harris.com"
     },
     {
       "symbol": "LDOS",
       "name": "Leidos Holdings, Inc.",
       "marketCapUsd": 16960922723.91,
-      "asOf": "2026-12-19T16:22:23.249Z",
+      "asOf": "2026-12-19T20:49:16.113Z",
       "url": "https://www.leidos.com"
     },
     {
       "symbol": "BAH",
       "name": "Booz Allen Hamilton Holding Corporation",
       "marketCapUsd": 12702342529.8,
-      "asOf": "2026-12-19T16:22:38.300Z",
+      "asOf": "2026-12-19T20:49:31.319Z",
       "url": "https://www.boozallen.com"
     },
     {
       "symbol": "AMAT",
       "name": "Applied Materials Inc",
       "marketCapUsd": 260506296639.18,
-      "asOf": "2026-12-19T16:22:53.419Z",
+      "asOf": "2026-12-19T20:49:46.599Z",
       "url": "https://www.appliedmaterials.com"
     },
     {
       "symbol": "ASML",
       "name": "ASML Holding NV",
       "marketCapUsd": 552854771657.06,
-      "asOf": "2026-12-19T16:23:08.477Z",
+      "asOf": "2026-12-19T20:50:01.825Z",
       "url": "https://www.asml.com"
     },
     {
       "symbol": "HPE",
       "name": "Hewlett Packard Enterprise Company",
       "marketCapUsd": 63589120000,
-      "asOf": "2026-12-19T16:23:23.567Z",
+      "asOf": "2026-12-19T20:50:17.074Z",
       "url": "https://www.hpe.com"
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems, Inc. Common Stock (DE)",
       "marketCapUsd": 516342438658.48,
-      "asOf": "2026-12-19T16:23:38.665Z",
+      "asOf": "2026-12-19T20:50:32.338Z",
       "url": "https://www.cisco.com"
     },
     {
       "symbol": "NOK",
       "name": "Nokia Corporation",
       "marketCapUsd": 47252112418.65,
-      "asOf": "2026-12-19T16:23:53.814Z",
+      "asOf": "2026-12-19T20:50:47.597Z",
       "url": "https://www.nokia.com"
     },
     {
       "symbol": "SKM",
       "name": "SK Telecom Co., Ltd.  American Depositary Shares (Each representing 5/9th of a Ordinary Share of SK Telecom Co., LTD.)",
       "marketCapUsd": 11712485120.400002,
-      "asOf": "2026-12-19T16:24:08.898Z",
+      "asOf": "2026-12-19T20:51:02.797Z",
       "url": "https://www.sktelecom.com"
     }
   ],
