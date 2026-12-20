@@ -1,6 +1,6 @@
 {
   "technology": "biotechnology",
-  "generatedAt": "2026-12-20T15:40:52.421Z",
+  "generatedAt": "2026-12-20T19:46:33.545Z",
   "entries": [
     {
       "id": "seed-samsung-biologics-plant4-2022",
@@ -1740329,7 +1740329,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-12-20T15:40:52.421Z",
+      "lastSuccessfulPull": "2026-12-20T19:46:33.545Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -1740552,7 +1740552,7 @@
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-12-20T15:40:52.421Z",
+      "lastSuccessfulPull": "2026-12-20T19:46:33.545Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -1740561,7 +1740561,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-12-20T15:40:52.421Z",
+      "lastSuccessfulPull": "2026-12-20T19:46:33.545Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -1740570,7 +1740570,7 @@
     },
     {
       "sourceName": "Federal research grants by program (USASpending)",
-      "lastSuccessfulPull": "2026-12-20T15:40:52.421Z",
+      "lastSuccessfulPull": "2026-12-20T19:46:33.545Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key; only configured for verticals where NSF's keyword search is measurably the wrong instrument",
       "structuralLag": "USASpending typically posts within days to weeks of award execution",
       "coverageGaps": "US federal assistance awards only, so the same US weighting NSF carries. Filtered by the funder's own CFDA program number rather than by keyword, which is why it is on-topic where NSF is not — but it is a top-100-by-award-size sample rather than a census, since the real result set is larger than one page. Only space is configured (NASA 43.012 Space Technology); NIH for biotechnology is the obvious next addition and is unbuilt.",
@@ -1740780,7 +1740780,7 @@
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-12-20T15:40:52.421Z",
+      "lastSuccessfulPull": "2026-12-20T19:46:33.545Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -1740789,7 +1740789,7 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-12-20T15:40:52.421Z",
+      "lastSuccessfulPull": "2026-12-20T19:46:33.545Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
@@ -1740804,7 +1740804,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-12-20T15:40:52.421Z",
+      "lastSuccessfulPull": "2026-12-20T19:46:33.545Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -1740813,7 +1740813,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-12-20T15:40:52.421Z",
+      "lastSuccessfulPull": "2026-12-20T19:46:33.545Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -1740822,7 +1740822,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-12-20T15:40:52.421Z",
+      "lastSuccessfulPull": "2026-12-20T19:46:33.545Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -1740831,7 +1740831,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-12-20T15:40:52.421Z",
+      "lastSuccessfulPull": "2026-12-20T19:46:33.545Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -1741031,7 +1741031,7 @@
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-12-20T15:40:52.421Z",
+      "lastSuccessfulPull": "2026-12-20T19:46:33.545Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -1741044,490 +1741044,490 @@
       "symbol": "CRSP",
       "name": "CRISPR Therapeutics AG",
       "marketCapUsd": 3996433495.6000004,
-      "asOf": "2026-12-20T15:22:15.425Z",
+      "asOf": "2026-12-20T19:28:09.132Z",
       "url": "https://www.crisprtx.com"
     },
     {
       "symbol": "NTLA",
       "name": "Intellia Therapeutics, Inc",
       "marketCapUsd": 1361477566.3999999,
-      "asOf": "2026-12-20T15:22:30.708Z",
+      "asOf": "2026-12-20T19:28:24.304Z",
       "url": "https://www.intelliatx.com"
     },
     {
       "symbol": "BEAM",
       "name": "Beam Therapeutics Inc. Common Stock",
       "marketCapUsd": 2832158298.06,
-      "asOf": "2026-12-20T15:22:45.964Z",
+      "asOf": "2026-12-20T19:28:39.529Z",
       "url": "https://www.beamtx.com"
     },
     {
       "symbol": "EDIT",
       "name": "Editas Medicine, Inc. Common Stock",
       "marketCapUsd": 273181353.96,
-      "asOf": "2026-12-20T15:23:01.235Z",
+      "asOf": "2026-12-20T19:28:54.712Z",
       "url": "https://www.editasmedicine.com"
     },
     {
       "symbol": "CRBU",
       "name": "Caribou Biosciences, Inc. Common Stock",
       "marketCapUsd": 33383349.261,
-      "asOf": "2026-12-20T15:23:16.502Z",
+      "asOf": "2026-12-20T19:29:09.872Z",
       "url": "https://www.cariboubio.com"
     },
     {
       "symbol": "SRPT",
       "name": "Sarepta Therapeutics,, Inc. Common Stock",
       "marketCapUsd": 1479318523.16,
-      "asOf": "2026-12-20T15:23:31.771Z",
+      "asOf": "2026-12-20T19:29:25.035Z",
       "url": "https://www.sarepta.com"
     },
     {
       "symbol": "RARE",
       "name": "Ultragenyx Pharmaceutical Inc.",
       "marketCapUsd": 2038481360,
-      "asOf": "2026-12-20T15:23:47.035Z",
+      "asOf": "2026-12-20T19:29:40.210Z",
       "url": "https://www.ultragenyx.com"
     },
     {
       "symbol": "KRYS",
       "name": "Krystal Biotech, Inc. Common Stock",
       "marketCapUsd": 10267998048,
-      "asOf": "2026-12-20T15:24:02.241Z",
+      "asOf": "2026-12-20T19:29:55.357Z",
       "url": "https://www.krystalbio.com"
     },
     {
       "symbol": "ALNY",
       "name": "Alnylam Pharmaceuticals, Inc.",
       "marketCapUsd": 23086819975.12,
-      "asOf": "2026-12-20T15:24:17.508Z",
+      "asOf": "2026-12-20T19:30:10.528Z",
       "url": "https://www.alnylam.com"
     },
     {
       "symbol": "IONS",
       "name": "Ionis Pharmaceuticals, Inc. Common Stock",
       "marketCapUsd": 4566666642,
-      "asOf": "2026-12-20T15:24:32.761Z",
+      "asOf": "2026-12-20T19:30:25.686Z",
       "url": "https://www.ionis.com"
     },
     {
       "symbol": "ARWR",
       "name": "Arrowhead Research Corporation",
       "marketCapUsd": 6329045539.080001,
-      "asOf": "2026-12-20T15:24:47.967Z",
+      "asOf": "2026-12-20T19:30:40.857Z",
       "url": "https://www.arrowheadpharma.com"
     },
     {
       "symbol": "RNA",
       "name": "Atrium Therapeutics, Inc. Common Stock",
       "marketCapUsd": 146039102.39,
-      "asOf": "2026-12-20T15:25:03.230Z",
+      "asOf": "2026-12-20T19:30:56.033Z",
       "url": "https://www.aviditybiosciences.com"
     },
     {
       "symbol": "MRNA",
       "name": "Moderna, Inc. Common Stock",
       "marketCapUsd": 97416545941,
-      "asOf": "2026-12-20T15:25:18.531Z",
+      "asOf": "2026-12-20T19:31:11.208Z",
       "url": "https://www.modernatx.com"
     },
     {
       "symbol": "BNTX",
       "name": "BioNTech SE American Depositary Share",
       "marketCapUsd": 21073895300,
-      "asOf": "2026-12-20T15:25:33.768Z",
+      "asOf": "2026-12-20T19:31:26.382Z",
       "url": "https://www.biontech.de"
     },
     {
       "symbol": "NVAX",
       "name": "Novavax Inc",
       "marketCapUsd": 1186414774.71,
-      "asOf": "2026-12-20T15:25:48.976Z",
+      "asOf": "2026-12-20T19:31:41.562Z",
       "url": "https://www.novavax.com"
     },
     {
       "symbol": "LEGN",
       "name": "Legend Biotech Corporation American Depositary Shares",
       "marketCapUsd": 3777546606.0750003,
-      "asOf": "2026-12-20T15:26:04.232Z",
+      "asOf": "2026-12-20T19:31:56.720Z",
       "url": "https://www.legendbiotech.com"
     },
     {
       "symbol": "IOVA",
       "name": "Iovance Biotherapeutics, Inc. Common Stock",
       "marketCapUsd": 2836076075.63,
-      "asOf": "2026-12-20T15:26:19.507Z",
+      "asOf": "2026-12-20T19:32:11.906Z",
       "url": "https://www.iovance.com"
     },
     {
       "symbol": "ALLO",
       "name": "Allogene Therapeutics, Inc. Common Stock",
       "marketCapUsd": 272946944.4546,
-      "asOf": "2026-12-20T15:26:34.776Z",
+      "asOf": "2026-12-20T19:32:27.064Z",
       "url": "https://www.allogene.com"
     },
     {
       "symbol": "SANA",
       "name": "Sana Biotechnology, Inc. Common Stock",
       "marketCapUsd": 677174989.26,
-      "asOf": "2026-12-20T15:26:50.014Z",
+      "asOf": "2026-12-20T19:32:42.206Z",
       "url": "https://www.sana.com"
     },
     {
       "symbol": "FATE",
       "name": "Fate Therapeutics, Inc.",
       "marketCapUsd": 124108408.2,
-      "asOf": "2026-12-20T15:27:05.249Z",
+      "asOf": "2026-12-20T19:32:57.380Z",
       "url": "https://www.fatetherapeutics.com"
     },
     {
       "symbol": "VCEL",
       "name": "Vericel Corporation",
       "marketCapUsd": 3216916700.8,
-      "asOf": "2026-12-20T15:27:20.524Z",
+      "asOf": "2026-12-20T19:33:12.565Z",
       "url": "https://www.vcel.com"
     },
     {
       "symbol": "REGN",
       "name": "Regeneron Pharmaceuticals Inc",
       "marketCapUsd": 106540949984.1,
-      "asOf": "2026-12-20T15:27:35.760Z",
+      "asOf": "2026-12-20T19:33:27.697Z",
       "url": "https://www.regeneron.com"
     },
     {
       "symbol": "VRTX",
       "name": "Vertex Pharmaceuticals Inc",
       "marketCapUsd": 133097137343.04001,
-      "asOf": "2026-12-20T15:27:50.975Z",
+      "asOf": "2026-12-20T19:33:42.802Z",
       "url": "https://www.vrtx.com"
     },
     {
       "symbol": "AMGN",
       "name": "Amgen Inc",
       "marketCapUsd": 257225049954.6,
-      "asOf": "2026-12-20T15:28:06.211Z",
+      "asOf": "2026-12-20T19:33:57.927Z",
       "url": "https://www.amgen.com"
     },
     {
       "symbol": "GILD",
       "name": "Gilead Sciences Inc",
       "marketCapUsd": 194187413407.84,
-      "asOf": "2026-12-20T15:28:21.451Z",
+      "asOf": "2026-12-20T19:34:13.108Z",
       "url": "https://www.gilead.com"
     },
     {
       "symbol": "BIIB",
       "name": "Biogen Inc. Common Stock",
       "marketCapUsd": 44159813419.020004,
-      "asOf": "2026-12-20T15:28:36.656Z",
+      "asOf": "2026-12-20T19:34:28.248Z",
       "url": "https://www.biogen.com"
     },
     {
       "symbol": "ZLAB",
       "name": "Zai Lab Limited American Depositary Shares",
       "marketCapUsd": 3121081325,
-      "asOf": "2026-12-20T15:28:51.895Z",
+      "asOf": "2026-12-20T19:34:43.396Z",
       "url": "https://www.zailaboratory.com"
     },
     {
       "symbol": "RXRX",
       "name": "Recursion Pharmaceuticals, Inc. Class A Common Stock",
       "marketCapUsd": 2025945509.25,
-      "asOf": "2026-12-20T15:29:07.123Z",
+      "asOf": "2026-12-20T19:34:58.532Z",
       "url": "https://www.recursion.com"
     },
     {
       "symbol": "SDGR",
       "name": "Schrodinger, Inc. Common Stock",
       "marketCapUsd": 1834150507.42,
-      "asOf": "2026-12-20T15:29:22.358Z",
+      "asOf": "2026-12-20T19:35:13.685Z",
       "url": "https://www.schrodinger.com"
     },
     {
       "symbol": "ABSI",
       "name": "Absci Corporation Common Stock",
       "marketCapUsd": 1544347541.3999999,
-      "asOf": "2026-12-20T15:29:37.595Z",
+      "asOf": "2026-12-20T19:35:28.819Z",
       "url": "https://www.absci.com"
     },
     {
       "symbol": "TEM",
       "name": "Tempus AI, Inc. Class A Common Stock",
       "marketCapUsd": 13539361273.589998,
-      "asOf": "2026-12-20T15:29:52.800Z",
+      "asOf": "2026-12-20T19:35:43.953Z",
       "url": "https://www.tempus.com"
     },
     {
       "symbol": "DNA",
       "name": "Ginkgo Bioworks Holdings, Inc.",
       "marketCapUsd": 471220513.28999996,
-      "asOf": "2026-12-20T15:30:08.038Z",
+      "asOf": "2026-12-20T19:35:59.084Z",
       "url": "https://www.ginkgobioworks.com"
     },
     {
       "symbol": "TWST",
       "name": "Twist Bioscience Corporation Common Stock",
       "marketCapUsd": 8889137862.96,
-      "asOf": "2026-12-20T15:30:23.302Z",
+      "asOf": "2026-12-20T19:36:14.239Z",
       "url": "https://www.twistbioscience.com"
     },
     {
       "symbol": "CDXS",
       "name": "Codexis, Inc.",
       "marketCapUsd": 128229108.92999999,
-      "asOf": "2026-12-20T15:30:38.510Z",
+      "asOf": "2026-12-20T19:36:29.414Z",
       "url": "https://www.codexis.com"
     },
     {
       "symbol": "ILMN",
       "name": "Illumina Inc",
       "marketCapUsd": 35300664000,
-      "asOf": "2026-12-20T15:30:53.773Z",
+      "asOf": "2026-12-20T19:36:44.556Z",
       "url": "https://www.illumina.com"
     },
     {
       "symbol": "PACB",
       "name": "Pacific Biosciences of California, Inc.",
       "marketCapUsd": 478777896.90000004,
-      "asOf": "2026-12-20T15:31:09.016Z",
+      "asOf": "2026-12-20T19:36:59.698Z",
       "url": "https://www.pacb.com"
     },
     {
       "symbol": "TXG",
       "name": "10x Genomics, Inc. Class A Common Stock",
       "marketCapUsd": 9382333701.369999,
-      "asOf": "2026-12-20T15:31:24.273Z",
+      "asOf": "2026-12-20T19:37:14.859Z",
       "url": "https://www.10xgenomics.com"
     },
     {
       "symbol": "QTRX",
       "name": "Quanterix Corporation Common Stock",
       "marketCapUsd": 130090876.28000002,
-      "asOf": "2026-12-20T15:31:39.487Z",
+      "asOf": "2026-12-20T19:37:30.002Z",
       "url": "https://www.quanterix.com"
     },
     {
       "symbol": "SEER",
       "name": "Seer, Inc. Class A Common Stock",
       "marketCapUsd": 118588292.91,
-      "asOf": "2026-12-20T15:31:54.722Z",
+      "asOf": "2026-12-20T19:37:45.144Z",
       "url": "https://www.seer.bio"
     },
     {
       "symbol": "NAUT",
       "name": "Nautilus Biotechnolgy, Inc. Common Stock",
       "marketCapUsd": 338810650.5,
-      "asOf": "2026-12-20T15:32:09.953Z",
+      "asOf": "2026-12-20T19:38:00.287Z",
       "url": "https://www.nautilus.bio"
     },
     {
       "symbol": "NTRA",
       "name": "Natera, Inc. Common Stock",
       "marketCapUsd": 45398015434.68,
-      "asOf": "2026-12-20T15:32:25.198Z",
+      "asOf": "2026-12-20T19:38:15.429Z",
       "url": "https://www.natera.com"
     },
     {
       "symbol": "GH",
       "name": "Guardant Health, Inc. Common Stock",
       "marketCapUsd": 23807625880.5,
-      "asOf": "2026-12-20T15:32:40.426Z",
+      "asOf": "2026-12-20T19:38:30.532Z",
       "url": "https://www.guardanthealth.com"
     },
     {
       "symbol": "MYGN",
       "name": "Myriad Genetics Inc",
       "marketCapUsd": 571696288.16,
-      "asOf": "2026-12-20T15:32:55.631Z",
+      "asOf": "2026-12-20T19:38:45.644Z",
       "url": "https://www.myriad.com"
     },
     {
       "symbol": "QGEN",
       "name": "QIAGEN N.V.",
       "marketCapUsd": 10000626512.03,
-      "asOf": "2026-12-20T15:33:10.918Z",
+      "asOf": "2026-12-20T19:39:00.769Z",
       "url": "https://www.qiagen.com"
     },
     {
       "symbol": "SOPH",
       "name": "SOPHiA GENETICS SA Ordinary Shares",
       "marketCapUsd": 590185831.6899999,
-      "asOf": "2026-12-20T15:33:26.216Z",
+      "asOf": "2026-12-20T19:39:15.952Z",
       "url": "https://www.sophiagenetics.com"
     },
     {
       "symbol": "GRAL",
       "name": "GRAIL, Inc. Common Stock",
       "marketCapUsd": 4061657717.285,
-      "asOf": "2026-12-20T15:33:41.422Z",
+      "asOf": "2026-12-20T19:39:31.133Z",
       "url": "https://www.grail.com"
     },
     {
       "symbol": "TMO",
       "name": "Thermo Fisher Scientific, Inc.",
       "marketCapUsd": 263951799204.52,
-      "asOf": "2026-12-20T15:33:56.633Z",
+      "asOf": "2026-12-20T19:39:46.354Z",
       "url": "https://www.thermofisher.com"
     },
     {
       "symbol": "DHR",
       "name": "Danaher Corporation",
       "marketCapUsd": 164042280133.55,
-      "asOf": "2026-12-20T15:34:11.894Z",
+      "asOf": "2026-12-20T19:40:01.526Z",
       "url": "https://www.danaher.com"
     },
     {
       "symbol": "A",
       "name": "Agilent Technologies Inc.",
       "marketCapUsd": 52023765020.700005,
-      "asOf": "2026-12-20T15:34:27.136Z",
+      "asOf": "2026-12-20T19:40:16.751Z",
       "url": "https://www.agilent.com"
     },
     {
       "symbol": "RVTY",
       "name": "Revvity, Inc.",
       "marketCapUsd": 17644505543.850002,
-      "asOf": "2026-12-20T15:34:42.340Z",
+      "asOf": "2026-12-20T19:40:31.890Z",
       "url": "https://www.revvity.com"
     },
     {
       "symbol": "BIO",
       "name": "Bio-Rad Laboratories, Inc.Class A",
       "marketCapUsd": 9516068588.25,
-      "asOf": "2026-12-20T15:34:57.616Z",
+      "asOf": "2026-12-20T19:40:47.078Z",
       "url": "https://www.bio-rad.com"
     },
     {
       "symbol": "WAT",
       "name": "Waters Corp",
       "marketCapUsd": 47500464055.86,
-      "asOf": "2026-12-20T15:35:12.853Z",
+      "asOf": "2026-12-20T19:41:02.222Z",
       "url": "https://www.waters.com"
     },
     {
       "symbol": "BRKR",
       "name": "Bruker Corporation",
       "marketCapUsd": 9112944712.95,
-      "asOf": "2026-12-20T15:35:28.117Z",
+      "asOf": "2026-12-20T19:41:17.370Z",
       "url": "https://www.bruker.com"
     },
     {
       "symbol": "RGEN",
       "name": "Repligen Corp",
       "marketCapUsd": 11354134343.56,
-      "asOf": "2026-12-20T15:35:43.322Z",
+      "asOf": "2026-12-20T19:41:32.580Z",
       "url": "https://www.repligen.com"
     },
     {
       "symbol": "CRL",
       "name": "Charles River Laboratories International, Inc.",
       "marketCapUsd": 16563151643.220001,
-      "asOf": "2026-12-20T15:35:58.550Z",
+      "asOf": "2026-12-20T19:41:47.728Z",
       "url": "https://www.criver.com"
     },
     {
       "symbol": "LLY",
       "name": "Eli Lilly & Co.",
       "marketCapUsd": 1171329715765,
-      "asOf": "2026-12-20T15:36:13.778Z",
+      "asOf": "2026-12-20T19:42:02.899Z",
       "url": "https://www.lilly.com"
     },
     {
       "symbol": "PFE",
       "name": "Pfizer Inc.",
       "marketCapUsd": 146999227774.07,
-      "asOf": "2026-12-20T15:36:29.008Z",
+      "asOf": "2026-12-20T19:42:18.058Z",
       "url": "https://www.pfizer.com"
     },
     {
       "symbol": "MRK",
       "name": "Merck & Co., Inc.",
       "marketCapUsd": 335322718481.76,
-      "asOf": "2026-12-20T15:36:44.244Z",
+      "asOf": "2026-12-20T19:42:33.198Z",
       "url": "https://www.merck.com"
     },
     {
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
       "marketCapUsd": 611721611693.26,
-      "asOf": "2026-12-20T15:36:59.506Z",
+      "asOf": "2026-12-20T19:42:48.334Z",
       "url": "https://www.jnj.com"
     },
     {
       "symbol": "ABBV",
       "name": "ABBVIE INC.",
       "marketCapUsd": 504071141982.02,
-      "asOf": "2026-12-20T15:37:14.717Z",
+      "asOf": "2026-12-20T19:43:03.528Z",
       "url": "https://www.abbvie.com"
     },
     {
       "symbol": "BMY",
       "name": "Bristol-Myers Squibb Co.",
       "marketCapUsd": 112383838988.37999,
-      "asOf": "2026-12-20T15:37:29.956Z",
+      "asOf": "2026-12-20T19:43:18.759Z",
       "url": "https://www.bms.com"
     },
     {
       "symbol": "AZN",
       "name": "AstraZeneca PLC",
       "marketCapUsd": 268775237339.2,
-      "asOf": "2026-12-20T15:37:45.197Z",
+      "asOf": "2026-12-20T19:43:33.938Z",
       "url": "https://www.astrazeneca.com"
     },
     {
       "symbol": "NVS",
       "name": "Novartis AG",
       "marketCapUsd": 281064959985.04,
-      "asOf": "2026-12-20T15:38:00.445Z",
+      "asOf": "2026-12-20T19:43:49.104Z",
       "url": "https://www.novartis.com"
     },
     {
       "symbol": "SNY",
       "name": "Sanofi American Depositary Shares (Each representing one-half of one ordinary share)",
       "marketCapUsd": 123806524852.72,
-      "asOf": "2026-12-20T15:38:15.646Z",
+      "asOf": "2026-12-20T19:44:04.231Z",
       "url": "https://www.sanofi.com"
     },
     {
       "symbol": "GSK",
       "name": "GSK plc American Depositary Shares (Each representing two Ordinary Shares)",
       "marketCapUsd": 96480855172.26,
-      "asOf": "2026-12-20T15:38:30.886Z",
+      "asOf": "2026-12-20T19:44:19.401Z",
       "url": "https://www.gsk.com"
     },
     {
       "symbol": "NVO",
       "name": "Novo-Nordisk A/S",
       "marketCapUsd": 169511571537.81,
-      "asOf": "2026-12-20T15:38:46.092Z",
+      "asOf": "2026-12-20T19:44:34.589Z",
       "url": "https://www.novonordisk.com"
     },
     {
       "symbol": "TAK",
       "name": "Takeda Pharmaceutical Company Limited American Depositary Shares (each representing 1/2 of a share of Common Stock)",
       "marketCapUsd": 66837261850.48,
-      "asOf": "2026-12-20T15:39:01.366Z",
+      "asOf": "2026-12-20T19:44:49.747Z",
       "url": "https://www.takeda.com"
     },
     {
       "symbol": "ZTS",
       "name": "ZOETIS INC.",
       "marketCapUsd": 32639376088.51,
-      "asOf": "2026-12-20T15:39:16.627Z",
+      "asOf": "2026-12-20T19:45:04.905Z",
       "url": "https://www.zoetis.com"
     },
     {
       "symbol": "CTVA",
       "name": "Corteva, Inc. Common Stock",
       "marketCapUsd": 5158406790,
-      "asOf": "2026-12-20T15:39:31.868Z",
+      "asOf": "2026-12-20T19:45:20.081Z",
       "url": "https://www.corteva.com"
     },
     {
       "symbol": "BIOX",
       "name": "Bioceres Crop Solutions Corp. Ordinary Shares",
       "marketCapUsd": 10082910.778,
-      "asOf": "2026-12-20T15:39:47.121Z",
+      "asOf": "2026-12-20T19:45:35.195Z",
       "url": "https://www.biocerescrops.com"
     }
   ],
