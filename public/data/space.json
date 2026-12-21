@@ -1,6 +1,6 @@
 {
   "technology": "space",
-  "generatedAt": "2026-12-21T10:49:20.225Z",
+  "generatedAt": "2026-12-21T21:42:08.696Z",
   "entries": [
     {
       "id": "seed-falcon9-first-landing-2015",
@@ -84213,7 +84213,7 @@
       "authors": [
         "Aaron Jin Kiat Tan"
       ],
-      "classification": "B64G1/105, G01D21/00",
+      "classification": "B64G1/10, B64G1/1007, B64G1/105, B64G1/1085, B64G1/242, B64G1/2425, B64G1/244, B64G1/247, B64G1/32, B64G1/36, B64G1/428, B64G1/648, B64G3/00, B64G99/00, G01D21/00",
       "abstract": "A method, apparatus, distributed constellation architecture, and computer-readable medium are disclosed for deriving information about a physical environment through controlled modification of orbital state and measurement of resulting…",
       "ingestedAt": "2026-11-08T20:06:54.742Z",
       "orgId": "large energy model technologies limited",
@@ -105314,7 +105314,7 @@
         "Ghafourian, Mohammad A"
       ],
       "classification": "H04N25/44, H04N25/616, B64G1/1028",
-      "abstract": "[0000]    For masking exceedance pixels, a method measures pixel values for sensor pixels of an orbital sensor during an alignment change for the orbital sensor. The method iteratively stores an asserted value as a stored value in a given…",
+      "abstract": "For masking exceedance pixels, a method measures pixel values for sensor pixels of an orbital sensor during an alignment change for the orbital sensor. The method iteratively stores an asserted value as a stored value in a given pixel mask…",
       "ingestedAt": "2026-12-03T02:12:02.173Z",
       "orgId": "utah state university space dynamics laboratory",
       "relevanceScore": 0.85
@@ -118684,7 +118684,7 @@
         "Calhoun, Philip C."
       ],
       "classification": "B64G1/1071, B64G1/242, B64G1/244",
-      "abstract": "[0000]    A method and system for implementing a trajectory optimization scheme that simultaneously minimizes fuel usage of a space vehicle and contamination at the landing site during descent of the space vehicle. The method and system…",
+      "abstract": "A method and system for implementing a trajectory optimization scheme that simultaneously minimizes fuel usage of a space vehicle and contamination at the landing site during descent of the space vehicle. The method and system simulate…",
       "ingestedAt": "2026-12-17T13:01:24.040Z",
       "orgId": "united states of america as represented by the administrator of nasa",
       "relevanceScore": 0.85
@@ -118750,7 +118750,7 @@
         "Youngquist, Robert C."
       ],
       "classification": "B64G1/226, C09D183/04, C09D5/004, C09D5/1675, C09D7/61, C09D7/68, C09D7/80, C08K2201/005, C08K3/013",
-      "abstract": "A moisture-resistant reflective paint includes 33-77 weight percent of a degassed hydrophobic silicone having a transmissivity of greater than 95% to optical energy in a first wavelength band spanning 230-2500 nanometers, and 23-67 weight…",
+      "abstract": "[0000]    A moisture-resistant reflective paint includes 33-77 weight percent of a degassed hydrophobic silicone having a transmissivity of greater than 95% to optical energy in a first wavelength band spanning 230-2500 nanometers, and…",
       "ingestedAt": "2026-12-17T13:01:24.040Z",
       "orgId": "united states of america as represented by the administrator of nasa",
       "relevanceScore": 0.85
@@ -122002,6 +122002,433 @@
       "abstract": "The European Space Agency is preparing to launch a call as early as February 2027 to award three contracts for preliminary design studies for a European crew capsule. During ESA’s Intermediate Ministerial Meeting in Rome on 15 December,…",
       "ingestedAt": "2026-12-21T10:49:20.225Z",
       "relevanceScore": 0.75
+    },
+    {
+      "id": "epo-FR3176250",
+      "stage": "innovation",
+      "country": "FR",
+      "provenance": "live",
+      "source": "patent",
+      "title": "Système de contrôle thermique actif pour véhicules spatiaux réutilisables soumis à des conditions hypersoniques",
+      "org": "HSTAR FRANCE",
+      "date": "2026-12-18",
+      "url": "https://worldwide.espacenet.com/patent/search?q=FR3176250",
+      "countryEvidence": "EPO filing country FR",
+      "authors": [
+        "LEBRETHON, Olivier",
+        "VALES, Marc"
+      ],
+      "classification": "B64C1/38, B64G1/401, B64G1/402, B64G1/50, B64G1/58, B64C30/00",
+      "abstract": "Le système (1) de contrôle thermique pour véhicule aéronautique (100) comprend un réservoir basse pression (10) alimentant une turbopompe (20) entraînée par un flux de gaz prélevé au niveau du nez. La turbopompe élève la pression du fluide…",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "hstar france",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-US20260403394",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "patent",
+      "title": "Orbital Compute Architecture with Physics-Driven Resource Scheduling, Thermal Management, Safety Control, and Post-Mission Disposal Governance",
+      "org": "Kumar Sanjay",
+      "date": "2026-12-17",
+      "url": "https://worldwide.espacenet.com/patent/search?q=US20260403394",
+      "countryEvidence": "EPO filing country US",
+      "authors": [
+        "Kumar, Sanjay"
+      ],
+      "classification": "B64G1/244, B64G1/428, B64G1/52",
+      "abstract": "An orbital computing architecture in which compute workloads are scheduled, migrated, verified, and governed according to physical constraints of space operation including orbital eclipse timing, radiative heat rejection capacity, thermal…",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "kumar sanjay",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-US20260407456",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "patent",
+      "title": "FOLDABLE CAVITY RECEIVER FOR OPTICAL WIRELESS POWER TRANSMISSION",
+      "org": "Hoheisel Raymond",
+      "date": "2026-12-17",
+      "url": "https://worldwide.espacenet.com/patent/search?q=US20260407456",
+      "countryEvidence": "EPO filing country US",
+      "authors": [
+        "Hoheisel, Raymond"
+      ],
+      "classification": "B64G1/443, H02J50/005, H02J50/30, H02J50/402, H02J50/80, H02S20/30, H02S30/20, H02S50/10",
+      "abstract": "[0000]    A receiver for optical wireless power transmission includes at least one photovoltaic element attached to at least one support structure. The support structure may be foldable along folding lines to transition the receiver…",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "hoheisel raymond",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026259443",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "A DEPLOYABLE MEMBRANE STRUCTURE",
+      "org": "AALTO UNIVERSITY FOUNDATION SR",
+      "date": "2026-12-17",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026259443",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "-, Mayank"
+      ],
+      "classification": "B64G1/2221, H01Q1/1235, H01Q1/288",
+      "abstract": "The invention relates to a deployable membrane structure (202) for space applications. The structure (202) comprises multiple linear deployment structures (208a-208d) arranged so that each linear deployment structure (208a-208d) is…",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "aalto university foundation sr",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-US20260403396",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "patent",
+      "title": "PRESSURE-BASED PROTECTIVE DEVICE",
+      "org": "BLUE ORIGIN MANUFACTURING, LLC",
+      "date": "2026-12-17",
+      "url": "https://worldwide.espacenet.com/patent/search?q=US20260403396",
+      "countryEvidence": "EPO filing country US",
+      "authors": [
+        "Sinclair, Robert James"
+      ],
+      "classification": "B64G1/58, B64G1/623",
+      "abstract": "[0000]    Systems and methods disclosed herein are for a protective shield, including a thermal protective shield, which may be supported by rigid members and by circumferential hollow tori associated with individual ones of the rigid…",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "blue origin manufacturing",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-US20260403391",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "patent",
+      "title": "APPARATUSES AND METHODS FOR FACILITATING MANAGING OPERATIONS OF SATELLITES IN SPACE",
+      "org": "Vasilev Ivaylo Trendafilov",
+      "date": "2026-12-17",
+      "url": "https://worldwide.espacenet.com/patent/search?q=US20260403391",
+      "countryEvidence": "EPO filing country US",
+      "authors": [
+        "Vasilev, Ivaylo Trendafilov"
+      ],
+      "classification": "B64G1/1078, B64G1/244",
+      "abstract": "The present disclosure provides an apparatus for facilitating managing operations of satellites in space. Further, the apparatus may include a body, a propulsion unit, an interface unit, a sensor, and a processor. The propulsion unit is…",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "vasilev ivaylo trendafilov",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026252103",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "INTELLIGENT GRAVITY SIMULATION APPARATUS AND METHOD THEREOF",
+      "org": "HUANG, Michael",
+      "date": "2026-12-03",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026252103",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "HUANG, Michael"
+      ],
+      "classification": "A61H1/02, A61H3/00, A63B21/065, A63B22/02, A63B24/0062, A63B24/0087, B64G1/465, G06F3/011, G06F3/016, H02N15/00, A63B2024/009, A63B2220/51, A63B2220/56, A63B2220/80, A63B2220/833, A63B2225/50, G06F2203/012",
+      "abstract": "An intelligent gravity simulation method is executed by a controller of a force generator in an intelligent gravity simulation apparatus, and the intelligent gravity simulation method comprises the following steps: controlling a plurality…",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "huang michael",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-CN123203619",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "patent",
+      "title": "数据传输方法、I-UPF网元、低轨卫星、通信系统和存储介质",
+      "org": "上海卫星互联网研究院有限公司",
+      "date": "2026-12-01",
+      "url": "https://worldwide.espacenet.com/patent/search?q=CN123203619",
+      "countryEvidence": "EPO filing country CN",
+      "authors": [
+        "邓瑶",
+        "马景旺",
+        "张成晨",
+        "杜平"
+      ],
+      "classification": "H04B7/185, H04L61/5007",
+      "abstract": "本公开提供一种数据传输方法、I‑UPF网元、低轨卫星、通信系统和存储介质，属于卫星通信领域。数据传输方法包括：在接收到第一用户设备发送给第二用户设备的数据的情况下，将数据发送给第二用户设备对应的PSA‑UPF网元，其中第一I‑UPF网元为第一用户设备对应的I‑UPF网元。",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "上海卫星互联网研究院有限公司",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-CN123203620",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "patent",
+      "title": "指令生成方法及装置、程序产品、存储介质和电子设备",
+      "org": "上海卫星互联网研究院有限公司",
+      "date": "2026-12-01",
+      "url": "https://worldwide.espacenet.com/patent/search?q=CN123203620",
+      "countryEvidence": "EPO filing country CN",
+      "authors": [
+        "童建飞",
+        "孙羿",
+        "徐晓帆",
+        "章跃跃",
+        "缪馨"
+      ],
+      "classification": "H04B7/185",
+      "abstract": "本申请实施例提供了一种指令生成方法及装置、程序产品、存储介质和电子设备，其中，该方法包括：向目标设备发送第一指令；接收目标设备的第一服务请求，其中，第一服务请求中包括目标设备的运行轨迹；基于运行轨迹生成目标指令。通过本申请，解决了相关技术中由于卫星和同轨接续卫星之间的网络覆盖空间有限，影响终端的通信质量的问题，进而达到了提高目标设备的通信质量的效果。",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "上海卫星互联网研究院有限公司",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-CN123204562",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "patent",
+      "title": "通信方法以及相关装置",
+      "org": "华为技术有限公司",
+      "date": "2026-12-01",
+      "url": "https://worldwide.espacenet.com/patent/search?q=CN123204562",
+      "countryEvidence": "EPO filing country CN",
+      "authors": [
+        "汪宇"
+      ],
+      "classification": "H04B7/185, H04W36/00, H04W48/08, H04W48/16, H04W48/20, H04W76/27",
+      "abstract": "本申请实施例一种通信方法以及相关装置，方法包括：接收第一消息，第一消息携带第一指示信息，第一指示信息用于指示是否利用低层触发移动性LTM配置信息进行接入；在第一指示信息指示利用LTM配置信息进行接入的情况下，通过N个LTM配置信息中的第一LTM配置信息进行接入，N个LTM配置信息中的LTM配置信息存储于终端设备或者携带于第一消息中，N为正整数。如此，在终端设备重新接入时，可以利用预先存储的第一LTM配置信息进行接入配置，无需在接入的过程中接收额外的信令以获取用于接入的配置信息…",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "华为技术有限公司",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-CN123204067",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "patent",
+      "title": "语音编解码方法和通信装置",
+      "org": "华为技术有限公司",
+      "date": "2026-12-01",
+      "url": "https://worldwide.espacenet.com/patent/search?q=CN123204067",
+      "countryEvidence": "EPO filing country CN",
+      "authors": [
+        "黄莉",
+        "李永翠",
+        "邓韬玉",
+        "吴义壮",
+        "李岩"
+      ],
+      "classification": "H04B7/185, H04L65/1016, H04L65/1069, H04L65/75, H04M7/00",
+      "abstract": "[0001]    本申请提供一种语音编解码方法和通信装置。其中，语音编解码方法包括：在满足第一条件的情况下，发送第一消息，其中，第一条件包括终端在使用GEO卫星通信和/或终端支持基于物联网非地面的IMS，第一消息用于请求AI模型，AI模型用于IMS语音服务中的IMS信息的编码和/或解码；接收第一AI模型；基于第一AI模型对IMS语音服务中的第一IMS信息编码和/或解码。本申请提供的技术方案，可以实现基于AI模型的语音编解码，从而进一步实现基于NB‑IoT通过GEO实现IMS…",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "华为技术有限公司",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-CN123203719",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "patent",
+      "title": "通信方法、通信节点及存储介质",
+      "org": "中兴通讯股份有限公司",
+      "date": "2026-12-01",
+      "url": "https://worldwide.espacenet.com/patent/search?q=CN123203719",
+      "countryEvidence": "EPO filing country CN",
+      "authors": [
+        "徐汉青",
+        "张楠",
+        "崔方宇"
+      ],
+      "classification": "H04B7/185, H04L1/1812, H04L5/00",
+      "abstract": "[0001]    本申请提供了一种通信方法、通信节点及计算机可读存储介质，该方法应用于第一通信节点，该方法包括：根据第二通信节点通过第一消息配置的HARQ进程和/或HARQ进程组，与第二通信节点进行通信交互。通过该方法，第二通信节点可以通过第一消息灵活地为第一通信节点进行HARQ进程和/或HARQ进程组的配置，从而可以增加第一通信节点的HARQ进程数目和/或HARQ进程组数目，因此可以有效增加NTN链路的传输效率和吞吐量，减轻或消除HARQ stalling问题。",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "中兴通讯股份有限公司",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-CN123204470",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "patent",
+      "title": "时分双工TDD卫星通信系统中的帧结构配置方法及装置",
+      "org": "中国星网网络创新研究院有限公司",
+      "date": "2026-12-01",
+      "url": "https://worldwide.espacenet.com/patent/search?q=CN123204470",
+      "countryEvidence": "EPO filing country CN",
+      "authors": [
+        "王妮炜",
+        "张路"
+      ],
+      "classification": "H04B7/185, H04L5/14, H04W24/02, H04W4/06, H04W60/00, H04W72/0446, H04W74/0833, H04W80/02, H04W84/06",
+      "abstract": "[0001]    本公开提出一种TDD卫星通信系统中的帧结构配置方法及装置，该方法包括：网络设备向终端发送第一配置信息和第二配置信息，第一配置信息包含指示第一帧结构和第二帧结构的配置的信息，第二配置信息包含指示第三帧结构的配置的信息，第一帧结构为终端在处于RRC空闲态时从发起初始随机接入直至完成初始注册期间所用的帧结构，第二帧结构为终端在完成初始注册后处于RRC连接态时所用的帧结构的初始化配置，第三帧结构为终端在完成初始注册后处于RRC连接态时所用的帧结构，第一帧结构、第二…",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "中国星网网络创新研究院有限公司",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-CN123204547",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "patent",
+      "title": "一种小区重选方法、设备及存储介质",
+      "org": "中国星网网络创新研究院有限公司",
+      "date": "2026-12-01",
+      "url": "https://worldwide.espacenet.com/patent/search?q=CN123204547",
+      "countryEvidence": "EPO filing country CN",
+      "authors": [
+        "齐岽清",
+        "张少伟",
+        "滕瑞",
+        "芒戈",
+        "池佃婷"
+      ],
+      "classification": "H04B7/185, H04W24/02, H04W36/08, H04W36/20, H04W36/30, H04W84/06",
+      "abstract": "[0001]    本说明书涉及通信技术领域，尤其是涉及一种小区重选方法、设备及存储介质。其中将NGSO卫星对高轨地球静止轨道GEO卫星进行干扰规避的配置参数通过系统信息块SIB发送给终端；终端根据所述配置参数确定所述NGSO卫星对所述GEO卫星进行干扰规避的时段，从而进行小区重选。本说明书实施例可以预测非静止轨道卫星对高轨地球静止轨道卫星产生干扰的时段，从而可以在NGSO卫星进入到规避区域之前进行小区重选，保证终端的通信连续。",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "中国星网网络创新研究院有限公司",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-CN123204661",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "patent",
+      "title": "通信方法、通信装置及通信系统",
+      "org": "华为技术有限公司",
+      "date": "2026-12-01",
+      "url": "https://worldwide.espacenet.com/patent/search?q=CN123204661",
+      "countryEvidence": "EPO filing country CN",
+      "authors": [
+        "王毓芳"
+      ],
+      "classification": "H04B7/185, H04W36/08, H04W36/30, H04W76/11, H04W76/38, H04W84/06",
+      "abstract": "本申请提供了一种通信方法、通信装置及通信系统。该方法包括：SMF网元在接收第一消息后，SMF网元可以向第一消息指示的第一接入网网元关联的UPF网元请求建立接口偶联，而非SMF网元基于本地静态配置的UPF网元信息，与所有UPF网元都建立接口偶联。这样，有助于减少SMF网元和S‑UPF网元的资源的消耗，还有助于减少建立接口偶联时消耗的星地间/星间链路的带宽资源。",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "华为技术有限公司",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-CN123204473",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "patent",
+      "title": "一种通信方法及装置",
+      "org": "华为技术有限公司",
+      "date": "2026-12-01",
+      "url": "https://worldwide.espacenet.com/patent/search?q=CN123204473",
+      "countryEvidence": "EPO filing country CN",
+      "authors": [
+        "汪宇"
+      ],
+      "classification": "H04B7/185, H04L5/00, H04W24/02",
+      "abstract": "[0001]    本申请实施例公开了一种通信方法及装置，可以应用于NTN/TN融合网络或者NTN网络，如卫星通信系统，该方法包括：生成第一消息，第一消息包括传输适配层控制信息，传输适配层控制信息用于指示传输路径中各个网络装置对第一消息的处理方式，传输路径为从第一网络装置至第二网络装置的网络装置间的传输路径，传输路径包括至少一个中继网络装置；向第二网络装置发送第一消息。通过在第一消息中携带传输适配层控制信息，使得各个网络装置可以获知采用哪种处理方式对第一消息的处理，实现各个网…",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "华为技术有限公司",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-CN123203618",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "patent",
+      "title": "一种波束调度方法及装置",
+      "org": "中国星网网络创新研究院有限公司",
+      "date": "2026-12-01",
+      "url": "https://worldwide.espacenet.com/patent/search?q=CN123203618",
+      "countryEvidence": "EPO filing country CN",
+      "authors": [
+        "张路",
+        "王高健",
+        "王雪",
+        "韩志聪",
+        "芒戈",
+        "王妮炜",
+        "章扬"
+      ],
+      "classification": "H04B7/185, H04L5/14, H04W72/044, H04W72/1268, H04W72/1273",
+      "abstract": "本申请提出了一种波束调度方法及装置，涉及通信技术领域。本申请通过确定当前帧周期内待进行调度的波束将指向的至少一个波位，其中，波位为单个波束在地面上的投影区域；获取位于波位内的每个终端在当前帧周期内所采用的TDD帧结构；根据波位内的每个终端在当前帧周期内所采用的TDD帧结构对波位进行波束调度。本申请根据波位内的每个终端在当前帧周期内所采用的TDD帧结构以确定波位在当前帧周期内的波束调度方案，能够实现对波位进行灵活波束调度，避免终端间干扰。",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "中国星网网络创新研究院有限公司",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-CN123203621",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "patent",
+      "title": "卫星波束调整方法、装置、电子设备及存储介质",
+      "org": "中国星网网络创新研究院有限公司",
+      "date": "2026-12-01",
+      "url": "https://worldwide.espacenet.com/patent/search?q=CN123203621",
+      "countryEvidence": "EPO filing country CN",
+      "authors": [
+        "王高健",
+        "芒戈",
+        "张少伟",
+        "魏朋枭",
+        "王妮炜",
+        "王雪",
+        "章扬"
+      ],
+      "classification": "H04B7/185, H04W74/0833",
+      "abstract": "本公开提出了一种卫星波束调整方法、装置、电子设备及存储介质，涉及无线通信技术领域，该方法包括：接收终端发送的指示信息，指示信息用于指示终端的定时提前量；响应于未获取到终端的位置信息，基于终端的定时提前量，对卫星波束进行波束指向优化。由此，在无法通过终端发送的指示信息获取到终端的位置信息的情况下，基于终端的定时提前量，对卫星波束进行波束指向优化，相较于当前技术中采用跳波束的模式以使一颗卫星覆盖服务上千个波位的方式，可以降低占用的信道资源，提高链路吞吐量，提高了卫星通信系统的整体…",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "中国星网网络创新研究院有限公司",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-CN123184692",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "patent",
+      "title": "运维管理方法、电子设备、存储介质及程序产品",
+      "org": "中兴通讯股份有限公司",
+      "date": "2026-11-27",
+      "url": "https://worldwide.espacenet.com/patent/search?q=CN123184692",
+      "countryEvidence": "EPO filing country CN",
+      "authors": [
+        "陈熙鹏"
+      ],
+      "classification": "H04B7/185, H04W24/04, H04W92/10",
+      "abstract": "本公开提供一种运维管理方法、电子设备、存储介质及程序产品，涉及通信技术领域，用于增加运维管理可用的网络资源。该方法包括：NTN网元获取终端设备通过无线空口发送的第一运维管理请求消息，第一运维管理请求消息用于指示NTN网元执行运维管理操作，执行第一运维管理请求消息指示的运维管理操作。",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "orgId": "中兴通讯股份有限公司",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "gnews-BBMXFZdFplNk9menFjS0NDbTFsMFdkQTFucWdFdmoyX0ZfZlZ6dVE4UTNrdlBBUFI-oc-5",
+      "stage": "investment",
+      "country": null,
+      "provenance": "auto",
+      "source": "news",
+      "title": "Growing Opportunities: NASA Space Grant Funds Faculty-Student Native Plant Study",
+      "org": "",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0hPeTBJU1RhUVdqV01mQ3JFbXh1YjhHSnczRjE0T0JRR0dMU2Frc2R0QmNfcXpTTnlXRzZRdjBNWm5XeWtyRm5Sd1ZkanpxU1NnTzcyckR0RElPa2VLdHlJQVdKOVRhbVdQN2VELTRFMHhzU2h2V3VjZE1TYTFqUlhQQlBBMXFZdFplNk9menFjS0NDbTFsMFdkQTFucWdFdmoyX0ZfZlZ6dVE4UTNrdlBBUFI?oc=5",
+      "publisher": "The College Today",
+      "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
+      "abstract": "Growing Opportunities: NASA Space Grant Funds Faculty-Student Native Plant Study The College Today",
+      "ingestedAt": "2026-12-21T21:42:08.696Z",
+      "relevanceScore": 0.7
     }
   ],
   "trend": [
@@ -129543,13 +129970,13 @@
         "BD": 1
       },
       "stageCounts": {
-        "innovation": 614,
+        "innovation": 632,
         "scaling": 21,
         "adoption": 22,
-        "investment": 43
+        "investment": 44
       },
       "fundingUsd": 300000,
-      "totalEntries": 6153,
+      "totalEntries": 6173,
       "windowCap": 600
     }
   ],
@@ -129586,7 +130013,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-12-21T10:49:20.225Z",
+      "lastSuccessfulPull": "2026-12-21T21:42:08.696Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -129786,12 +130213,12 @@
     },
     {
       "sourceName": "EPO Patents",
-      "lastSuccessfulPull": "2026-12-20T15:50:29.303Z",
+      "lastSuccessfulPull": "2026-12-21T21:42:08.696Z",
       "pollCadence": "every 3 hours (the same GitHub Actions run as every other automated source)",
       "structuralLag": "~18 months typical (patent office filing-to-publication lag)",
       "coverageGaps": "needs EPO_KEY/EPO_SECRET — skipped entirely (soft-fail) if unset",
       "key": "epo",
-      "lastRunOutcome": "failed",
+      "lastRunOutcome": "ok",
       "recentMisses": [
         {
           "date": "2026-12-19",
@@ -129800,16 +130227,12 @@
         {
           "date": "2026-12-20",
           "outcome": "failed"
-        },
-        {
-          "date": "2026-12-21",
-          "outcome": "failed"
         }
       ]
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-12-21T10:49:20.225Z",
+      "lastSuccessfulPull": "2026-12-21T21:42:08.696Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -129818,7 +130241,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-12-21T10:49:20.225Z",
+      "lastSuccessfulPull": "2026-12-21T21:42:08.696Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -129827,7 +130250,7 @@
     },
     {
       "sourceName": "Federal research grants by program (USASpending)",
-      "lastSuccessfulPull": "2026-12-21T10:49:20.225Z",
+      "lastSuccessfulPull": "2026-12-21T21:42:08.696Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key; only configured for verticals where NSF's keyword search is measurably the wrong instrument",
       "structuralLag": "USASpending typically posts within days to weeks of award execution",
       "coverageGaps": "US federal assistance awards only, so the same US weighting NSF carries. Filtered by the funder's own CFDA program number rather than by keyword, which is why it is on-topic where NSF is not — but it is a top-100-by-award-size sample rather than a census, since the real result set is larger than one page. Only space is configured (NASA 43.012 Space Technology); NIH for biotechnology is the obvious next addition and is unbuilt.",
@@ -130027,7 +130450,7 @@
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-12-21T10:49:20.225Z",
+      "lastSuccessfulPull": "2026-12-21T21:42:08.696Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -130036,7 +130459,7 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-12-21T10:49:20.225Z",
+      "lastSuccessfulPull": "2026-12-21T21:42:08.696Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
@@ -130051,7 +130474,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-12-21T10:49:20.225Z",
+      "lastSuccessfulPull": "2026-12-21T21:42:08.696Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -130060,7 +130483,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-12-21T10:49:20.225Z",
+      "lastSuccessfulPull": "2026-12-21T21:42:08.696Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -130069,7 +130492,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-12-21T10:49:20.225Z",
+      "lastSuccessfulPull": "2026-12-21T21:42:08.696Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -130078,7 +130501,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-12-21T10:49:20.225Z",
+      "lastSuccessfulPull": "2026-12-21T21:42:08.696Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -130278,7 +130701,7 @@
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-12-21T10:49:20.225Z",
+      "lastSuccessfulPull": "2026-12-21T21:42:08.696Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -130291,238 +130714,238 @@
       "symbol": "RKLB",
       "name": "Rocket Lab Corporation Common Stock",
       "marketCapUsd": 40331221848.45,
-      "asOf": "2026-12-21T10:40:02.054Z",
+      "asOf": "2026-12-21T21:31:17.990Z",
       "url": "https://www.rocketlabusa.com"
     },
     {
       "symbol": "LUNR",
       "name": "Intuitive Machines, Inc. Class A Common Stock",
       "marketCapUsd": 1919409647.74,
-      "asOf": "2026-12-21T10:40:17.292Z",
+      "asOf": "2026-12-21T21:31:33.169Z",
       "url": "https://www.intuitivemachines.com"
     },
     {
       "symbol": "RDW",
       "name": "Redwire Corporation",
       "marketCapUsd": 1666460644.56,
-      "asOf": "2026-12-21T10:40:32.540Z",
+      "asOf": "2026-12-21T21:31:48.312Z",
       "url": "https://www.rdw.com"
     },
     {
       "symbol": "SPCE",
       "name": "Virgin Galactic Holdings, Inc.",
       "marketCapUsd": 175951109.56,
-      "asOf": "2026-12-21T10:40:47.746Z",
+      "asOf": "2026-12-21T21:32:03.484Z",
       "url": "https://www.virgingalactic.com"
     },
     {
       "symbol": "MNTS",
       "name": "Momentus Inc. Class A Common Stock",
       "marketCapUsd": 40185879.67,
-      "asOf": "2026-12-21T10:41:02.983Z",
+      "asOf": "2026-12-21T21:32:18.681Z",
       "url": "https://www.momentus.space"
     },
     {
       "symbol": "VOYG",
       "name": "Voyager Technologies, Inc.",
       "marketCapUsd": 1423294984.2,
-      "asOf": "2026-12-21T10:41:18.265Z",
+      "asOf": "2026-12-21T21:32:33.847Z",
       "url": "https://www.voyagertechnologies.com"
     },
     {
       "symbol": "SIDU",
       "name": "Sidus Space, Inc. Class A Common Stock",
       "marketCapUsd": 113372365.12,
-      "asOf": "2026-12-21T10:41:33.476Z",
+      "asOf": "2026-12-21T21:32:48.995Z",
       "url": "https://www.sidusspace.com"
     },
     {
       "symbol": "ASTS",
       "name": "AST SpaceMobile, Inc. Class A Common Stock",
       "marketCapUsd": 8755156319.76,
-      "asOf": "2026-12-21T10:41:48.683Z",
+      "asOf": "2026-12-21T21:33:04.181Z",
       "url": "https://www.ast-science.com"
     },
     {
       "symbol": "PL",
       "name": "Planet Labs PBC",
       "marketCapUsd": 4856784716.07,
-      "asOf": "2026-12-21T10:42:03.983Z",
+      "asOf": "2026-12-21T21:33:19.357Z",
       "url": "https://www.planet.com"
     },
     {
       "symbol": "BKSY",
       "name": "BlackSky Technology Inc.",
       "marketCapUsd": 760792615.08,
-      "asOf": "2026-12-21T10:42:19.252Z",
+      "asOf": "2026-12-21T21:33:34.523Z",
       "url": "https://www.blacksky.com"
     },
     {
       "symbol": "SPIR",
       "name": "Spire Global, Inc.",
       "marketCapUsd": 326260704.96000004,
-      "asOf": "2026-12-21T10:42:34.458Z",
+      "asOf": "2026-12-21T21:33:49.673Z",
       "url": "https://www.spire.com"
     },
     {
       "symbol": "VSAT",
       "name": "Viasat Inc",
       "marketCapUsd": 8941538554.96,
-      "asOf": "2026-12-21T10:42:49.748Z",
+      "asOf": "2026-12-21T21:34:04.808Z",
       "url": "https://www.viasat.com"
     },
     {
       "symbol": "GSAT",
       "name": "Globalstar, Inc. Common Stock",
       "marketCapUsd": 11367617784.300001,
-      "asOf": "2026-12-21T10:43:20.241Z",
+      "asOf": "2026-12-21T21:34:35.164Z",
       "url": "https://www.globalstar.com"
     },
     {
       "symbol": "TSAT",
       "name": "Telesat Corporation Class A Common Shares and Class B Variable Voting Shares",
       "marketCapUsd": 860872450.9,
-      "asOf": "2026-12-21T10:43:35.475Z",
+      "asOf": "2026-12-21T21:34:50.292Z",
       "url": "https://www.telesat.com"
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corp.",
       "marketCapUsd": 138870749382.4,
-      "asOf": "2026-12-21T10:43:50.706Z",
+      "asOf": "2026-12-21T21:35:05.433Z",
       "url": "https://www.lockheedmartin.com"
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman Corp.",
       "marketCapUsd": 79651297047.62999,
-      "asOf": "2026-12-21T10:44:05.987Z",
+      "asOf": "2026-12-21T21:35:20.664Z",
       "url": "https://www.northropgrumman.com"
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
       "marketCapUsd": 272182158531.59998,
-      "asOf": "2026-12-21T10:44:21.230Z",
+      "asOf": "2026-12-21T21:35:35.899Z",
       "url": "https://www.rtx.com"
     },
     {
       "symbol": "BA",
       "name": "Boeing Company",
       "marketCapUsd": 123891623619.6,
-      "asOf": "2026-12-21T10:44:36.461Z",
+      "asOf": "2026-12-21T21:35:51.047Z",
       "url": "https://www.boeing.com"
     },
     {
       "symbol": "GD",
       "name": "General Dynamics Corporation",
       "marketCapUsd": 99285595160.78,
-      "asOf": "2026-12-21T10:44:51.671Z",
+      "asOf": "2026-12-21T21:36:06.206Z",
       "url": "https://www.gd.com"
     },
     {
       "symbol": "LHX",
       "name": "L3Harris Technologies, Inc.",
       "marketCapUsd": 49158855519.33,
-      "asOf": "2026-12-21T10:45:06.912Z",
+      "asOf": "2026-12-21T21:36:21.398Z",
       "url": "https://www.l3harris.com"
     },
     {
       "symbol": "LDOS",
       "name": "Leidos Holdings, Inc.",
       "marketCapUsd": 16960922723.91,
-      "asOf": "2026-12-21T10:45:22.122Z",
+      "asOf": "2026-12-21T21:36:36.579Z",
       "url": "https://www.leidos.com"
     },
     {
       "symbol": "HII",
       "name": "Huntington Ingalls Industries, Inc.",
       "marketCapUsd": 12156769510,
-      "asOf": "2026-12-21T10:45:37.363Z",
+      "asOf": "2026-12-21T21:36:51.737Z",
       "url": "https://www.hii.com"
     },
     {
       "symbol": "KTOS",
       "name": "Kratos Defense & Security Solutions, Inc.",
       "marketCapUsd": 6305279782.92,
-      "asOf": "2026-12-21T10:45:52.595Z",
+      "asOf": "2026-12-21T21:37:06.895Z",
       "url": "https://www.kratosdefense.com"
     },
     {
       "symbol": "AVAV",
       "name": "AeroVironment, Inc.",
       "marketCapUsd": 6978793230.370001,
-      "asOf": "2026-12-21T10:46:07.871Z",
+      "asOf": "2026-12-21T21:37:22.089Z",
       "url": "https://www.avinc.com"
     },
     {
       "symbol": "TXT",
       "name": "Textron, Inc.",
       "marketCapUsd": 13325002348.14,
-      "asOf": "2026-12-21T10:46:23.078Z",
+      "asOf": "2026-12-21T21:37:37.301Z",
       "url": "https://www.textron.com"
     },
     {
       "symbol": "ESLT",
       "name": "Elbit Systems Ltd",
       "marketCapUsd": 39733575870.88,
-      "asOf": "2026-12-21T10:46:38.316Z",
+      "asOf": "2026-12-21T21:37:52.448Z",
       "url": "https://www.elbitsystems.com"
     },
     {
       "symbol": "HEI",
       "name": "HEICO Corporation",
       "marketCapUsd": 48722226531.1,
-      "asOf": "2026-12-21T10:46:53.522Z",
+      "asOf": "2026-12-21T21:38:07.567Z",
       "url": "https://www.heico.com"
     },
     {
       "symbol": "TDG",
       "name": "TransDigm Group Incorporated",
       "marketCapUsd": 69247206966,
-      "asOf": "2026-12-21T10:47:08.765Z",
+      "asOf": "2026-12-21T21:38:22.780Z",
       "url": "https://www.transdigm.com"
     },
     {
       "symbol": "ATRO",
       "name": "Astronics Corp",
       "marketCapUsd": 3183182391.29,
-      "asOf": "2026-12-21T10:47:23.976Z",
+      "asOf": "2026-12-21T21:38:37.925Z",
       "url": "https://www.astronics.com"
     },
     {
       "symbol": "CW",
       "name": "Curtiss-Wright Corp.",
       "marketCapUsd": 17878234231.399998,
-      "asOf": "2026-12-21T10:47:39.212Z",
+      "asOf": "2026-12-21T21:38:53.103Z",
       "url": "https://www.curtisswright.com"
     },
     {
       "symbol": "TDY",
       "name": "Teledyne Technologies Incorporated",
       "marketCapUsd": 30659793357.83,
-      "asOf": "2026-12-21T10:47:54.421Z",
+      "asOf": "2026-12-21T21:39:08.292Z",
       "url": "https://www.teledyne.com"
     },
     {
       "symbol": "BWXT",
       "name": "BWX Technologies, Inc.",
       "marketCapUsd": 12461943043.97,
-      "asOf": "2026-12-21T10:48:09.657Z",
+      "asOf": "2026-12-21T21:39:23.496Z",
       "url": "https://www.bwxt.com"
     },
     {
       "symbol": "HWM",
       "name": "Howmet Aerospace Inc.",
       "marketCapUsd": 95589628586.2,
-      "asOf": "2026-12-21T10:48:24.918Z",
+      "asOf": "2026-12-21T21:39:38.733Z",
       "url": "https://www.howmet.com"
     },
     {
       "symbol": "TRMB",
       "name": "Trimble Inc. Common Stock",
       "marketCapUsd": 12927012826.39,
-      "asOf": "2026-12-21T10:48:40.121Z",
+      "asOf": "2026-12-21T21:39:53.934Z",
       "url": "https://www.trimble.com"
     }
   ],
