@@ -1,6 +1,6 @@
 {
   "technology": "quantum-computing",
-  "generatedAt": "2026-12-22T18:41:02.365Z",
+  "generatedAt": "2026-12-23T01:02:41.149Z",
   "entries": [
     {
       "id": "seed-ibm-roadmap-2025",
@@ -104879,7 +104879,6 @@
       "url": "https://quantumcomputingreport.com/cgi-and-d-wave-partner-to-commercialize-enterprise-quantum-optimization-across-transportation-logistics-and-retail/",
       "publisher": "Quantum Computing Report",
       "countryEvidence": "matched \"D-Wave\" (auto-classified from Quantum Computing Report RSS, unverified)",
-      "abstract": "CGI and D-Wave have partnered to bring quantum optimization solutions to enterprises, integrating D-Wave's quantum hardware into CGI's IT services. This collaboration aims to develop quantum-powered applications for complex challenges in…",
       "deploymentStatus": "pilot",
       "ingestedAt": "2026-09-24T08:06:28.897Z",
       "relevanceScore": 0.75
@@ -104896,7 +104895,6 @@
       "url": "https://quantumcomputingreport.com/q-ctrl-executes-100-qubit-quantum-fourier-transform-using-convolutional-compilation-strategy/",
       "publisher": "Quantum Computing Report",
       "countryEvidence": "matched \"IBM\" (auto-classified from Quantum Computing Report RSS, unverified)",
-      "abstract": "Q-CTRL has successfully executed the Quantum Fourier Transform (QFT) on up to 100 qubits using a novel Convolutional Compilation Strategy, demonstrating the largest functional QFT on quantum hardware to date. This method eliminates routing…",
       "ingestedAt": "2026-09-24T08:06:28.897Z",
       "relevanceScore": 0.75
     },
@@ -104942,11 +104940,6 @@
       "url": "https://doi.org/10.1007/s11128-026-05342-7",
       "countryEvidence": "institution country codes [PK, PK] → PK",
       "citations": 0,
-      "authors": [
-        "Imama Tul Birrah Khan",
-        "Muhammad Faryad"
-      ],
-      "venue": "Quantum Information Processing",
       "ingestedAt": "2026-09-24T14:06:47.584Z",
       "orgId": "lahore university of management sciences",
       "relevanceScore": 0.6
@@ -104963,13 +104956,6 @@
       "url": "https://doi.org/10.7566/jpsj.95.104005",
       "countryEvidence": "institution country codes [JP, JP, JP] → JP",
       "citations": 0,
-      "abstract": "The dynamics of single-qubit coherence and two-qubit entanglement are investigated in the Bloch channels with the indefinite causal order, which is created by means of a quantum switch. Coherence and entanglement are quantified…",
-      "authors": [
-        "Yu Toyama",
-        "Sachiko Kitajima",
-        "Masashi Ban"
-      ],
-      "venue": "Journal of the Physical Society of Japan",
       "ingestedAt": "2026-09-24T14:06:47.584Z",
       "orgId": "ochanomizu university",
       "relevanceScore": 0.6
@@ -105451,7 +105437,6 @@
       "url": "https://thequantuminsider.com/2026/09/24/infleqtion-achieves-30-entangled-logical-qubits-on-its-sqale-quantum-computer/",
       "publisher": "The Quantum Insider",
       "countryEvidence": "no location match (auto-classified from The Quantum Insider RSS, unverified)",
-      "abstract": "Insider Brief PRESS RELEASE — Infleqtion (NYSE: INFQ), a global leader in quantum computing and quantum sensing powered by neutral-atom technology, today announced it has achieved 30 entangled logical qubits using just 80 physical qubits…",
       "ingestedAt": "2026-09-24T14:06:47.584Z",
       "relevanceScore": 0.75
     },
@@ -105467,7 +105452,6 @@
       "url": "https://quantumzeitgeist.com/nih-quantum-endometriosis-ufs-eces-laura/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "UF’s Laura Kim received an NIH award to develop a diamond-based quantum sensing platform for earlier endometriosis detection, impacting the 1 in 10 women affected.",
       "ingestedAt": "2026-09-24T14:06:47.584Z",
       "relevanceScore": 0.75
     },
@@ -105483,7 +105467,6 @@
       "url": "https://quantumzeitgeist.com/quantum-computing-businesses-cgi-d-wave/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "matched \"D-Wave\" (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "CGI & D-Wave Quantum partner to accelerate enterprise quantum adoption, helping businesses tackle complex optimization challenges.",
       "ingestedAt": "2026-09-24T14:06:47.584Z",
       "relevanceScore": 0.75
     },
@@ -105499,7 +105482,6 @@
       "url": "https://quantumzeitgeist.com/columbia-university-blavatnik-awards-recognize-columbias/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "Natalie Fardian-Melamed was named a 2026 Laureate in Physical Sciences & Engineering and Zhihao Cui, a Finalist in Chemical Sciences, with Blavatnik Regional Awards for Young Scientists. Fardian-Melamed is recognized for engineering…",
       "ingestedAt": "2026-09-24T14:06:47.584Z",
       "relevanceScore": 0.75
     },
@@ -105530,7 +105512,6 @@
       "url": "https://www.insidequantumtechnology.com/news-archive/scaling-and-operational-excellence-for-quantum-finance-categories-risk-modeling-portfolio-optimization-cryptography-q-day/",
       "publisher": "Inside Quantum Technology",
       "countryEvidence": "no location match (auto-classified from Inside Quantum Technology RSS, unverified)",
-      "abstract": "In the rapidly evolving landscape of Quantum Finance Strategy , global financial institutions are transitioning from abstract theory to hard commercial frameworks. They generally categorize their deployments into two operational phases:…",
       "ingestedAt": "2026-09-24T18:53:25.010Z",
       "relevanceScore": 0.75
     },
@@ -105546,7 +105527,6 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWV3VnUlg4SDZBUFZDY3FJZFlzTjM5WUlYWm91b2xHOWtYT1M2Z2RWYVQ4MlZkY3N1dmJZUWExRGdyVHlOVURpWVZpLUpTSG40OFh4ajlVdTc0RWFTaFNoVTJhaGo3bnJnZG9VYlB4c0lFZXJUTVBDWC13MzItdw?oc=5",
       "publisher": "Phys.org",
       "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
-      "abstract": "By combining quantum and classical computing, researchers improve investment selection Phys.org",
       "ingestedAt": "2026-09-24T18:53:25.010Z",
       "relevanceScore": 0.7
     },
@@ -105578,7 +105558,6 @@
       "url": "https://quantumzeitgeist.com/graphene-nanotorus-qubit-initial-state-control-relaxation/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "A system heated to a higher temperature can sometimes cool faster than one starting colder, an effect now demonstrated with surprising precision in a nanoscale material. Bare Gibbs initialisation of a graphene nanotorus qubit yielded broad…",
       "ingestedAt": "2026-09-25T02:52:24.286Z",
       "relevanceScore": 0.75
     },
@@ -105594,7 +105573,6 @@
       "url": "https://quantumzeitgeist.com/circuits-track-auxiliary-qubit-classiq/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "Classiq’s approach uses auxiliary qubits—temporary workspace qubits designed to return to |0⟩—to identify errors during quantum calculations.",
       "ingestedAt": "2026-09-25T02:52:24.286Z",
       "relevanceScore": 0.75
     },
@@ -105610,7 +105588,6 @@
       "url": "https://quantumzeitgeist.com/ionq-256-qubit-computer-florida-international/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "matched \"IonQ\" (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "Florida International University will gain access to the IonQ Superion system, a 256-qubit quantum computer, by late 2027.",
       "ingestedAt": "2026-09-25T02:52:24.286Z",
       "relevanceScore": 0.75
     },
@@ -105626,7 +105603,6 @@
       "url": "https://quantumzeitgeist.com/sealsq-chips-quantum-resistant-security-passes/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "matched \"NIST\" (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "SEALSQ’s VaultIC408 secure element received FIPS 140-3 Level 3 validation from NIST, bolstering its position in post-quantum hardware security programs.",
       "ingestedAt": "2026-09-25T02:52:24.286Z",
       "relevanceScore": 0.75
     },
@@ -105642,7 +105618,6 @@
       "url": "https://quantumzeitgeist.com/quantum-science-clear-iqc-students/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "IQC students Caroline Lima & Ireneo Membrere won the 2026 David Johnston Outreach Award for making complex quantum information research accessible, dispelling myths & inspiring STEM curiosity.",
       "ingestedAt": "2026-09-25T02:52:24.286Z",
       "relevanceScore": 0.75
     },
@@ -105658,7 +105633,6 @@
       "url": "https://quantumzeitgeist.com/sydney-quantum-australia-risks-repeat-unless/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "matched \"Australia\" (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "Australia risks repeating its reactive approach to AI unless it seizes the opportunity to become a global leader in quantum, according to SQA Director Professor Peter Turner on World Quantum Readiness Day (24 September). The Federal…",
       "ingestedAt": "2026-09-25T02:52:24.286Z",
       "relevanceScore": 0.75
     },
@@ -105673,7 +105647,6 @@
       "org": "",
       "date": "2026-09-24",
       "url": "https://sam.gov/workspace/contract/opp/b656f68a72844aa6b6013ad9295625c7/view",
-      "venue": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF.NATIONAL INSTITUTES OF HEALTH.ADVANCED RESEARCH PROJECTS AGENCY FOR HEALTH (ARPA-H)",
       "countryEvidence": "US federal solicitation (SAM.gov)",
       "ingestedAt": "2026-09-25T02:52:24.286Z",
       "relevanceScore": 0.75
@@ -105689,7 +105662,6 @@
       "org": "",
       "date": "2026-09-24",
       "url": "https://sam.gov/workspace/contract/opp/0e139a88e57c4c7ebf5b8d6a8f564250/view",
-      "venue": "GENERAL SERVICES ADMINISTRATION.OFFICE OF ADMINISTRATIVE SERVICES.ADMINISTRATIVE SERVICES DIVISION",
       "countryEvidence": "US federal solicitation (SAM.gov)",
       "ingestedAt": "2026-09-25T02:52:24.286Z",
       "relevanceScore": 0.75
@@ -105705,7 +105677,6 @@
       "org": "",
       "date": "2026-09-24",
       "url": "https://sam.gov/workspace/contract/opp/043c012445944ed8ba80b5d50433772d/view",
-      "venue": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF.NATIONAL INSTITUTES OF HEALTH.ADVANCED RESEARCH PROJECTS AGENCY FOR HEALTH (ARPA-H)",
       "countryEvidence": "US federal solicitation (SAM.gov)",
       "ingestedAt": "2026-09-25T02:52:24.286Z",
       "relevanceScore": 0.75
@@ -105806,12 +105777,6 @@
       "url": "https://doi.org/10.1038/s41534-026-01372-2",
       "countryEvidence": "institution country codes [US, CH, US] → US",
       "citations": 1,
-      "abstract": "Classical simulations of quantum circuits play a vital role in the development of quantum computers and in taking the temperature of the field. Here, we classically simulate various physically-motivated circuits using 2D tensor network…",
-      "authors": [
-        "Manuel S. Rudolph",
-        "Joseph Tindall"
-      ],
-      "venue": "npj Quantum Information",
       "collaboratingCountries": [
         "CH",
         "US"
@@ -105832,14 +105797,6 @@
       "url": "https://doi.org/10.22331/q-2026-09-24-2216",
       "countryEvidence": "institution country codes [US, US, US, DE, DE, DE, US, US] → US",
       "citations": 0,
-      "abstract": "The encoding of lattice gauge theories onto quantum computers requires a discretization of the gauge field's Hilbert space on each link, which presents errors with respect to the Kogut–Susskind limit. In the electric basis, Hilbert space…",
-      "authors": [
-        "Anthony N. Ciavarella",
-        "Siddharth Hariprakash",
-        "Jad C. Halimeh",
-        "C. Bauer"
-      ],
-      "venue": "Quantum",
       "collaboratingCountries": [
         "DE",
         "US"
@@ -105860,15 +105817,6 @@
       "url": "https://doi.org/10.1038/s42005-026-02879-y",
       "countryEvidence": "institution country codes [FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR] → FR",
       "citations": 0,
-      "abstract": "Abstract Lie algebras are essential mathematical structures used in physics to describe sets of quantum operators. Identifying a minimal set of generators to construct these algebras is a central challenge. The traditional search for such…",
-      "authors": [
-        "Yaromir Viswanathan",
-        "Olivier Adjoua",
-        "César Feniou",
-        "Siwar Badreddine",
-        "Jean‐Philip Piquemal"
-      ],
-      "venue": "Communications Physics",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "qubit pharmaceuticals",
       "relevanceScore": 0.6
@@ -105885,13 +105833,6 @@
       "url": "https://doi.org/10.1073/pnas.2607361123",
       "countryEvidence": "institution country codes [CA, CA, CA] → CA",
       "citations": 0,
-      "abstract": "characteristic trait of quantum mechanics, the one that enforces its entire departure from classical lines of thought.\" Indeed, most remarkable phenomena in quantum information science, such as quantum computing and quantum teleportation,…",
-      "authors": [
-        "Gilles Brassard A",
-        "Xavier Coiteux-Roy",
-        "Rémi Ligez"
-      ],
-      "venue": "Proceedings of the National Academy of Sciences",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "université de montréal",
       "relevanceScore": 0.6
@@ -105908,16 +105849,6 @@
       "url": "https://doi.org/10.21468/scipostphys.21.3.074",
       "countryEvidence": "institution country codes [CN, ES, FR, FR, FR, FR, FR, FR, FR, ES, ES] → FR",
       "citations": 0,
-      "abstract": "A fundamental challenge in quantum physics is determining the ground-state properties of many-body systems. Whereas standard variational approaches posit a wave-function ansatz and minimize over the possible states expressible by that…",
-      "authors": [
-        "Jie Wang",
-        "David Jansen",
-        "Irénée Frérot",
-        "Marc-Olivier Renou",
-        "Victor Magron",
-        "Antonio Acín"
-      ],
-      "venue": "SciPost Physics",
       "collaboratingCountries": [
         "CN",
         "ES",
@@ -105939,11 +105870,6 @@
       "url": "https://doi.org/10.21468/scipostphyscore.9.3.059",
       "countryEvidence": "institution country codes [CA] → CA",
       "citations": 0,
-      "abstract": "We introduce a cyclotomic representation for finite q q -hypergeometric series and q q -deformed amplitudes that separates algebraic structure from evaluation. By expressing each summand in a sparse exponent basis over irreducible…",
-      "authors": [
-        "Seth K. Asante"
-      ],
-      "venue": "SciPost Physics Core",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "university of new brunswick",
       "relevanceScore": 0.6
@@ -105960,12 +105886,6 @@
       "url": "https://doi.org/10.1140/epja/s10050-026-01939-9",
       "countryEvidence": "institution country codes [TR, TR, GB, GB] → TR",
       "citations": 0,
-      "authors": [
-        "Pınar Çifci",
-        "Serkan Akkoyun",
-        "Lloyd La Ronde"
-      ],
-      "venue": "The European Physical Journal A",
       "collaboratingCountries": [
         "GB",
         "TR"
@@ -105986,10 +105906,6 @@
       "url": "https://doi.org/10.1103/zppb-8f9n",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Anonymous"
-      ],
-      "venue": "Physical review. B./Physical review. B",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "relevanceScore": 0.6
     },
@@ -106005,12 +105921,6 @@
       "url": "https://doi.org/10.64643/ijirt.208801-459",
       "countryEvidence": "inferred from raw affiliation text \"Dept. of Computer Science , Dr. D. Y. Patil ACS College , Pune , India\" → IN",
       "citations": 0,
-      "abstract": "Systems for global navigation such as GPS are of great importance in enabling autonomous vehicles, drones, and robotic systems to navigate. Yet because these systems rely on external satellite signals, autonomous systems can be susceptible…",
-      "authors": [
-        "Abhishek Kumaranuj Lal",
-        "Lavanya Shankarnarayanan"
-      ],
-      "venue": "International Journal of Innovative Research in Technology",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "dept of computer science",
       "relevanceScore": 0.6
@@ -106027,11 +105937,6 @@
       "url": "https://doi.org/10.37394/232018.2026.14.54",
       "countryEvidence": "institution country codes [KW, EG] → KW",
       "citations": 0,
-      "abstract": "Quantum Key Distribution (QKD) represents a revolutionary advancement in secure communication. It leverages principles of quantum mechanics to establish cryptographic keys between parties with theoretically unbreakable security. Among the…",
-      "authors": [
-        "Yahia Hasan Jazyah"
-      ],
-      "venue": "WSEAS TRANSACTIONS ON COMPUTER RESEARCH",
       "collaboratingCountries": [
         "EG",
         "KW"
@@ -106052,11 +105957,6 @@
       "url": "https://doi.org/10.1007/s10791-026-10415-3",
       "countryEvidence": "institution country codes [IN, IN] → IN",
       "citations": 0,
-      "abstract": "The von Neumann bottleneck and qubit fragility limit scalable computation. This review article synthesizes recent progress in a bio-inspired quantum approach that treats noise, dissipation, and dynamics as resources, drawing from…",
-      "authors": [
-        "Mrittunjoy Guha Majumdar"
-      ],
-      "venue": "Discover Computing",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "national institute of advanced studies",
       "relevanceScore": 0.6
@@ -106073,11 +105973,6 @@
       "url": "https://doi.org/10.1007/s40314-026-03911-1",
       "countryEvidence": "institution country codes [CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Zekun Wang",
-        "Huan Ren"
-      ],
-      "venue": "Computational and Applied Mathematics",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "jiangxi science and technology normal university",
       "relevanceScore": 0.6
@@ -106094,14 +105989,6 @@
       "url": "https://doi.org/10.1145/3844142",
       "countryEvidence": "institution country codes [US, US, US, US] → US",
       "citations": 0,
-      "abstract": "We propose a hybrid classical-quantum transfer learning framework that combines a frozen pre-trained Vision Transformer (ViT) backbone with a trainable classifier head that can be instantiated either as a Parametrized Quantum Circuit (PQC)…",
-      "authors": [
-        "Flavjo Xhelollari",
-        "Ying Mao",
-        "Samuel Yen-Chi Chen",
-        "Juntao Chen"
-      ],
-      "venue": "ACM Transactions on Quantum Computing",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "fordham university",
       "relevanceScore": 0.6
@@ -106118,13 +106005,6 @@
       "url": "https://doi.org/10.1117/1.ap.8.5.056011",
       "countryEvidence": "institution country codes [SG, SG, CN, SG, SG] → SG",
       "citations": 0,
-      "abstract": "Skyrmionic topologies offer a promising strategy for encoding optical information in robust topological quantities against perturbations and have been demonstrated in free-space quantum systems. Here, we construct non-local skyrmions in a…",
-      "authors": [
-        "Xi Xie",
-        "Pei Zhang",
-        "Yijie Shen"
-      ],
-      "venue": "Advanced Photonics",
       "collaboratingCountries": [
         "CN",
         "SG"
@@ -106145,10 +106025,6 @@
       "url": "https://doi.org/10.1103/v5ld-7t21",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Anonymous"
-      ],
-      "venue": "Physical review. D/Physical review. D.",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "relevanceScore": 0.6
     },
@@ -106164,10 +106040,6 @@
       "url": "https://doi.org/10.1103/4sc6-546j",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Anonymous"
-      ],
-      "venue": "Physical review. E",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "relevanceScore": 0.6
     },
@@ -106183,10 +106055,6 @@
       "url": "https://doi.org/10.1103/ynk4-sj21",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Anonymous"
-      ],
-      "venue": "Physical Review Letters",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "relevanceScore": 0.6
     },
@@ -106202,10 +106070,6 @@
       "url": "https://doi.org/10.1103/4smy-6w2n",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Anonymous"
-      ],
-      "venue": "Physical Review Letters",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "relevanceScore": 0.6
     },
@@ -106221,15 +106085,6 @@
       "url": "https://doi.org/10.3389/fnins.2026.1904876",
       "countryEvidence": "institution country codes [IN, IN, IN, IN, IN] → IN",
       "citations": 0,
-      "abstract": "Alzheimer's disease detection from MRI data is challenging because of subtle anatomical patterns, high-dimensional image data, and privacy constraints associated with centralized medical-data training. We propose a hybrid quantum-classical…",
-      "authors": [
-        "Prakhar Mishra",
-        "D Subitha",
-        "Pramukh Rajendra Jain",
-        "Arogya Sharma",
-        "J C Kavitha"
-      ],
-      "venue": "Frontiers in Neuroscience",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "vellore institute of technology university",
       "relevanceScore": 0.6
@@ -106246,14 +106101,6 @@
       "url": "https://doi.org/10.1038/s41583-026-01083-9",
       "countryEvidence": "institution country codes [CA, CA, CA, CA, JP, JP, CA, CA] → CA",
       "citations": 0,
-      "authors": [
-        "Annemarie Wolff",
-        "Alexandre Choquette",
-        "Georg Northoff",
-        "Atsushi Iriki",
-        "Guillaume Dumas"
-      ],
-      "venue": "Nature reviews. Neuroscience",
       "collaboratingCountries": [
         "CA",
         "JP"
@@ -106274,16 +106121,6 @@
       "url": "https://doi.org/10.1038/s41534-026-01377-x",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Abstract Quantum key distribution (QKD) networks represent a foundational step toward the future quantum internet and have become a focus of intensive research. By analogy with the architecture of classical optical networks, we can observe…",
-      "authors": [
-        "Feng-Yu Lu",
-        "Xiaojuan Huang",
-        "Yu-Xuan Fan",
-        "Shuang Wang",
-        "Zhen-Qiang Yin",
-        "Zi-Tao Liu"
-      ],
-      "venue": "npj Quantum Information",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "university of science and technology of china",
       "relevanceScore": 0.6
@@ -106300,10 +106137,6 @@
       "url": "https://doi.org/10.1103/3m8q-k1cq",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Anonymous"
-      ],
-      "venue": "Physical Review Letters",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "relevanceScore": 0.6
     },
@@ -106319,10 +106152,6 @@
       "url": "https://doi.org/10.1103/k1tk-wh93",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Anonymous"
-      ],
-      "venue": "PRX Quantum",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "relevanceScore": 0.6
     },
@@ -106338,15 +106167,6 @@
       "url": "https://doi.org/10.1140/epjp/s13360-026-08275-3",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Yongbo Xiao",
-        "Mingjie Lin",
-        "JiaYu Zhang",
-        "Cui Yangeng",
-        "Ziquan Zhou",
-        "Changshui Chen"
-      ],
-      "venue": "The European Physical Journal Plus",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "south china normal university",
       "relevanceScore": 0.6
@@ -106363,13 +106183,6 @@
       "url": "https://doi.org/10.1103/jtyx-xsgc",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Anonymous",
-        "Gang Liu",
-        "Gen Li",
-        "Jie Li"
-      ],
-      "venue": "Physical Review A",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "zhejiang university",
       "relevanceScore": 0.6
@@ -106386,15 +106199,6 @@
       "url": "https://doi.org/10.1038/s41566-026-02022-x",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Xiao-Long Zhou",
-        "Jian Wang",
-        "Ze-Min Shen",
-        "Dong-Yu Huang",
-        "Si-Jian He",
-        "Qi-Yang Huang"
-      ],
-      "venue": "Nature Photonics",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "university of science and technology of china",
       "relevanceScore": 0.6
@@ -106411,10 +106215,6 @@
       "url": "https://doi.org/10.1103/23fl-9hw8",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Anonymous"
-      ],
-      "venue": "Physical review. E",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "relevanceScore": 0.6
     },
@@ -106430,16 +106230,6 @@
       "url": "https://doi.org/10.1103/fw9y-ylsv",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Hole spin qubits based on semiconductor quantum dots are promising for building future large-scale quantum computers owing to their all-electrical manipulation. However, abundant physical mechanisms of valence band holes lead to…",
-      "authors": [
-        "Anonymous",
-        "Zhenzhen Kong",
-        "Rong-Long Ma",
-        "Hao-Tian Jiang",
-        "Ao-Ran Li",
-        "Zhongyang Yao"
-      ],
-      "venue": "Physical Review Applied",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "university of science and technology of china",
       "relevanceScore": 0.6
@@ -106456,13 +106246,6 @@
       "url": "https://doi.org/10.32996/ijbpcs.2026.8.23",
       "countryEvidence": "institution country codes [AF, AF, AF] → AF",
       "citations": 0,
-      "abstract": "The one-dimensional finite quantum well is one of the fundamental problems in quantum mechanics, illustrating the formation of bound states, the penetration of the wave function into classically forbidden regions, and the quantization of…",
-      "authors": [
-        "Mohammad Muhsen Hewadmal",
-        "Khudaidad Wasiq",
-        "Sayed Abdul Saboor Mosamem"
-      ],
-      "venue": "International Journal of Biological Physical and Chemical Studies",
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "badakhshan university",
       "relevanceScore": 0.6
@@ -107072,16 +106855,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260289382",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "AHARONOV, Dorit",
-        "GOLAN, Omri",
-        "KENNETH, Oded",
-        "LIFSHITZ, Yotam Yona",
-        "LINDNER, Netanel Hanan",
-        "SHUTMAN, Maor"
-      ],
       "classification": "G06N10/20, G06N10/70",
-      "abstract": "[0000]    A method is provided reducing sampling overhead of quantum error mitigation while controlling bias in an estimated observable of a quantum circuit. A lightcone is defined as a set of gates and qubits, represented as per-layer…",
       "ingestedAt": "2026-09-25T23:49:37.842Z",
       "orgId": "qedma quantum computing",
       "relevanceScore": 0.85
@@ -107097,13 +106871,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260289379",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "CHANDRA, Daryus",
-        "FUENTES, Patricio",
-        "ROFFE, Joschka"
-      ],
       "classification": "G06N10/70, H03M13/1111, H03M13/1148",
-      "abstract": "Methods involve performing a stabilizer measurement on a set of qubits to obtain a syndrome and, based on the syndrome, identifying errors in at least one of the qubits of the set of qubits using belief propagation based on a plurality of…",
       "ingestedAt": "2026-09-25T23:49:37.842Z",
       "orgId": "photonic",
       "relevanceScore": 0.85
@@ -107119,15 +106887,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260290513",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "Arumugam, Rajalakshmi",
-        "Arichandrapandian, Thangaselvi",
-        "Srinivasan, Aishwarya",
-        "Murugaiyan, Pavithraa",
-        "Muthuraj, Mathisurekha"
-      ],
       "classification": "G06N10/00, G06N10/40, G06N10/60, G06N10/80, G06N20/00, G06N20/10, G06N3/044, G06N3/126, G06N5/01, G16B40/00, G16B50/50",
-      "abstract": "[0000]    Systems, computer program products, and methods are described herein for configuring data in a distributed networking environment. The present disclosure provides a system to receive an update of cached data from a source…",
       "ingestedAt": "2026-09-25T23:49:37.842Z",
       "orgId": "bank of america",
       "relevanceScore": 0.85
@@ -107143,12 +106903,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260291963",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "A., Mullaikani",
-        "Kurian, Manu"
-      ],
       "classification": "G06N10/00, G06N10/20, G06N10/40, G06N10/60, G06N10/80, G06N20/00, G06N20/10, G06N20/20, G06N3/044, G06N3/0442, G06N3/045, G06N3/0455, G06N3/0464, G06N3/047, G06N3/0475, G06N3/048, G06N3/08, G06N3/084, G06N3/088, G06N3/09, G06N5/01, G06N7/01, H04L41/0823, H04L41/0866, H04L41/14, H04L41/16, H04L43/062, H04L43/08, H04L43/16, H04L63/1425, H04L9/0852, H04L9/3247, H04L43/0852",
-      "abstract": "[0000]    A hybrid quantum-classical framework detects anomalies in network data by integrating quantum and classical neural networks. Data acquisition collects user inputs and network traffic, forming a raw dataset preprocessed with SHA3…",
       "ingestedAt": "2026-09-25T23:49:37.842Z",
       "orgId": "bank of america",
       "relevanceScore": 0.85
@@ -107164,11 +106919,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260289235",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "Garcia, Gabriela"
-      ],
       "classification": "G06N10/00, G06N10/20, G06N10/40, G06N10/60, G06N20/00, G06N20/10, G06N3/006, G06N3/045, G06N3/08, G06N3/088, G06N3/092, G06N7/01",
-      "abstract": "This quantum modular computing system enhances computational efficiency by integrating quantum computing, modular AI inspired by brain functions, subconscious innovation, IoT-driven global connectivity, and energy optimization. The system…",
       "ingestedAt": "2026-09-25T23:49:37.842Z",
       "orgId": "garcia gabriela",
       "relevanceScore": 0.85
@@ -107184,14 +106935,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260289371",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "Raniwala, Hamza",
-        "Arnault, Ethan G.",
-        "ENGLUND, Dirk Robert",
-        "TRUSHEIM, Matthew Edwin"
-      ],
       "classification": "B82Y10/00, G06N10/00, G06N10/40, B82Y40/00",
-      "abstract": "Nanomechanical structures have been heavily investigated in the last decade as a method of achieving long-lived quantum excitations at radiofrequencies. This makes mechanical modes especially intriguing as a medium for bosonic encoding of…",
       "ingestedAt": "2026-09-25T23:49:37.842Z",
       "orgId": "massachusetts institute of technology",
       "relevanceScore": 0.85
@@ -107207,13 +106951,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260290515",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "KHANDELWAL, ANKIT",
-        "RAJAN, NIRMAL MAMMAVALAPPIL",
-        "CHANDRA, MARISWAMY GIRISH"
-      ],
       "classification": "G06N10/20, G06N10/60, G06N3/0455, G16C10/00",
-      "abstract": "A method and system for computation of molecular properties via quantum autoencoders is disclosed. The disclosure provides quantum machine learning-based method to compress molecular Hamiltonians and efficiently relevant property of a…",
       "ingestedAt": "2026-09-25T23:49:37.842Z",
       "orgId": "tata consultancy services limited",
       "relevanceScore": 0.85
@@ -107229,15 +106967,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260289375",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "Alexander, Thomas",
-        "Maurer, Thilo",
-        "Willenborg, Scott M.",
-        "Rall, Patrick Julian Tassilo",
-        "Ristè, Diego"
-      ],
       "classification": "G06N10/40, G06N10/60, G06N10/70, G06N10/80",
-      "abstract": "[0000]    A system comprises a logical control unit (LCU) operably couplable to a quantum computer system and operating an instruction interface for logical control over an operation of a quantum program at the quantum computer system. The…",
       "ingestedAt": "2026-09-25T23:49:37.842Z",
       "orgId": "ibm",
       "relevanceScore": 0.85
@@ -107253,13 +106983,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260289233",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "TANDON, Akshat",
-        "BROWN, James",
-        "HEITRITTER, Kenneth"
-      ],
       "classification": "G06N10/60, G06N3/044, G06N3/08, G06N3/09, G16C20/70, G16C60/00",
-      "abstract": "[0000]    A machine learning model that is suitable for reservoir computing and comprises a computer-implemented input module configured for receiving input data; a plurality of reservoir networks, each reservoir network configured for…",
       "ingestedAt": "2026-09-25T23:49:37.842Z",
       "orgId": "airbus sas",
       "relevanceScore": 0.85
@@ -107275,12 +106999,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260289381",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "KIM, Keun Cheong",
-        "NOH, Mun Hee"
-      ],
       "classification": "G06N10/00, G06N10/20, G06N10/40, G06N10/60, G06N10/70, G06N20/00, G06N20/10, G06N20/20, G06N3/006, G06N3/044, G06N3/0442, G06N3/045, G06N3/0455, G06N3/0464, G06N3/047, G06N3/0475, G06N3/048, G06N3/0499, G06N3/08, G06N3/084, G06N3/088, G06N3/09, G06N3/092, G06N5/01, G06N7/01",
-      "abstract": "A hybrid quantum calculating system according to the present disclosure comprises a correction information acquisition device acquiring correction information for correcting an error of at least one of a first qubit and a second qubit…",
       "ingestedAt": "2026-09-25T23:49:37.842Z",
       "orgId": "the dain",
       "relevanceScore": 0.85
@@ -107909,13 +107628,6 @@
       "url": "https://doi.org/10.3126/bibechana.v23i3.92717",
       "countryEvidence": "institution country codes [NP, NP, NP, NP, NP, NP] → NP",
       "citations": 0,
-      "abstract": "Medical images are highly susceptible to noise during the image acquisition process that will adversely affect the diagnosis accuracy. There are lots of classical methods available for denoising but they often struggle with the complex and…",
-      "authors": [
-        "Dilip Rai",
-        "Sudip Shrestha",
-        "Nanda Bikram Adhikari"
-      ],
-      "venue": "BIBECHANA",
       "ingestedAt": "2026-09-26T13:36:37.716Z",
       "orgId": "institute of engineering",
       "relevanceScore": 0.6
@@ -108536,14 +108248,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=WO2026195413",
       "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
-      "authors": [
-        "DESHMUKH, Amol",
-        "PARK, Jae-Eun",
-        "QUANZ, Brian",
-        "RASTUNKOV, Vladimir"
-      ],
       "classification": "G06N10/60, G06N3/084",
-      "abstract": "Systems and techniques that facilitate quantum feature map generation are provided. For example, one or more embodiments described herein can comprise a system, which can comprise a memory that can store computer executable components. The…",
       "ingestedAt": "2026-09-27T18:55:09.233Z",
       "orgId": "ibm",
       "relevanceScore": 0.85
@@ -108559,11 +108264,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=WO2026195576",
       "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
-      "authors": [
-        "GOUZIEN, Elie"
-      ],
       "classification": "G06N10/20, G06N10/70",
-      "abstract": "There is provided a method for implementing a logical T gate on an input logical qubit (26) using a magic T state implemented by a quantum computer comprising a plurality of physical data qubits, wherein the input logical qubit is encoded…",
       "ingestedAt": "2026-09-27T18:55:09.233Z",
       "orgId": "alice bob",
       "relevanceScore": 0.85
@@ -108579,12 +108280,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=WO2026195990",
       "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
-      "authors": [
-        "AHMAD, Waqas",
-        "VLASTAKIS, Brian Michael"
-      ],
       "classification": "G06N10/40",
-      "abstract": "A quantum information system comprising a quantum information element, a resonator, a filter and a substrate, wherein the quantum information element is provided on the substrate and coupled to the resonator, the filter is coupled to the…",
       "ingestedAt": "2026-09-27T18:55:09.233Z",
       "orgId": "oxford quantum circuits limited",
       "relevanceScore": 0.85
@@ -108600,13 +108296,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=WO2026195630",
       "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
-      "authors": [
-        "BRUNO, Alessandro",
-        "ARTHERS, Marten",
-        "BUS, Celeke"
-      ],
       "classification": "G06N10/40, H10W70/62",
-      "abstract": "The present invention relates to an adapter configured to detachably connect transmission lines of a quantum processing unit to transmission lines of a cable tree. The quantum processing unit comprises a qubit plane with qubits formed…",
       "ingestedAt": "2026-09-27T18:55:09.233Z",
       "orgId": "quantware holding b v",
       "relevanceScore": 0.85
@@ -108622,15 +108312,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=WO2026195775",
       "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
-      "authors": [
-        "KUMAR, Shubham",
-        "BALAGANCHI ANANTHA RAMU, Bhargava",
-        "SOLANO VILLANUEVA, Enrique Leonidas",
-        "HEGADE, Narendra Narayana",
-        "VOLZ, Daniel"
-      ],
       "classification": "G06N10/20, G06N10/40, G06N10/70",
-      "abstract": "It is disclosed a method for preparing a logical qubit encoded in a ground state of a quantum error correcting code, comprising: - determining, by a CPU, a target Hamiltonian based on a system Hamiltonian and a counterdiabatic Hamiltonian…",
       "ingestedAt": "2026-09-27T18:55:09.233Z",
       "orgId": "kipu quantum gmbh",
       "relevanceScore": 0.85
@@ -111092,13 +110774,6 @@
       "url": "https://doi.org/10.1145/3837116",
       "countryEvidence": "institution country codes [NL, NL, NL] → NL",
       "citations": 1,
-      "abstract": "Recent work suggests that relational database management systems (RDBMSs) can execute quantum circuit simulation by compiling the simulation into SQL workloads (primarily join-and-aggregate tensor contractions). While early results are…",
-      "authors": [
-        "Andrei Ilinescu",
-        "Aadi Patwardhan",
-        "Rihan Hai"
-      ],
-      "venue": "Proceedings of the ACM on Management of Data",
       "ingestedAt": "2026-09-30T11:44:23.721Z",
       "orgId": "delft university of technology",
       "relevanceScore": 0.6
@@ -111115,12 +110790,6 @@
       "url": "https://doi.org/10.1007/s11433-026-3130-9",
       "countryEvidence": "institution country codes [CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Baoyang Zhang",
-        "Zhen Lu",
-        "Yue Yang"
-      ],
-      "venue": "Science China Physics Mechanics and Astronomy",
       "ingestedAt": "2026-09-30T11:44:23.721Z",
       "orgId": "peking university",
       "relevanceScore": 0.6
@@ -117056,11 +116725,6 @@
       "url": "https://doi.org/10.5281/zenodo.22938722",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "Maqolada kvant kompyuterlarining rivojlanishi natijasida zamonaviy ochiq kalitli kriptografik algoritmlarga yuzaga kelayotgan tahdid tahlil qilingan. 2024-yilda AQSh Standartlar va texnologiyalar milliy instituti (NIST) tomonidan qabul…",
-      "authors": [
-        "Ramozon Yuldashev"
-      ],
-      "venue": "SYNAPSES: Понимание различных дисциплин",
       "ingestedAt": "2026-10-05T13:12:46.819Z",
       "relevanceScore": 0.6
     },
@@ -117076,11 +116740,6 @@
       "url": "https://doi.org/10.5281/zenodo.22938722",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "Maqolada kvant kompyuterlarining rivojlanishi natijasida zamonaviy ochiq kalitli kriptografik algoritmlarga yuzaga kelayotgan tahdid tahlil qilingan. 2024-yilda AQSh Standartlar va texnologiyalar milliy instituti (NIST) tomonidan qabul…",
-      "authors": [
-        "Ramozon Yuldashev"
-      ],
-      "venue": "SYNAPSES: Понимание различных дисциплин",
       "ingestedAt": "2026-10-05T13:12:46.819Z",
       "relevanceScore": 0.6
     },
@@ -119200,14 +118859,6 @@
       "url": "https://doi.org/10.36930/40360402",
       "countryEvidence": "institution country codes [UA, UA, UA, UA] → UA",
       "citations": 0,
-      "abstract": "The paper presents a comprehensive review of current error mitigation strategies within quantum neural networks operating in the NISQ era. The research models complex hardware noise environments using Qiskit Aer simulators to evaluate…",
-      "authors": [
-        "Alexander Zarichkovyi",
-        "Eduard Zharikov",
-        "Kateryna Igoryvna Lishchuk",
-        "Ю.В. Полупан"
-      ],
-      "venue": "Науковий вісник НЛТУ України",
       "ingestedAt": "2026-10-06T12:35:06.729Z",
       "orgId": "national technical university of ukraine igor sikorsky kyiv polytechnic institute",
       "relevanceScore": 0.6
@@ -121708,13 +121359,6 @@
       "url": "https://doi.org/10.22331/q-2026-09-24-2215",
       "countryEvidence": "institution country codes [IN, IE, CA, US, IN, CA] → IN",
       "citations": 2,
-      "abstract": "The history based formalism known as Quantum Measure Theory (QMT) generalizes the concept of probability-measure so as to incorporate quantum interference. The resulting quantum measure μ is defined for arbitrary events (sets of…",
-      "authors": [
-        "Sanchari Chakraborti",
-        "Rafael D. Sorkin",
-        "Urbasi Sinha"
-      ],
-      "venue": "Quantum",
       "collaboratingCountries": [
         "CA",
         "IE",
@@ -121737,15 +121381,6 @@
       "url": "https://doi.org/10.1038/s41567-026-03397-y",
       "countryEvidence": "institution country codes [AT, AT, AT, ES, CH, ES] → AT",
       "citations": 0,
-      "abstract": "Abstract It has been conjectured that the speed of thermalization is universally constrained by a Planckian timescale, τ Pl = ℏ /( k B T ), determined solely by the reduced Planck constant ℏ, Boltzmann’s constant ( k B ) and the…",
-      "authors": [
-        "Paolo Abiuso",
-        "Alberto Rolandi",
-        "John Calsamiglia",
-        "Pavel Sekatski",
-        "Martí Perarnau-Llobet"
-      ],
-      "venue": "Nature Physics",
       "collaboratingCountries": [
         "AT",
         "CH",
@@ -121767,14 +121402,6 @@
       "url": "https://doi.org/10.1007/s11433-026-3070-9",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Rong-Hang Chen",
-        "Jing Dong",
-        "Wen Yang",
-        "Qing Ai",
-        "Gui-Lu Long"
-      ],
-      "venue": "Science China Physics Mechanics and Astronomy",
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "orgId": "beijing normal university",
       "relevanceScore": 0.6
@@ -121791,11 +121418,6 @@
       "url": "https://doi.org/10.1515/ans-2023-0237",
       "countryEvidence": "institution country codes [US] → US",
       "citations": 0,
-      "abstract": "Abstract Let H 1 ${\\mathcal{H}}_{1}$ be a finite dimensional complex Hilbert space. Let ψ ↦ Z ( ψ ) be a canonical anti-commutation relations (CAR) field over H 1 ${\\mathcal{H}}_{1}$ acting irreducibly on a Hilbert space K $\\mathcal{K}$ .…",
-      "authors": [
-        "Eric A. Carlen"
-      ],
-      "venue": "Advanced Nonlinear Studies",
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "orgId": "rutgers the state university of new jersey",
       "relevanceScore": 0.6
@@ -121840,15 +121462,6 @@
       "url": "https://doi.org/10.1103/nql5-tb4m",
       "countryEvidence": "institution country codes [DE, US, US, US, CH, DE, US] → US",
       "citations": 0,
-      "authors": [
-        "Anonymous",
-        "Pavel E. Dolgirev",
-        "Sarang Gopalakrishnan",
-        "Amir Yacoby",
-        "Eugene Demler",
-        "Jamir Marino"
-      ],
-      "venue": "Physical review. B./Physical review. B",
       "collaboratingCountries": [
         "CH",
         "DE",
@@ -121870,10 +121483,6 @@
       "url": "https://doi.org/10.1103/9lj4-y5m1",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Anonymous"
-      ],
-      "venue": "Physical Review A",
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "relevanceScore": 0.6
     },
@@ -121889,10 +121498,6 @@
       "url": "https://doi.org/10.1103/yfm3-qmqq",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Anonymous"
-      ],
-      "venue": "Physical Review A",
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "relevanceScore": 0.6
     },
@@ -121931,13 +121536,6 @@
       "url": "https://doi.org/10.3390/e28101049",
       "countryEvidence": "institution country codes [CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Wireless sensor networks (WSNs) are pervasively employed in critical domains such as smart healthcare, industrial automation, and environmental surveillance, where secure access control is essential. User authentication protocols are vital…",
-      "authors": [
-        "Wei Shen",
-        "Jiaqing Mo",
-        "Yuhua Lin"
-      ],
-      "venue": "Entropy",
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "orgId": "zhaoqing university",
       "relevanceScore": 0.6
@@ -121954,10 +121552,6 @@
       "url": "https://doi.org/10.1103/54t2-pmf8",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Anonymous"
-      ],
-      "venue": "Physical Review Letters",
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "relevanceScore": 0.6
     },
@@ -121973,15 +121567,6 @@
       "url": "https://doi.org/10.1103/sbx1-g6vb",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
       "citations": 0,
-      "authors": [
-        "Anonymous",
-        "Kamal R. Joshi",
-        "Sunil Ghimire",
-        "Bicky S. Moirangthem",
-        "Makariy A. Tanatar",
-        "Mustafa Bal"
-      ],
-      "venue": "Physical Review Applied",
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "orgId": "fermi national accelerator laboratory",
       "relevanceScore": 0.6
@@ -121998,10 +121583,6 @@
       "url": "https://doi.org/10.1103/qwzj-h9ll",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Anonymous"
-      ],
-      "venue": "Physical Review Applied",
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "relevanceScore": 0.6
     },
@@ -122017,15 +121598,6 @@
       "url": "https://doi.org/10.3389/fhpcp.2026.1923360",
       "countryEvidence": "institution country codes [IT, IT, IT, IT, IT] → IT",
       "citations": 0,
-      "abstract": "Quantum computing offers great potential for solving intractable computational challenges in bioinformatics, yet the existing literature remains dominated by speculative proposals rather than empirical evidence. To separate theoretical…",
-      "authors": [
-        "Manuel Arcieri",
-        "Paolo Zuliani",
-        "Giovanni Carotenuto",
-        "Meryam Carrus",
-        "Tiziana Castrignanò"
-      ],
-      "venue": "Frontiers in High Performance Computing",
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "orgId": "università degli studi della tuscia",
       "relevanceScore": 0.6
@@ -122042,16 +121614,6 @@
       "url": "https://doi.org/10.29294/ijase.13.1.2026.7105-7121",
       "countryEvidence": "institution country codes [IN, IN, IN] → IN",
       "citations": 0,
-      "abstract": "The rapid development of digital communications, cloud computing, the Internet of Things (IoT), and integrated data systems has raised concerns about securely and reliably protecting sensitive information transmitted over public and…",
-      "authors": [
-        "M Misba",
-        "M. Benila",
-        "A Adlin Jibisha",
-        "G. Indra Navaroj",
-        "G Marly",
-        "R.K Remya"
-      ],
-      "venue": "International Journal of Advanced Science and Engineering",
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "orgId": "vel tech rangarajan dr sagunthala r d institute of science and technology",
       "relevanceScore": 0.6
@@ -122068,11 +121630,6 @@
       "url": "https://openalex.org/W7218250774",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "Customer churn prediction is important in the banking sector for improving customer retention and reducing revenue loss. Traditional Support Vector Machines (SVM) face scalability challenges when processing high-dimensional and non-linear…",
-      "authors": [
-        "S. Mohan Krishna P. Ratna Kumari"
-      ],
-      "venue": "International Journal of Engineering Research and Science & Technology",
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "relevanceScore": 0.6
     },
@@ -132611,14 +132168,6 @@
       "url": "https://doi.org/10.1103/9lj4-y5m1",
       "countryEvidence": "institution country codes [TR, TR, GR, TR] → TR",
       "citations": 0,
-      "abstract": "The generalized second laws of quantum thermodynamics are usually formulated in terms of Rényi divergences and the associated family of generalized free energies. In catalytic thermal transformations, this framework typically certifies the…",
-      "authors": [
-        "Ali Can Günhan",
-        "Onur Pusuluk",
-        "Thomas Oikonomou",
-        "G. Baris Bagci"
-      ],
-      "venue": "Physical Review A",
       "collaboratingCountries": [
         "GR",
         "TR"
@@ -132639,14 +132188,6 @@
       "url": "https://doi.org/10.1103/jtyx-xsgc",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "The cavity-mediated coupling between magnons in an yttrium-iron-garnet (YIG) sphere and a superconducting qubit has recently been demonstrated as a new platform for preparing macroscopic quantum states. Here, based on this system, we…",
-      "authors": [
-        "Rong-Can Yang",
-        "Gang Liu",
-        "Gen Li",
-        "Jie Li"
-      ],
-      "venue": "Physical Review A",
       "ingestedAt": "2026-10-10T11:44:51.668Z",
       "orgId": "zhejiang university",
       "relevanceScore": 0.6
@@ -136992,11 +136533,6 @@
       "url": "https://doi.org/10.28925/2663-4023.2026.34.1288",
       "countryEvidence": "institution country codes [JP] → JP",
       "citations": 0,
-      "abstract": "We present a rigorous Lie‑algebraic realization of the temporal interpretation of quantum decoherence recently proposed by Lemeshko et al. (2026). By promoting the temporal drift δτ(t) to an observable‑dependent generator Xtime inside the…",
-      "authors": [
-        "Isamu Ohnishi"
-      ],
-      "venue": "Cybersecurity Education Science Technique",
       "ingestedAt": "2026-10-14T19:12:25.150Z",
       "orgId": "hiroshima university",
       "relevanceScore": 0.6
@@ -137228,14 +136764,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=DE102025110771",
       "countryEvidence": "EPO filing country DE",
-      "authors": [
-        "Pfeifle, Johannes Benito",
-        "Wilms, Alissa Helena",
-        "Patutkina, Elizaveta",
-        "Höfer, Timon"
-      ],
       "classification": "G06N10/20, G06N10/60, G06N20/00, G06N5/01",
-      "abstract": "Verfahren zum Trainieren eines Variational Quantum Eigensolvers zur Bestimmung einer Grundzustandsenergie eines Quantensystems, gekennzeichnet durch folgende Merkmale:- Ausführen eines parametrisierten quantenmechanischen Schaltkreises auf…",
       "ingestedAt": "2026-10-14T23:41:30.389Z",
       "orgId": "dr ing h c f porsche aktiengesellschaft",
       "relevanceScore": 0.85
@@ -137251,14 +136780,7 @@
       "date": "2026-09-24",
       "url": "https://worldwide.espacenet.com/patent/search?q=DE102025110769",
       "countryEvidence": "EPO filing country DE",
-      "authors": [
-        "Pfeifle, Johannes Benito",
-        "Wilms, Alissa Helena",
-        "Patutkina, Elizaveta",
-        "Pilz, Sascha"
-      ],
       "classification": "G06N10/60",
-      "abstract": "Verfahren zum Planen von Pitstops in einem Motorsport-Szenario, gekennzeichnet durch folgende Merkmale:- Erfassen von Reifenzustandsdaten und fahrdynamischen Parametern eines Fahrzeugs,- Trainieren eines Quantum-Fourier-Netzwerks unter…",
       "ingestedAt": "2026-10-14T23:41:30.389Z",
       "orgId": "dr ing h c f porsche aktiengesellschaft",
       "relevanceScore": 0.85
@@ -138760,14 +138282,6 @@
       "url": "https://doi.org/10.1103/yfm3-qmqq",
       "countryEvidence": "institution country codes [SE, SE, SE, SE, SE] → SE",
       "citations": 0,
-      "abstract": "Giant atoms are quantum emitters coupled to waveguides at multiple, spatially separated points, enabling interference effects that fundamentally change their light-matter interactions. A notable consequence of the interference is the…",
-      "authors": [
-        "Walter Rieck",
-        "Ariadna Soro",
-        "Anton Frisk Kockum",
-        "Guangze Chen"
-      ],
-      "venue": "Physical Review A",
       "ingestedAt": "2026-10-15T13:55:54.935Z",
       "orgId": "chalmers university of technology",
       "relevanceScore": 0.6
@@ -142078,14 +141592,6 @@
       "url": "https://doi.org/10.1103/sxkx-sy9g",
       "countryEvidence": "institution country codes [AT, AT, AT, AT, AT, AT] → AT",
       "citations": 0,
-      "abstract": "Quantum operations that are perfectly admissible in nonrelativistic quantum theory can enable signaling between spacelike separated regions when naively imported into quantum field theory (QFT). Prominent examples of such “impossible…",
-      "authors": [
-        "Robin Simmons",
-        "Maria Papageorgiou",
-        "Marios Christodoulou",
-        "Časlav Brukner"
-      ],
-      "venue": "Physical review. D/Physical review. D.",
       "ingestedAt": "2026-10-17T12:42:45.537Z",
       "orgId": "institute for quantum optics and quantum information innsbruck",
       "relevanceScore": 0.6
@@ -146523,13 +146029,6 @@
       "url": "https://doi.org/10.1103/54t2-pmf8",
       "countryEvidence": "institution country codes [SE, SE, SE, DE, DE] → SE",
       "citations": 0,
-      "abstract": "We show that a bound impurity in a Bose-Einstein condensate can be directly mapped to an Unruh-DeWitt detector interacting with a relativistic quantum field. We provide explicit experimental parameters for an implementation using K 41…",
-      "authors": [
-        "T. Rick Perche",
-        "Francesco Gozzini",
-        "Markus K. Oberthaler"
-      ],
-      "venue": "Physical Review Letters",
       "collaboratingCountries": [
         "DE",
         "SE"
@@ -146550,16 +146049,6 @@
       "url": "https://doi.org/10.1103/nql5-tb4m",
       "countryEvidence": "institution country codes [DE, US, US, US, CH, DE, US] → US",
       "citations": 0,
-      "abstract": "Multi-qubit quantum sensors are rapidly emerging as platforms that extend the capabilities of conventional single-qubit sensing. In this work we show how suitable pulse sequences applied to a two-qubit sensor enable separate extraction of…",
-      "authors": [
-        "Hossein Hosseinabadi",
-        "Pavel E. Dolgirev",
-        "Sarang Gopalakrishnan",
-        "Amir Yacoby",
-        "Eugene Demler",
-        "Jamir Marino"
-      ],
-      "venue": "Physical review. B./Physical review. B",
       "collaboratingCountries": [
         "CH",
         "DE",
@@ -152313,12 +151802,6 @@
       "url": "https://doi.org/10.28925/2663-4023.2026.34.1281",
       "countryEvidence": "institution country codes [UA, UA] → UA",
       "citations": 0,
-      "abstract": "The rapid development of quantum computing over the past decade has created unprecedented challenges for modern cryptography. The emergence of the quantum Shor algorithm theoretically allows solving data protection problems in the network…",
-      "authors": [
-        "Liudmyla Zubyk",
-        "Denys Svynarchuk"
-      ],
-      "venue": "Cybersecurity Education Science Technique",
       "ingestedAt": "2026-10-24T13:08:06.108Z",
       "orgId": "taras shevchenko national university of kyiv",
       "relevanceScore": 0.6
@@ -217964,7 +217447,7 @@
       "source": "news",
       "title": "Atom Computing Expands Boulder Operations with $200 Million Facility and Workforce Investment",
       "org": "",
-      "date": "2026-12-04",
+      "date": "2026-12-03",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa1RUeHQ1TmRYdHZNcjB3bTJ4VWtpOTBPWlk1dFpDVkJVSmZCb01qNnNtQ0liTEVTemdZRUVlTDJVN1VPUlJMY1dJU1Z3SHNDeTdTUkJzaEN2aUtBcmd5U2JiaE1Qd0VEWnRsRHZmai1ISHJITm5TUmhhVFN1Y3g3Vjk4aEFuUm1DSUlVZzluSmxXOUtJajVMaTMtbWlCTktBX25kT1doWEZuaGZWM1E3dGoxUXRtb3RJemZKWnNWR0RzMzlxRHZR0gHMAUFVX3lxTFBWT2k0cnNaWnlIWjgycUY4X2VfVEdIUG4xSVZNejdzRGE0djhKV255bXZOdkpIakR5X3VoTkJydEZmM0RaZFBCRjBkMDY2UEtHaVhzdUFjOVdWdnRXd1h4aUozU3gyMk9LdGxRVjhRbHJXRzQ5bDc4SmVKbmd3UURmd0VjdXZlNzJpUDdlaTRjVlRiNGwyaV9UZ0F4d0JucG9ONkgyeFgyS1pnWUFxU0YzMjBGVl9DZTFRWGVxWkx3ZVUwS09tRmVtcWxBNA?oc=5",
       "publisher": "Quantum Computing Report",
       "countryEvidence": "matched \"Atom Computing\" (auto-classified from Google News RSS, unverified)",
@@ -248184,6 +247667,337 @@
       "abstract": "Most 2027 ExpertBook laptops and ExpertCenter desktops will check their own firmware with a quantum-resistant signature. Asus is aiming at buyers who face government deadlines.",
       "ingestedAt": "2026-12-22T18:41:02.365Z",
       "relevanceScore": 0.75
+    },
+    {
+      "id": "epo-WO2026252586",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "QUANTUM PROCESSING DEVICE AND ASSOCIATED PHOTONIC ROUTING",
+      "org": "HOMATCH.AI",
+      "date": "2026-12-03",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026252586",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "WANG, Mingjun"
+      ],
+      "classification": "B82Y10/00, B82Y20/00, G06N10/20, G06N10/40, G02F1/365, H04B10/70",
+      "abstract": "A quantum processor device including a photonic routing network is disclosed. In one example, quantum nodes are organized into interleaved chains with photonic waveguides distributed across multiple routing layers. The multilayer photonic…",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "orgId": "homatch ai",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026252642",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "ADAPTIVE RECONFIGURATION OF QUANTUM COMPUTING SYSTEMS USING QUANTUM ERROR CORRECTION MEASUREMENT DATA",
+      "org": "RIGETTI & CO, LLC",
+      "date": "2026-12-03",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026252642",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "DUPONT, Maxime",
+        "HILL, Alexander Douglas",
+        "HODSON, Mark James",
+        "PATTERSON, Andrew David",
+        "SUNDAR, Bhuvanesh",
+        "WILSON, Tyler Lee",
+        "MANENTI, Riccardo"
+      ],
+      "classification": "G06F11/08, G06N10/00, G06N10/20, G06N10/40, G06N10/60, G06N10/70, G06N10/80",
+      "abstract": "In a general aspect, adaptive reconfiguration of quantum computing systems using quantum error correction measurement data is presented. In some implementations, a method of operating a quantum computing system including a control system…",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "orgId": "rigetti co",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026251913",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "TECHNIQUES FOR ENTANGLING GATES BETWEEN DUAL-RAIL QUBITS",
+      "org": "QUANTUM CIRCUITS, LLC",
+      "date": "2026-12-03",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026251913",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "TEOH, James",
+        "MUNDHADA, Shantanu",
+        "MEHTA, Nitish",
+        "CHOU, Kevin",
+        "NOH, Taewan",
+        "MOSELEY, JR.",
+        "SCHOELKOPF III, Robert J."
+      ],
+      "classification": "G06N10/00, G06N10/20, G06N10/40, G06N10/70",
+      "abstract": "A quantum computing apparatus includes a dual-rail control qubit and a dual-rail target qubit. The dual-rail control cubit includes a first quantum mode and a second quantum mode, and the dual-rail target cubit includes a third quantum…",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "orgId": "quantum circuits",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026250242",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "ADVANCED TECHNOLOGY INTEGRATION PLATFORM FOR INDUSTRIAL AND COMMERCIAL APPLICATIONS, UNIFIED PROCESSING AND COMMUNICATION PLATFORM WITH ENHANCED MATERIAL SYSTEMS",
+      "org": "LOKHANDE, Premchandra Jagannath",
+      "date": "2026-12-03",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026250242",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "LOKHANDE, Premchandra Jagannath"
+      ],
+      "classification": "B32B11/00, B82Y30/00, C01B32/158, G06N10/00, G06N10/20, G06N10/40, G06N10/60, G06N10/70, G06N10/80, H04B10/70, H04L9/0852, H04L9/3093, H05K9/00, H04L2209/34",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "orgId": "lokhande premchandra jagannath",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "rss-e-deployment-of-the-worlds-first-commercial-quantum-computing-solution",
+      "stage": "adoption",
+      "country": "US",
+      "provenance": "auto",
+      "source": "deployment",
+      "title": "448th Supply Chain Management Wing, Quantum Research Sciences and IBM Achieve Historic Milestone: Deployment of the World’s First Commercial Quantum Computing Solution",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://quantumcomputingreport.com/448th-supply-chain-management-wing-quantum-research-sciences-and-ibm-achieve-historic-milestone-deployment-of-the-worlds-first-commercial-quantum-computing-solution/",
+      "publisher": "Quantum Computing Report",
+      "countryEvidence": "matched \"IBM\" (auto-classified from Quantum Computing Report RSS, unverified)",
+      "abstract": "An announcement from the United States Air Force to mark the first known deployment of a quantum computing solution in an operational capacity to predict intermittently demanded spare-parts and make buy/repair decisions. Source",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-ntrol-system-with-real-time-branching-for-150-qubit-uk-proqure-testbed",
+      "stage": "scaling",
+      "country": "GB",
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Zurich Instruments to Supply ZQCS Control System with Real-Time Branching for 150-Qubit UK ProQure Testbed",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://quantumcomputingreport.com/zurich-instruments-to-supply-zqcs-control-system-with-real-time-branching-for-150-qubit-uk-proqure-testbed/",
+      "publisher": "Quantum Computing Report",
+      "countryEvidence": "matched \"UK\" (auto-classified from Quantum Computing Report RSS, unverified)",
+      "abstract": "Zurich Instruments will supply its ZQCS Quantum Control System to power IQM’s 150-qubit superconducting testbed for the UK ProQure program. Integrated with Riverlane's quantum error correction decoder, the platform will use real-time…",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-run-52-qubit-iterative-qsci-inside-million-atom-drug-target-simulation",
+      "stage": "scaling",
+      "country": "FI",
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "IQM, QMatter, UCL, LRZ, and NVIDIA Run 52-Qubit Iterative QSCI Inside Million-Atom Drug-Target Simulation",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://quantumcomputingreport.com/iqm-qmatter-ucl-lrz-and-nvidia-run-52-qubit-iterative-qsci-inside-million-atom-drug-target-simulation/",
+      "publisher": "Quantum Computing Report",
+      "countryEvidence": "matched \"IQM\" (auto-classified from Quantum Computing Report RSS, unverified)",
+      "abstract": "A multi-institutional team simulated a million-atom drug-target system using a hybrid quantum-classical workflow combining classical HPC with IQM’s 54-qubit quantum processor. Orchestrated via NVIDIA CUDA-Q, the pipeline utilized iterative…",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-https-quantumzeitgeist-com-itmo-university-time-optimal-state-transfer",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Quantum interference moves an excitation down a qubit chain faster, proof shows",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://quantumzeitgeist.com/itmo-university-time-optimal-state-transfer/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Physicists have proved that a quantum excitation can cross a line of qubits faster than any step-by-step route allows. The speed-up comes from interference between several paths.",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-zeitgeist-com-quantum-networks-paired-site-correlations-predictability",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Four extra measurements make a connected quantum device predictable",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://quantumzeitgeist.com/quantum-networks-paired-site-correlations-predictability/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Testing the parts of a quantum device separately may not tell you how it behaves when they are joined. A new study shows which additional measurements close the gap, with tests on two superconducting processors.",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-https-quantumzeitgeist-com-qubit-fidelity-limits-of-unknown-errors",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Unknown noise puts the best quantum error correction out of reach, proof shows",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://quantumzeitgeist.com/qubit-fidelity-limits-of-unknown-errors/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Two physicists have proved that no fixed recipe can give the best possible error correction for every kind of unknown noise with a limited number of tests. Getting close is possible, but the cost grows fourfold with each extra qubit.",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-https-quantumzeitgeist-com-kaist-single-qubit-noise-let-classical",
+      "stage": "scaling",
+      "country": "KR",
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Even lopsided noise can let ordinary computers mimic random quantum circuits",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://quantumzeitgeist.com/kaist-single-qubit-noise-let-classical/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "matched \"South Korea\" (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Researchers in South Korea have shown when realistic single-qubit noise makes random quantum circuits efficiently simulable by classical computers. Their analysis covers noise that can drive outputs away from a uniform distribution and…",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-ttps-quantumzeitgeist-com-purdue-university-rydberg-atoms-fast-readout",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Clouds of atoms read out a neighbouring quantum bit without destroying it",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://quantumzeitgeist.com/purdue-university-rydberg-atoms-fast-readout/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Physicists have used light passing through a small cloud of atoms to detect a single excited atom nearby. The method leaves the atom in place, which could help neutral-atom quantum computers check their qubits quickly.",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-itgeist-com-quantum-simulation-amplitude-encoding-readout-cost-scaling",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Getting answers out of quantum simulations could cancel out the speed-up",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://quantumzeitgeist.com/quantum-simulation-amplitude-encoding-readout-cost-scaling/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Reading the result of a quantum simulation can be the hard part. A study finds that the most efficient method needs such long calculations that today’s superconducting chips may lose their quantum state first.",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-itgeist-com-experimentalphysik-three-photon-entanglement-created-using",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Trapped-ion processor entangles three photons for future quantum networks",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://quantumzeitgeist.com/experimentalphysik-three-photon-entanglement-created-using/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Physicists in Austria have used three trapped ions to produce three photons that share one entangled state. The method could supply a central hub that links several quantum computers at once.",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "gnews-NeHdSMXJqaWJ1dmdBVTFhaEk5QjZYLWh1VTJVU3ViT290Mkhxb2IxUk90Rk9MQUN3-oc-5",
+      "stage": "investment",
+      "country": null,
+      "provenance": "auto",
+      "source": "news",
+      "title": "Quantum Computing’s Next Investment Boom and an Overlooked Inflation Hedge",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVVRUjN0aW5zSTNkMFE2d2NYWjdtTWdreXBJQ013WXdNMk1rV3FtcWZrN2xwbWVCZW1VUnd5WFhlYThGM25HNk5qTnVNVy1GWUZIUFNtYVFpN05yZ0RSRndSTzJUemFPV0Ywb3RCMm1lODVJUlh1SGpReFM4TGYxUzc3V2I3LW1YTWVNeHdSMXJqaWJ1dmdBVTFhaEk5QjZYLWh1VTJVU3ViT290Mkhxb2IxUk90Rk9MQUN3?oc=5",
+      "publisher": "MarketWise",
+      "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
+      "abstract": "Quantum Computing’s Next Investment Boom and an Overlooked Inflation Hedge MarketWise",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.7
+    },
+    {
+      "id": "gnews-jQ1RGRPZ0picURzV2U4QWZ0OVd4MHN4NU1PSmFkcVl3dTFlTVJ3V2NWN2tndmt0UQ-oc-5",
+      "stage": "investment",
+      "country": null,
+      "provenance": "auto",
+      "source": "news",
+      "title": "Seoul Announces $10.7M Quantum Computing Investment for 2027",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX1lyc1FYOFJUakdBZ21MMEJxanpra28ya2hKNWQxLWNHU0pRQWVUUEl2UHZkVEhnZmVXTFBSRUdwXzVWWlNFbGdJSGhZbUpvUVItcEVoejQ1RGRPZ0picURzV2U4QWZ0OVd4MHN4NU1PSmFkcVl3dTFlTVJ3V2NWN2tndmt0UQ?oc=5",
+      "publisher": "eWeek",
+      "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
+      "abstract": "Seoul Announces $10.7M Quantum Computing Investment for 2027 eWeek",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.7
+    },
+    {
+      "id": "gnews-zVkQVVTeFVOSGJwVWhvYm5aSHd5a2dJRVdIbkJuVXJ4LWlkSGkxVV9ObFotR3RvZw-oc-5",
+      "stage": "investment",
+      "country": null,
+      "provenance": "auto",
+      "source": "news",
+      "title": "‘So much investment’: Architects get ready for the quantum building boom",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT3NTNlQ4RVB1czRfNnJsXzh1NXpEeU9PZkVJX1VkOVp2MFlqRzB3THRDaGdzVmtoX0ZrXzg3OHppQnZXTEtvYmtwc2J6cmtWaUhMT1NRWDdtUHpUYjVDUUdLNFByOTJ3bXlubkJCYzVkQVVTeFVOSGJwVWhvYm5aSHd5a2dJRVdIbkJuVXJ4LWlkSGkxVV9ObFotR3RvZw?oc=5",
+      "publisher": "Fast Company",
+      "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
+      "abstract": "‘So much investment’: Architects get ready for the quantum building boom Fast Company",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.7
+    },
+    {
+      "id": "gnews-SbFVGTHh3N200THlXZlVueXFXZEpmUjk3UjdPc0hmM0hWTlY5akdKQjRpeTlLeWR3-oc-5",
+      "stage": "investment",
+      "country": "CA",
+      "provenance": "auto",
+      "source": "news",
+      "title": "Canada Announces Second Phase of Quantum Champions Program with $200 Million in Proposed Funding",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWZqdjQ5NlJYVmNWbGlfWnp2VHc2WkJjRnpKQ1hXUXBFcnFDMVFUTl9HXzVob1BINkZSa3g4OUZ2ZmRYNm5LdHRrclJ2dmN5cjBJQ0xQN3hLZGFyVkQxVk1hTUJORjV3RVlSbFVGTHh3N200THlXZlVueXFXZEpmUjk3UjdPc0hmM0hWTlY5akdKQjRpeTlLeWR3?oc=5",
+      "publisher": "The Quantum Insider",
+      "countryEvidence": "matched \"Canada\" (auto-classified from Google News RSS, unverified)",
+      "abstract": "Canada Announces Second Phase of Quantum Champions Program with $200 Million in Proposed Funding The Quantum Insider",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.7
+    },
+    {
+      "id": "gnews-ZaWGhrVms2dS0tUXRJYVZ3RHc1NmlvZnRBU2c1cUlZZFdzaU5nR3Q4QlZ2cW1MNkE-oc-5",
+      "stage": "investment",
+      "country": null,
+      "provenance": "auto",
+      "source": "news",
+      "title": "Canadian govt invests more in quantum computing programme",
+      "org": "",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU3Y2Mi0zaktXZVNpWGZMY3FpQ1FWdkJvSmFGT1duQjhBaktsV2t2QWNEb25ENXVDemlkb1JmT1B4dm96RlVvY3Q0UWtWcTVuemZnZXc5eTV1dlhVSjhZTW1wUXdBT1FmcnMwWExQMnVuR0ZaWGhrVms2dS0tUXRJYVZ3RHc1NmlvZnRBU2c1cUlZZFdzaU5nR3Q4QlZ2cW1MNkE?oc=5",
+      "publisher": "Telecompaper",
+      "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
+      "abstract": "Canadian govt invests more in quantum computing programme Telecompaper",
+      "ingestedAt": "2026-12-23T01:02:41.149Z",
+      "relevanceScore": 0.7
     }
   ],
   "trend": [
@@ -261191,6 +261005,75 @@
       "fundingUsd": 9419239,
       "totalEntries": 13321,
       "windowCap": 600
+    },
+    {
+      "date": "2026-12-23",
+      "counts": {
+        "IN": 38,
+        "CA": 9,
+        "GB": 13,
+        "US": 73,
+        "FR": 15,
+        "TW": 4,
+        "JO": 1,
+        "ID": 3,
+        "SA": 9,
+        "CN": 89,
+        "NO": 3,
+        "DE": 26,
+        "NL": 2,
+        "JP": 17,
+        "RU": 8,
+        "MA": 4,
+        "ES": 8,
+        "CH": 4,
+        "AU": 7,
+        "MX": 2,
+        "IL": 5,
+        "IT": 12,
+        "SE": 2,
+        "KR": 10,
+        "GR": 1,
+        "UA": 4,
+        "TR": 7,
+        "IR": 6,
+        "HK": 3,
+        "BR": 4,
+        "PL": 4,
+        "ET": 1,
+        "DK": 4,
+        "CZ": 2,
+        "BE": 2,
+        "AR": 4,
+        "HU": 1,
+        "PK": 3,
+        "VN": 2,
+        "ZA": 3,
+        "AT": 5,
+        "FI": 3,
+        "OM": 1,
+        "SG": 1,
+        "TH": 1,
+        "PE": 1,
+        "IQ": 5,
+        "GH": 1,
+        "EG": 2,
+        "HR": 1,
+        "AM": 1,
+        "GE": 1,
+        "CO": 2,
+        "BD": 3,
+        "IE": 1
+      },
+      "stageCounts": {
+        "innovation": 970,
+        "scaling": 373,
+        "adoption": 171,
+        "investment": 110
+      },
+      "fundingUsd": 7603275,
+      "totalEntries": 13340,
+      "windowCap": 600
     }
   ],
   "notes": [
@@ -261226,7 +261109,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-12-22T18:41:02.365Z",
+      "lastSuccessfulPull": "2026-12-23T01:02:41.149Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -261243,10 +261126,6 @@
       "lastRunOutcome": "not-attempted",
       "recentMisses": [
         {
-          "date": "2026-11-08",
-          "outcome": "not-attempted"
-        },
-        {
           "date": "2026-11-09",
           "outcome": "not-attempted"
         },
@@ -261421,12 +261300,16 @@
         {
           "date": "2026-12-22",
           "outcome": "not-attempted"
+        },
+        {
+          "date": "2026-12-23",
+          "outcome": "not-attempted"
         }
       ]
     },
     {
       "sourceName": "EPO Patents",
-      "lastSuccessfulPull": "2026-12-22T18:41:02.365Z",
+      "lastSuccessfulPull": "2026-12-23T01:02:41.149Z",
       "pollCadence": "every 3 hours (the same GitHub Actions run as every other automated source)",
       "structuralLag": "~18 months typical (patent office filing-to-publication lag)",
       "coverageGaps": "needs EPO_KEY/EPO_SECRET — skipped entirely (soft-fail) if unset",
@@ -261441,7 +261324,7 @@
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-12-22T18:41:02.365Z",
+      "lastSuccessfulPull": "2026-12-23T01:02:41.149Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -261450,7 +261333,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-12-22T18:41:02.365Z",
+      "lastSuccessfulPull": "2026-12-23T01:02:41.149Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -261467,10 +261350,6 @@
       "lastRunOutcome": "not-attempted",
       "recentMisses": [
         {
-          "date": "2026-11-08",
-          "outcome": "not-attempted"
-        },
-        {
           "date": "2026-11-09",
           "outcome": "not-attempted"
         },
@@ -261644,6 +261523,10 @@
         },
         {
           "date": "2026-12-22",
+          "outcome": "not-attempted"
+        },
+        {
+          "date": "2026-12-23",
           "outcome": "not-attempted"
         }
       ]
@@ -261658,10 +261541,6 @@
       "lastRunOutcome": "failed",
       "recentMisses": [
         {
-          "date": "2026-11-08",
-          "outcome": "failed"
-        },
-        {
           "date": "2026-11-09",
           "outcome": "failed"
         },
@@ -261836,12 +261715,16 @@
         {
           "date": "2026-12-22",
           "outcome": "failed"
+        },
+        {
+          "date": "2026-12-23",
+          "outcome": "failed"
         }
       ]
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-12-22T18:41:02.365Z",
+      "lastSuccessfulPull": "2026-12-23T01:02:41.149Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -261850,7 +261733,7 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-12-22T18:41:02.365Z",
+      "lastSuccessfulPull": "2026-12-23T01:02:41.149Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
@@ -261865,7 +261748,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-12-22T18:41:02.365Z",
+      "lastSuccessfulPull": "2026-12-23T01:02:41.149Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -261874,7 +261757,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-12-22T18:41:02.365Z",
+      "lastSuccessfulPull": "2026-12-23T01:02:41.149Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -261883,7 +261766,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-12-22T18:41:02.365Z",
+      "lastSuccessfulPull": "2026-12-23T01:02:41.149Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -261892,7 +261775,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-12-22T18:41:02.365Z",
+      "lastSuccessfulPull": "2026-12-23T01:02:41.149Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -261901,7 +261784,7 @@
     },
     {
       "sourceName": "PitchBook via WRDS (VC + PE funding)",
-      "lastSuccessfulPull": "2026-12-22T18:41:02.365Z",
+      "lastSuccessfulPull": "2026-12-23T01:02:41.149Z",
       "pollCadence": "manual — re-run `npm run import-pitchbook -- <vertical-id>` locally against WRDS whenever fresh data is wanted; deliberately never automated (see scripts/import-pitchbook.ts's header comment on why this stays a personal-credential, manual pull, not a CI-scheduled one)",
       "structuralLag": "however current the last manual import was — WRDS itself 'does not maintain historical snapshots,' so a real deal that ages out of PitchBook's current-state view isn't detected, just never updated further",
       "coverageGaps": "entity-consolidated by the same heuristic as CapIQ (entityResolution.ts) — a company may appear as a separate row from its CapIQ counterpart rather than one merged entity; quantum coverage is a keyword search against company text (no dedicated PitchBook tag exists), a weaker precision tier than AI's real vertical-tag match",
@@ -261910,7 +261793,7 @@
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-12-22T18:41:02.365Z",
+      "lastSuccessfulPull": "2026-12-23T01:02:41.149Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -261923,182 +261806,182 @@
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
       "marketCapUsd": 16770211092.079998,
-      "asOf": "2026-12-22T18:33:05.598Z",
+      "asOf": "2026-12-23T00:54:42.723Z",
       "url": "https://www.ionq.com"
     },
     {
       "symbol": "RGTI",
       "name": "Rigetti Computing, Inc. Common Stock",
       "marketCapUsd": 4380766970.04,
-      "asOf": "2026-12-22T18:33:20.640Z",
+      "asOf": "2026-12-23T00:54:57.860Z",
       "url": "https://www.rigetti.com"
     },
     {
       "symbol": "QBTS",
       "name": "D-Wave Quantum Inc. Common Stock",
       "marketCapUsd": 3986860796.57,
-      "asOf": "2026-12-22T18:33:35.685Z",
+      "asOf": "2026-12-23T00:55:12.972Z",
       "url": "https://www.dwavequantum.com"
     },
     {
       "symbol": "QUBT",
       "name": "Quantum Computing Inc. Common",
       "marketCapUsd": 1377475771.0600002,
-      "asOf": "2026-12-22T18:33:50.726Z",
+      "asOf": "2026-12-23T00:55:28.091Z",
       "url": "https://www.quantumcomputinginc.com"
     },
     {
       "symbol": "ARQQ",
       "name": "Arqit Quantum Inc. Ordinary Shares",
       "marketCapUsd": 355705280.84000003,
-      "asOf": "2026-12-22T18:34:05.764Z",
+      "asOf": "2026-12-23T00:55:43.151Z",
       "url": "https://www.arqit.uk"
     },
     {
       "symbol": "LAES",
       "name": "SEALSQ Corp Ordinary Shares",
       "marketCapUsd": 666878817.2,
-      "asOf": "2026-12-22T18:34:20.808Z",
+      "asOf": "2026-12-23T00:55:58.196Z",
       "url": "https://www.sealsq.com"
     },
     {
       "symbol": "IBM",
       "name": "International Business Machines Corporation",
       "marketCapUsd": 265994799359.2,
-      "asOf": "2026-12-22T18:34:35.849Z",
+      "asOf": "2026-12-23T00:56:13.238Z",
       "url": "https://www.ibm.com"
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc. Class A Common Stock",
       "marketCapUsd": 3567227040000.0005,
-      "asOf": "2026-12-22T18:34:50.886Z",
+      "asOf": "2026-12-23T00:56:28.281Z",
       "url": "https://www.abc.xyz"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
       "marketCapUsd": 3406841012675.52,
-      "asOf": "2026-12-22T18:35:05.926Z",
+      "asOf": "2026-12-23T00:56:43.343Z",
       "url": "https://www.microsoft.com"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.Com Inc",
       "marketCapUsd": 2915438350063.72,
-      "asOf": "2026-12-22T18:35:20.970Z",
+      "asOf": "2026-12-23T00:56:58.406Z",
       "url": "https://www.amazon.com"
     },
     {
       "symbol": "HON",
       "name": "Honeywell International, Inc.",
       "marketCapUsd": 72865515732.8,
-      "asOf": "2026-12-22T18:35:36.012Z",
+      "asOf": "2026-12-23T00:57:13.447Z",
       "url": "https://www.honeywell.com"
     },
     {
       "symbol": "INTC",
       "name": "Intel Corp",
       "marketCapUsd": 314648000000,
-      "asOf": "2026-12-22T18:35:51.050Z",
+      "asOf": "2026-12-23T00:57:28.488Z",
       "url": "https://www.intel.com"
     },
     {
       "symbol": "NVDA",
       "name": "Nvidia Corp",
       "marketCapUsd": 3394560000000,
-      "asOf": "2026-12-22T18:36:06.095Z",
+      "asOf": "2026-12-23T00:57:43.578Z",
       "url": "https://www.nvidia.com"
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corp.",
       "marketCapUsd": 140868939518.4,
-      "asOf": "2026-12-22T18:36:21.139Z",
+      "asOf": "2026-12-23T00:57:58.620Z",
       "url": "https://www.lockheedmartin.com"
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman Corp.",
       "marketCapUsd": 80526414299.87001,
-      "asOf": "2026-12-22T18:36:36.179Z",
+      "asOf": "2026-12-23T00:58:13.673Z",
       "url": "https://www.northropgrumman.com"
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
       "marketCapUsd": 277188582964.68,
-      "asOf": "2026-12-22T18:36:51.225Z",
+      "asOf": "2026-12-23T00:58:28.716Z",
       "url": "https://www.rtx.com"
     },
     {
       "symbol": "GD",
       "name": "General Dynamics Corporation",
       "marketCapUsd": 101301464029.92,
-      "asOf": "2026-12-22T18:37:06.267Z",
+      "asOf": "2026-12-23T00:58:43.834Z",
       "url": "https://www.gd.com"
     },
     {
       "symbol": "LHX",
       "name": "L3Harris Technologies, Inc.",
       "marketCapUsd": 50704321603.23,
-      "asOf": "2026-12-22T18:37:21.309Z",
+      "asOf": "2026-12-23T00:58:58.875Z",
       "url": "https://www.l3harris.com"
     },
     {
       "symbol": "LDOS",
       "name": "Leidos Holdings, Inc.",
       "marketCapUsd": 16995081239.07,
-      "asOf": "2026-12-22T18:37:36.348Z",
+      "asOf": "2026-12-23T00:59:13.910Z",
       "url": "https://www.leidos.com"
     },
     {
       "symbol": "BAH",
       "name": "Booz Allen Hamilton Holding Corporation",
       "marketCapUsd": 12728435110.16,
-      "asOf": "2026-12-22T18:37:51.389Z",
+      "asOf": "2026-12-23T00:59:28.952Z",
       "url": "https://www.boozallen.com"
     },
     {
       "symbol": "AMAT",
       "name": "Applied Materials Inc",
       "marketCapUsd": 252165587513.25,
-      "asOf": "2026-12-22T18:38:06.431Z",
+      "asOf": "2026-12-23T00:59:44.000Z",
       "url": "https://www.appliedmaterials.com"
     },
     {
       "symbol": "ASML",
       "name": "ASML Holding NV",
       "marketCapUsd": 542884014671.51996,
-      "asOf": "2026-12-22T18:38:21.469Z",
+      "asOf": "2026-12-23T00:59:59.065Z",
       "url": "https://www.asml.com"
     },
     {
       "symbol": "HPE",
       "name": "Hewlett Packard Enterprise Company",
       "marketCapUsd": 63773360000,
-      "asOf": "2026-12-22T18:38:36.524Z",
+      "asOf": "2026-12-23T01:00:14.109Z",
       "url": "https://www.hpe.com"
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems, Inc. Common Stock (DE)",
       "marketCapUsd": 518431936196,
-      "asOf": "2026-12-22T18:38:51.574Z",
+      "asOf": "2026-12-23T01:00:29.218Z",
       "url": "https://www.cisco.com"
     },
     {
       "symbol": "NOK",
       "name": "Nokia Corporation",
       "marketCapUsd": 47365291131.03,
-      "asOf": "2026-12-22T18:39:06.611Z",
+      "asOf": "2026-12-23T01:00:44.367Z",
       "url": "https://www.nokia.com"
     },
     {
       "symbol": "SKM",
       "name": "SK Telecom Co., Ltd.  American Depositary Shares (Each representing 5/9th of a Ordinary Share of SK Telecom Co., LTD.)",
       "marketCapUsd": 11697129518.8,
-      "asOf": "2026-12-22T18:39:21.646Z",
+      "asOf": "2026-12-23T01:00:59.423Z",
       "url": "https://www.sktelecom.com"
     }
   ],
