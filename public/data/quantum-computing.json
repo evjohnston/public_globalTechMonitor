@@ -1,6 +1,6 @@
 {
   "technology": "quantum-computing",
-  "generatedAt": "2026-12-24T18:16:34.436Z",
+  "generatedAt": "2026-12-25T01:06:45.009Z",
   "entries": [
     {
       "id": "seed-ibm-roadmap-2025",
@@ -107575,7 +107575,6 @@
       "url": "https://quantumcomputingreport.com/pasqal-reports-h1-2026-financial-results-e312-9m-post-spac-cash-balance-14-revenue-growth-and-1000-atom-scale/",
       "publisher": "Quantum Computing Report",
       "countryEvidence": "matched \"Pasqal\" (auto-classified from Quantum Computing Report RSS, unverified)",
-      "abstract": "Pasqal reported strong H1 2026 financial results with €312.9M post-SPAC cash and 14% revenue growth. The company achieved significant technological breakthroughs, including scaling to 1,024 atoms and demonstrating logical qubit execution.…",
       "ingestedAt": "2026-09-26T13:36:37.716Z",
       "relevanceScore": 0.75
     },
@@ -107591,7 +107590,6 @@
       "url": "https://quantumcomputingreport.com/fairfax-county-public-schools-to-install-xeedq-4-qubit-quantum-computer-at-skyview-high-school/",
       "publisher": "Quantum Computing Report",
       "countryEvidence": "no location match (auto-classified from Quantum Computing Report RSS, unverified)",
-      "abstract": "Fairfax County Public Schools (FCPS) will be the first K-12 public high school to install a physical quantum computer, the XeedQ XQ1e, at Skyview High School in December 2026. This 4-qubit quantum computer operates at room temperature and…",
       "ingestedAt": "2026-09-26T13:36:37.716Z",
       "relevanceScore": 0.75
     },
@@ -107644,7 +107642,6 @@
       "url": "https://quantumzeitgeist.com/ionq-sdt-quantum-tech-asia-pacific/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "matched \"South Korea\" (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "IonQ and SDT announced a partnership to expand quantum computing and networking access in the Asia-Pacific region, starting with the Superion 256 system in South Korea.",
       "ingestedAt": "2026-09-27T08:51:38.355Z",
       "relevanceScore": 0.75
     },
@@ -107660,7 +107657,6 @@
       "url": "https://quantumzeitgeist.com/cgi-federal-research-quantum-defense/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "CGI Federal enters into an applied research agreement with the Defense Logistics Agency and the University of Tennessee, Knoxville to examine how agentic artificial intelligence (AI) and quantum computing can support advanced warehouse…",
       "ingestedAt": "2026-09-27T08:51:38.355Z",
       "relevanceScore": 0.75
     },
@@ -107676,7 +107672,6 @@
       "url": "https://quantumzeitgeist.com/mk-refrigerator-drdo-startup-20-mk/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "matched \"India\" (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "DRDO signed its first high-value deep tech project agreement with Zero mK India Private Limited, under the Technology Development Fund (TDF) scheme, for the indigenous development of a 20 mK Dilution Refrigerator for Quantum Applications.…",
       "ingestedAt": "2026-09-27T08:51:38.355Z",
       "relevanceScore": 0.75
     },
@@ -107692,7 +107687,6 @@
       "url": "https://quantumzeitgeist.com/doe-connected-dmv-test-quantum/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "Department of Energy’s (DOE) Office of Technology Commercialization announced the winning teams in DOE’s Energy and Critical Infrastructure challenge topic, part of the 2026 Global Industry Challenge hosted by Connected DMV. The teams…",
       "deploymentStatus": "announced",
       "ingestedAt": "2026-09-27T08:51:38.355Z",
       "relevanceScore": 0.75
@@ -107709,7 +107703,6 @@
       "url": "https://quantumzeitgeist.com/quantum-fault-tolerance-plans-quera-computing/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "Nearly 45% of firms prioritize a clear roadmap to fault tolerance when choosing quantum tech, a QuEra Computing survey reveals.",
       "ingestedAt": "2026-09-27T08:51:38.355Z",
       "relevanceScore": 0.75
     },
@@ -107725,7 +107718,6 @@
       "url": "https://quantumzeitgeist.com/energy-department-advisers-error-corrected-quantum-computers-roadmap/",
       "publisher": "Quantum Zeitgeist",
       "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
-      "abstract": "A DOE roadmap, led by the quantum subcommittee of the Office of Science Advisory Committee (SCAC), details steps to achieve a scientifically useful quantum computer by 2028, focusing on mitigating errors for reliable results.",
       "ingestedAt": "2026-09-27T08:51:38.355Z",
       "relevanceScore": 0.75
     },
@@ -107741,12 +107733,6 @@
       "url": "https://doi.org/10.1007/s11005-026-02158-5",
       "countryEvidence": "institution country codes [CN, SG, CN, SG, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Shiyu Cao",
-        "Zhian Jia",
-        "Sheng Tan"
-      ],
-      "venue": "Letters in Mathematical Physics",
       "collaboratingCountries": [
         "CN",
         "SG"
@@ -107767,16 +107753,6 @@
       "url": "https://doi.org/10.1038/s41534-026-01381-1",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Solid-state color centers are promising candidates for nodes in quantum network architectures. However, realizing scalable and fully functional quantum nodes-comprising both processor and memory qubits with high-fidelity universal gate…",
-      "authors": [
-        "Shuo Ren",
-        "Rui-Jian Liang",
-        "Zhen-Xuan He",
-        "Ji-Yang Zhou",
-        "Wu-Xi Lin",
-        "Zhi-He Hao"
-      ],
-      "venue": "npj Quantum Information",
       "ingestedAt": "2026-09-27T14:32:31.249Z",
       "orgId": "university of science and technology of china",
       "relevanceScore": 0.6
@@ -107793,15 +107769,6 @@
       "url": "https://doi.org/10.1038/s41534-026-01366-0",
       "countryEvidence": "institution country codes [GB, GB, GB, GB, GB] → GB",
       "citations": 0,
-      "abstract": "Abstract Gaussian-modulated coherent-state (GMCS) continuous-variable quantum key distribution (CV-QKD) offers a practical path to quantum-secured communication owing to its compatibility with existing optical fibre networks and use of…",
-      "authors": [
-        "Adam Alderton",
-        "Weerasinghe Weerasinghe",
-        "Muataz Alhussein",
-        "A. Wonfor",
-        "Richard Penty"
-      ],
-      "venue": "npj Quantum Information",
       "ingestedAt": "2026-09-27T14:32:31.249Z",
       "orgId": "university of cambridge",
       "relevanceScore": 0.6
@@ -107818,16 +107785,6 @@
       "url": "https://doi.org/10.1016/j.asej.2026.104420",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "Image processing hardware should be able to perform repeated pixel-level operations with minimal overhead by designing compact arithmetic-logic circuitry. A compact reversible logic architecture offers a promising alternative to…",
-      "authors": [
-        "Mojtaba Noorallahzadeh",
-        "Seyed‐Sajad Ahmadpour",
-        "Neeraj Kumar Misra",
-        "Muhammad Ateeq",
-        "Naim Ajlouni",
-        "Nima Jafari Navimipour"
-      ],
-      "venue": "Ain Shams Engineering Journal",
       "ingestedAt": "2026-09-27T14:32:31.249Z",
       "relevanceScore": 0.6
     },
@@ -107843,13 +107800,6 @@
       "url": "https://doi.org/10.1177/13896911261492878",
       "countryEvidence": "institution country codes [NL, NL, NL, NL] → NL",
       "citations": 0,
-      "authors": [
-        "Vincenzo Lipardi",
-        "Evert van Nieuwenburg",
-        "Mark H. M. Winands",
-        "H.J. van den Herik"
-      ],
-      "venue": "ICGA Journal",
       "ingestedAt": "2026-09-27T14:32:31.249Z",
       "orgId": "maastricht university",
       "relevanceScore": 0.6
@@ -107866,13 +107816,6 @@
       "url": "https://doi.org/10.1007/s10791-026-10596-x",
       "countryEvidence": "institution country codes [CR, ES, ES, ES] → ES",
       "citations": 0,
-      "abstract": "Abstract The rapid evolution of quantum computing introduces significant challenges for information security, particularly in governance, risk management, and the resilience of existing cryptographic mechanisms. This research reports the…",
-      "authors": [
-        "Josué Naranjo Cordero",
-        "Sergio Mauricio Martínez Monterrubio",
-        "G. Torralba Elipe"
-      ],
-      "venue": "Discover Computing",
       "collaboratingCountries": [
         "CR",
         "ES"
@@ -107893,15 +107836,6 @@
       "url": "https://doi.org/10.1021/acs.jctc.6c01171",
       "countryEvidence": "institution country codes [CN, TH, CN, CN, CN, CN, TH] → CN",
       "citations": 0,
-      "abstract": "Preparing ground states of correlated molecules on near-term quantum computers requires algorithms that are both accurate and resource-efficient. We introduce the qubit-adaptive variational quantum imaginary time evolution (QAITE)…",
-      "authors": [
-        "Thitiwuth Chaiyatho",
-        "Zhenyu Li",
-        "Jin‐Shi Xu",
-        "Xiao-Ye Xu",
-        "Wiwittawin Sukmas"
-      ],
-      "venue": "Journal of Chemical Theory and Computation",
       "collaboratingCountries": [
         "CN",
         "TH"
@@ -107922,11 +107856,6 @@
       "url": "https://doi.org/10.1007/s12043-026-03203-7",
       "countryEvidence": "institution country codes [SA, SA] → SA",
       "citations": 0,
-      "authors": [
-        "Smail B. Bougouffa",
-        "K. Berrada"
-      ],
-      "venue": "Pramana",
       "ingestedAt": "2026-09-27T14:32:31.249Z",
       "orgId": "imam mohammad ibn saud islamic university",
       "relevanceScore": 0.6
@@ -108011,15 +107940,6 @@
       "url": "https://doi.org/10.1016/j.physb.2026.419375",
       "countryEvidence": "institution country codes [PK, PK, SA, SA, SA, SA] → SA",
       "citations": 0,
-      "authors": [
-        "Latif Ur Rahman",
-        "Aleem Ullah",
-        "Mashair Ahmed Mohammed Yousif",
-        "Osman Osman",
-        "Naglaa Mohammed",
-        "Manahil E.E. Mofdal"
-      ],
-      "venue": "Physica B Condensed Matter",
       "collaboratingCountries": [
         "PK",
         "SA"
@@ -108040,10 +107960,6 @@
       "url": "https://doi.org/10.1016/j.physleta.2026.132229",
       "countryEvidence": "institution country codes [JP] → JP",
       "citations": 0,
-      "authors": [
-        "Nobuharu Nakajima"
-      ],
-      "venue": "Physics Letters A",
       "ingestedAt": "2026-09-27T14:32:31.249Z",
       "orgId": "shizuoka university",
       "relevanceScore": 0.6
@@ -108331,16 +108247,6 @@
       "url": "https://doi.org/10.1002/lpor.71972",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "ABSTRACT The scaling of photonic quantum technologies, including quantum networks and optical quantum computing, necessitates high‐fidelity and massively parallel single‐photon detection. While superconducting nanowire single‐photon…",
-      "authors": [
-        "You Xiao",
-        "Zhen Wan",
-        "Dianpeng Wang",
-        "Jianjian Zhu",
-        "Huiqin Yu",
-        "Shuna Wang"
-      ],
-      "venue": "Laser & Photonics Review",
       "ingestedAt": "2026-09-28T09:16:35.011Z",
       "orgId": "chinese academy of sciences",
       "relevanceScore": 0.6
@@ -109476,13 +109382,6 @@
       "url": "https://doi.org/10.3390/e28101060",
       "countryEvidence": "institution country codes [IT, GB, GB, GB] → GB",
       "citations": 0,
-      "abstract": "Finding the global minimum of a function with many local extrema is well known to be a challenging computational task. We propose a hybrid quantum–classical algorithm for this optimisation problem, based on a combination of Grover quantum…",
-      "authors": [
-        "Mansur Ziatdinov",
-        "Fedor Levkovich-Maslyuk",
-        "Emmanuel M. Pothos"
-      ],
-      "venue": "Entropy",
       "collaboratingCountries": [
         "GB",
         "IT"
@@ -120618,10 +120517,6 @@
       "url": "https://doi.org/10.1016/j.physleta.2026.132221",
       "countryEvidence": "institution country codes [CN] → CN",
       "citations": 0,
-      "authors": [
-        "Fang-Yu Hong"
-      ],
-      "venue": "Physics Letters A",
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "orgId": "zhejiang sci tech university",
       "relevanceScore": 0.6
@@ -120638,12 +120533,6 @@
       "url": "https://doi.org/10.37661/1816-0301-2026-23-3-62-75",
       "countryEvidence": "institution country codes [BY, BY] → BY",
       "citations": 0,
-      "abstract": "Objectives. The aim of the work is the development and experimental verification of a hybrid postquantum image encryption algorithm based on a 3D chaotic system and the Rubik's cube principle. Methods. Issues of the vulnerability of…",
-      "authors": [
-        "A. V. Sidorenko",
-        "I. V. Sergeev"
-      ],
-      "venue": "Informatics",
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "orgId": "belarusian state university",
       "relevanceScore": 0.6
@@ -120660,16 +120549,6 @@
       "url": "https://doi.org/10.3390/s26196103",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Free induction decay (FID) optically pumped magnetometers are among the most sensitive quantum sensors available for high-precision magnetic field measurements. This review summarizes recent advances in FID magnetometers, which represent a…",
-      "authors": [
-        "Jiarui Liu",
-        "Xiao Liu",
-        "Yuantian Lu",
-        "Mingjin Zhuang",
-        "Xiaojun Liu",
-        "Wanhua Zhu"
-      ],
-      "venue": "Sensors",
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "orgId": "chinese academy of sciences",
       "relevanceScore": 0.6
@@ -252382,6 +252261,54 @@
       "abstract": "Researchers have cut the classical cost of a hybrid quantum chemistry method by up to three orders of magnitude. They used it to compute a reaction barrier from trial states prepared on 36 qubits of a superconducting processor.",
       "ingestedAt": "2026-12-24T18:16:34.436Z",
       "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-https-quantumzeitgeist-com-ocean-china-long-short-term-memory",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Neural network cuts quantum control design from over an hour to two seconds",
+      "org": "",
+      "date": "2026-12-24",
+      "url": "https://quantumzeitgeist.com/ocean-china-long-short-term-memory/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "A trained neural network produced control pulses for simulated quantum systems in about two seconds, where a conventional method took more than an hour. In one test the fidelity rose from about 0.97 to about 0.995, but results for larger…",
+      "ingestedAt": "2026-12-25T01:06:45.009Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-ttps-quantumzeitgeist-com-qutech-quantum-network-scalable-link-diamond",
+      "stage": "scaling",
+      "country": "NL",
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Delft links two diamond chip qubits in a step towards faster quantum networks",
+      "org": "",
+      "date": "2026-12-24",
+      "url": "https://quantumzeitgeist.com/qutech-quantum-network-scalable-link-diamond/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "matched \"Delft\" (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Researchers at Delft University of Technology have entangled two qubits on a diamond chip using simple light guides that can be made in large numbers. The entangled pairs reached 73% fidelity, and a fast network would need thousands of…",
+      "ingestedAt": "2026-12-25T01:06:45.009Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-mzeitgeist-com-entanglement-spectra-shape-effects-on-quantum-behaviour",
+      "stage": "scaling",
+      "country": "JP",
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Sudden change leaves a topological mark deep inside a quantum material",
+      "org": "",
+      "date": "2026-12-24",
+      "url": "https://quantumzeitgeist.com/entanglement-spectra-shape-effects-on-quantum-behaviour/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "matched \"Japan\" (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Researchers at the University of Electro-Communications in Japan have shown that a sudden switch between topological phases leaves a mark on the entanglement deep inside a one-dimensional material.",
+      "ingestedAt": "2026-12-25T01:06:45.009Z",
+      "relevanceScore": 0.75
     }
   ],
   "trend": [
@@ -265532,6 +265459,77 @@
       "fundingUsd": 9296443,
       "totalEntries": 13560,
       "windowCap": 600
+    },
+    {
+      "date": "2026-12-25",
+      "counts": {
+        "IN": 31,
+        "CA": 13,
+        "GB": 12,
+        "US": 66,
+        "FR": 15,
+        "TW": 5,
+        "PK": 5,
+        "CN": 82,
+        "JO": 1,
+        "ID": 3,
+        "SA": 8,
+        "JP": 16,
+        "HU": 3,
+        "IT": 15,
+        "DE": 28,
+        "SG": 2,
+        "IR": 8,
+        "LU": 1,
+        "ES": 7,
+        "IL": 5,
+        "AU": 10,
+        "KR": 16,
+        "SE": 3,
+        "MX": 3,
+        "GR": 2,
+        "GH": 1,
+        "VN": 2,
+        "RU": 9,
+        "IQ": 5,
+        "TH": 2,
+        "BR": 6,
+        "PL": 4,
+        "AE": 1,
+        "CH": 6,
+        "HK": 4,
+        "DK": 4,
+        "IE": 1,
+        "NL": 3,
+        "PT": 1,
+        "NO": 3,
+        "AR": 4,
+        "BG": 1,
+        "BD": 1,
+        "SI": 1,
+        "MA": 3,
+        "UA": 5,
+        "TR": 7,
+        "ET": 1,
+        "CZ": 2,
+        "BE": 1,
+        "ZA": 3,
+        "AT": 1,
+        "FI": 2,
+        "OM": 1,
+        "PE": 1,
+        "EG": 2,
+        "HR": 1
+      },
+      "stageCounts": {
+        "innovation": 1002,
+        "scaling": 398,
+        "adoption": 162,
+        "investment": 102
+      },
+      "fundingUsd": 7847157,
+      "totalEntries": 13563,
+      "windowCap": 600
     }
   ],
   "notes": [
@@ -265567,7 +265565,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-12-24T18:16:34.436Z",
+      "lastSuccessfulPull": "2026-12-25T01:06:45.009Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -265584,10 +265582,6 @@
       "lastRunOutcome": "not-attempted",
       "recentMisses": [
         {
-          "date": "2026-11-10",
-          "outcome": "not-attempted"
-        },
-        {
           "date": "2026-11-11",
           "outcome": "not-attempted"
         },
@@ -265762,12 +265756,16 @@
         {
           "date": "2026-12-24",
           "outcome": "not-attempted"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "not-attempted"
         }
       ]
     },
     {
       "sourceName": "EPO Patents",
-      "lastSuccessfulPull": "2026-12-24T18:16:34.436Z",
+      "lastSuccessfulPull": "2026-12-25T01:06:45.009Z",
       "pollCadence": "every 3 hours (the same GitHub Actions run as every other automated source)",
       "structuralLag": "~18 months typical (patent office filing-to-publication lag)",
       "coverageGaps": "needs EPO_KEY/EPO_SECRET — skipped entirely (soft-fail) if unset",
@@ -265782,7 +265780,7 @@
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-12-24T18:16:34.436Z",
+      "lastSuccessfulPull": "2026-12-25T01:06:45.009Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -265791,7 +265789,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-12-24T18:16:34.436Z",
+      "lastSuccessfulPull": "2026-12-25T01:06:45.009Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -265808,10 +265806,6 @@
       "lastRunOutcome": "not-attempted",
       "recentMisses": [
         {
-          "date": "2026-11-10",
-          "outcome": "not-attempted"
-        },
-        {
           "date": "2026-11-11",
           "outcome": "not-attempted"
         },
@@ -265985,6 +265979,10 @@
         },
         {
           "date": "2026-12-24",
+          "outcome": "not-attempted"
+        },
+        {
+          "date": "2026-12-25",
           "outcome": "not-attempted"
         }
       ]
@@ -265999,10 +265997,6 @@
       "lastRunOutcome": "failed",
       "recentMisses": [
         {
-          "date": "2026-11-10",
-          "outcome": "failed"
-        },
-        {
           "date": "2026-11-11",
           "outcome": "failed"
         },
@@ -266177,12 +266171,16 @@
         {
           "date": "2026-12-24",
           "outcome": "failed"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "failed"
         }
       ]
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-12-24T18:16:34.436Z",
+      "lastSuccessfulPull": "2026-12-25T01:06:45.009Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -266191,7 +266189,7 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-12-24T18:16:34.436Z",
+      "lastSuccessfulPull": "2026-12-25T01:06:45.009Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
@@ -266210,7 +266208,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-12-24T18:16:34.436Z",
+      "lastSuccessfulPull": "2026-12-25T01:06:45.009Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -266219,7 +266217,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-12-24T18:16:34.436Z",
+      "lastSuccessfulPull": "2026-12-25T01:06:45.009Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -266228,7 +266226,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-12-24T18:16:34.436Z",
+      "lastSuccessfulPull": "2026-12-25T01:06:45.009Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -266237,7 +266235,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-12-24T18:16:34.436Z",
+      "lastSuccessfulPull": "2026-12-25T01:06:45.009Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -266246,7 +266244,7 @@
     },
     {
       "sourceName": "PitchBook via WRDS (VC + PE funding)",
-      "lastSuccessfulPull": "2026-12-24T18:16:34.436Z",
+      "lastSuccessfulPull": "2026-12-25T01:06:45.009Z",
       "pollCadence": "manual — re-run `npm run import-pitchbook -- <vertical-id>` locally against WRDS whenever fresh data is wanted; deliberately never automated (see scripts/import-pitchbook.ts's header comment on why this stays a personal-credential, manual pull, not a CI-scheduled one)",
       "structuralLag": "however current the last manual import was — WRDS itself 'does not maintain historical snapshots,' so a real deal that ages out of PitchBook's current-state view isn't detected, just never updated further",
       "coverageGaps": "entity-consolidated by the same heuristic as CapIQ (entityResolution.ts) — a company may appear as a separate row from its CapIQ counterpart rather than one merged entity; quantum coverage is a keyword search against company text (no dedicated PitchBook tag exists), a weaker precision tier than AI's real vertical-tag match",
@@ -266255,7 +266253,7 @@
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-12-24T18:16:34.436Z",
+      "lastSuccessfulPull": "2026-12-25T01:06:45.009Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -266268,182 +266266,182 @@
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
       "marketCapUsd": 14446543974.16,
-      "asOf": "2026-12-24T18:06:53.645Z",
+      "asOf": "2026-12-25T00:59:21.770Z",
       "url": "https://www.ionq.com"
     },
     {
       "symbol": "RGTI",
       "name": "Rigetti Computing, Inc. Common Stock",
       "marketCapUsd": 3654066971.88,
-      "asOf": "2026-12-24T18:07:08.886Z",
+      "asOf": "2026-12-25T00:59:37.075Z",
       "url": "https://www.rigetti.com"
     },
     {
       "symbol": "QBTS",
       "name": "D-Wave Quantum Inc. Common Stock",
       "marketCapUsd": 3407264732.245,
-      "asOf": "2026-12-24T18:07:24.113Z",
+      "asOf": "2026-12-25T00:59:52.327Z",
       "url": "https://www.dwavequantum.com"
     },
     {
       "symbol": "QUBT",
       "name": "Quantum Computing Inc. Common",
       "marketCapUsd": 1249259327.79,
-      "asOf": "2026-12-24T18:07:39.349Z",
+      "asOf": "2026-12-25T01:00:07.622Z",
       "url": "https://www.quantumcomputinginc.com"
     },
     {
       "symbol": "ARQQ",
       "name": "Arqit Quantum Inc. Ordinary Shares",
       "marketCapUsd": 307152554.15,
-      "asOf": "2026-12-24T18:07:54.590Z",
+      "asOf": "2026-12-25T01:00:22.935Z",
       "url": "https://www.arqit.uk"
     },
     {
       "symbol": "LAES",
       "name": "SEALSQ Corp Ordinary Shares",
       "marketCapUsd": 549327296.88,
-      "asOf": "2026-12-24T18:08:09.822Z",
+      "asOf": "2026-12-25T01:00:38.177Z",
       "url": "https://www.sealsq.com"
     },
     {
       "symbol": "IBM",
       "name": "International Business Machines Corporation",
       "marketCapUsd": 264709435064.4,
-      "asOf": "2026-12-24T18:08:25.055Z",
+      "asOf": "2026-12-25T01:00:53.418Z",
       "url": "https://www.ibm.com"
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc. Class A Common Stock",
       "marketCapUsd": 3558129480000,
-      "asOf": "2026-12-24T18:08:40.288Z",
+      "asOf": "2026-12-25T01:01:08.657Z",
       "url": "https://www.abc.xyz"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
       "marketCapUsd": 3417608994775.92,
-      "asOf": "2026-12-24T18:08:55.532Z",
+      "asOf": "2026-12-25T01:01:23.923Z",
       "url": "https://www.microsoft.com"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.Com Inc",
       "marketCapUsd": 2954581910731.44,
-      "asOf": "2026-12-24T18:09:10.748Z",
+      "asOf": "2026-12-25T01:01:39.171Z",
       "url": "https://www.amazon.com"
     },
     {
       "symbol": "HON",
       "name": "Honeywell International, Inc.",
       "marketCapUsd": 73570051642.76,
-      "asOf": "2026-12-24T18:09:25.978Z",
+      "asOf": "2026-12-25T01:01:54.404Z",
       "url": "https://www.honeywell.com"
     },
     {
       "symbol": "INTC",
       "name": "Intel Corp",
       "marketCapUsd": 308270000000,
-      "asOf": "2026-12-24T18:09:41.209Z",
+      "asOf": "2026-12-25T01:02:09.636Z",
       "url": "https://www.intel.com"
     },
     {
       "symbol": "NVDA",
       "name": "Nvidia Corp",
       "marketCapUsd": 3379440000000,
-      "asOf": "2026-12-24T18:09:56.433Z",
+      "asOf": "2026-12-25T01:02:24.913Z",
       "url": "https://www.nvidia.com"
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corp.",
       "marketCapUsd": 143352239398.4,
-      "asOf": "2026-12-24T18:10:11.648Z",
+      "asOf": "2026-12-25T01:02:40.152Z",
       "url": "https://www.lockheedmartin.com"
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman Corp.",
       "marketCapUsd": 82199933980.29001,
-      "asOf": "2026-12-24T18:10:26.884Z",
+      "asOf": "2026-12-25T01:02:55.393Z",
       "url": "https://www.northropgrumman.com"
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
       "marketCapUsd": 282559356345.72,
-      "asOf": "2026-12-24T18:10:42.105Z",
+      "asOf": "2026-12-25T01:03:10.633Z",
       "url": "https://www.rtx.com"
     },
     {
       "symbol": "GD",
       "name": "General Dynamics Corporation",
       "marketCapUsd": 102460723741.53,
-      "asOf": "2026-12-24T18:10:57.349Z",
+      "asOf": "2026-12-25T01:03:25.906Z",
       "url": "https://www.gd.com"
     },
     {
       "symbol": "LHX",
       "name": "L3Harris Technologies, Inc.",
       "marketCapUsd": 51095343142.53001,
-      "asOf": "2026-12-24T18:11:12.580Z",
+      "asOf": "2026-12-25T01:03:41.146Z",
       "url": "https://www.l3harris.com"
     },
     {
       "symbol": "LDOS",
       "name": "Leidos Holdings, Inc.",
       "marketCapUsd": 17010940549.68,
-      "asOf": "2026-12-24T18:11:27.812Z",
+      "asOf": "2026-12-25T01:03:56.384Z",
       "url": "https://www.leidos.com"
     },
     {
       "symbol": "BAH",
       "name": "Booz Allen Hamilton Holding Corporation",
       "marketCapUsd": 12609832472.16,
-      "asOf": "2026-12-24T18:11:43.027Z",
+      "asOf": "2026-12-25T01:04:11.625Z",
       "url": "https://www.boozallen.com"
     },
     {
       "symbol": "AMAT",
       "name": "Applied Materials Inc",
       "marketCapUsd": 239761659479.16,
-      "asOf": "2026-12-24T18:11:58.238Z",
+      "asOf": "2026-12-25T01:04:26.904Z",
       "url": "https://www.appliedmaterials.com"
     },
     {
       "symbol": "ASML",
       "name": "ASML Holding NV",
       "marketCapUsd": 526099072007.42,
-      "asOf": "2026-12-24T18:12:13.474Z",
+      "asOf": "2026-12-25T01:04:42.154Z",
       "url": "https://www.asml.com"
     },
     {
       "symbol": "HPE",
       "name": "Hewlett Packard Enterprise Company",
       "marketCapUsd": 65734200000,
-      "asOf": "2026-12-24T18:12:28.709Z",
+      "asOf": "2026-12-25T01:04:57.418Z",
       "url": "https://www.hpe.com"
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems, Inc. Common Stock (DE)",
       "marketCapUsd": 516815532440.56,
-      "asOf": "2026-12-24T18:12:43.949Z",
+      "asOf": "2026-12-25T01:05:12.693Z",
       "url": "https://www.cisco.com"
     },
     {
       "symbol": "NOK",
       "name": "Nokia Corporation",
       "marketCapUsd": 46912576281.509995,
-      "asOf": "2026-12-24T18:12:59.183Z",
+      "asOf": "2026-12-25T01:05:28.025Z",
       "url": "https://www.nokia.com"
     },
     {
       "symbol": "SKM",
       "name": "SK Telecom Co., Ltd.  American Depositary Shares (Each representing 5/9th of a Ordinary Share of SK Telecom Co., LTD.)",
       "marketCapUsd": 11735518522.8,
-      "asOf": "2026-12-24T18:13:14.415Z",
+      "asOf": "2026-12-25T01:05:43.299Z",
       "url": "https://www.sktelecom.com"
     }
   ],
