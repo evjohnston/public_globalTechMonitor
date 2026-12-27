@@ -1,6 +1,6 @@
 {
   "technology": "quantum-computing",
-  "generatedAt": "2026-12-27T03:43:11.935Z",
+  "generatedAt": "2026-12-27T12:31:56.727Z",
   "entries": [
     {
       "id": "seed-ibm-roadmap-2025",
@@ -23486,7 +23486,7 @@
       "date": "2025-01-22",
       "url": "https://doi.org/10.1038/s41586-024-08406-9",
       "countryEvidence": "institution country codes [CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA] → CA",
-      "citations": 419,
+      "citations": 420,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "xanadu quantum technologies canada",
       "relevanceScore": 0.6
@@ -23604,7 +23604,7 @@
       "date": "2025-01-20",
       "url": "https://doi.org/10.22331/q-2025-01-20-1600",
       "countryEvidence": "institution country codes [US, GB, US] → US",
-      "citations": 648,
+      "citations": 651,
       "collaboratingCountries": [
         "GB",
         "US"
@@ -24827,7 +24827,7 @@
       "date": "2024-12-09",
       "url": "https://doi.org/10.1038/s41586-024-08449-y",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, GB, US, US, GB, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, GB, US, US, US, US, US, US, US, US, US, US, US, GB, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, GB, US, US, US, US, US, GB, US, US, US, US] → US",
-      "citations": 2556,
+      "citations": 2562,
       "collaboratingCountries": [
         "GB",
         "US"
@@ -24847,7 +24847,7 @@
       "date": "2024-03-27",
       "url": "https://doi.org/10.1038/s41586-024-07107-7",
       "countryEvidence": "institution country codes [US, US, US, US, US, US] → US",
-      "citations": 1472,
+      "citations": 1478,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "ibm research thomas j watson research center",
       "relevanceScore": 0.6
@@ -25053,7 +25053,7 @@
       "date": "2024-03-01",
       "url": "https://doi.org/10.1088/2632-2153/ad2aef",
       "countryEvidence": "institution country codes [CH, CH, CH, CH, CH] → CH",
-      "citations": 332,
+      "citations": 334,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "terra quantum switzerland",
       "relevanceScore": 0.6
@@ -25085,7 +25085,7 @@
       "date": "2024-04-29",
       "url": "https://doi.org/10.1038/s41567-024-02479-z",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 476,
+      "citations": 477,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "harvard university",
       "relevanceScore": 0.6
@@ -25149,7 +25149,7 @@
       "date": "2024-08-22",
       "url": "https://doi.org/10.1038/s41467-024-49909-3",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US] → US",
-      "citations": 532,
+      "citations": 533,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "north carolina state university",
       "relevanceScore": 0.6
@@ -25213,7 +25213,7 @@
       "date": "2024-05-08",
       "url": "https://doi.org/10.22331/q-2024-05-08-1340",
       "countryEvidence": "institution country codes [DE] → DE",
-      "citations": 515,
+      "citations": 516,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "freie universität berlin",
       "relevanceScore": 0.6
@@ -26216,7 +26216,7 @@
       "date": "2023-02-22",
       "url": "https://doi.org/10.1038/s41586-022-05434-1",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, AU, US, AU, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 2110,
+      "citations": 2113,
       "collaboratingCountries": [
         "AU",
         "US"
@@ -26236,7 +26236,7 @@
       "date": "2023-12-06",
       "url": "https://doi.org/10.1038/s41586-023-06927-3",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 2469,
+      "citations": 2473,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "harvard university",
       "relevanceScore": 0.6
@@ -26252,7 +26252,7 @@
       "date": "2023-06-14",
       "url": "https://doi.org/10.1038/s41586-023-06096-3",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, JP, JP, US, US, US, US, US] → US",
-      "citations": 2121,
+      "citations": 2122,
       "collaboratingCountries": [
         "JP",
         "US"
@@ -26318,7 +26318,7 @@
       "date": "2023-10-11",
       "url": "https://doi.org/10.1038/s41586-023-06481-y",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 1082,
+      "citations": 1085,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "harvard university",
       "relevanceScore": 0.6
@@ -26334,7 +26334,7 @@
       "date": "2023-03-22",
       "url": "https://doi.org/10.1038/s41586-023-05782-6",
       "countryEvidence": "institution country codes [US, US, US, CA, US, CA, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 794,
+      "citations": 795,
       "collaboratingCountries": [
         "CA",
         "US"
@@ -26430,7 +26430,7 @@
       "date": "2023-02-17",
       "url": "https://doi.org/10.1038/s41467-023-36493-1",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 748,
+      "citations": 749,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "psiquantum united states",
       "relevanceScore": 0.6
@@ -26446,7 +26446,7 @@
       "date": "2023-03-13",
       "url": "https://doi.org/10.1038/s41566-023-01166-4",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
-      "citations": 385,
+      "citations": 386,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "university of science and technology of china",
       "relevanceScore": 0.6
@@ -26482,7 +26482,7 @@
       "date": "2023-05-08",
       "url": "https://doi.org/10.1038/s41567-023-02042-2",
       "countryEvidence": "institution country codes [US, US, US, US] → US",
-      "citations": 714,
+      "citations": 715,
       "ingestedAt": "2026-07-20T19:22:40.454Z",
       "orgId": "ibm research thomas j watson research center",
       "relevanceScore": 0.6
@@ -26630,7 +26630,7 @@
       "date": "2023-06-29",
       "url": "https://doi.org/10.1103/physrevlett.130.267001",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, CH, US] → US",
-      "citations": 456,
+      "citations": 457,
       "collaboratingCountries": [
         "CH",
         "US"
@@ -26650,7 +26650,7 @@
       "date": "2023-05-10",
       "url": "https://doi.org/10.1038/s41586-023-05885-0",
       "countryEvidence": "institution country codes [CH, CH, CH, CH, FR, DE, CH, CH, CH, SG, SG, CH, CH, CH, CH, CH, CH, CH, ES, ES, ES, ES, ES, ES, ES, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, CA, US, CA, CA, CA, CA, CH] → CH",
-      "citations": 435,
+      "citations": 436,
       "collaboratingCountries": [
         "CA",
         "CH",
@@ -26675,7 +26675,7 @@
       "date": "2023-02-02",
       "url": "https://doi.org/10.1103/physrevlett.130.050803",
       "countryEvidence": "institution country codes [AT, AT, AT, AT, AT, AT, AT, AT, AT, AT, US, CH, AT, AT, AT, AT, AT, AT, AT, AT, AT, AT, AT, FR, FR, FR, FR, AT, AT, AT, AT] → AT",
-      "citations": 365,
+      "citations": 366,
       "collaboratingCountries": [
         "AT",
         "CH",
@@ -26848,7 +26848,7 @@
       "date": "2023-11-22",
       "url": "https://doi.org/10.22331/q-2023-11-22-1188",
       "countryEvidence": "institution country codes [US, ES, ES, ES, US, US, US, US, US] → US",
-      "citations": 616,
+      "citations": 617,
       "collaboratingCountries": [
         "ES",
         "US"
@@ -27718,7 +27718,7 @@
       "date": "2021-05-19",
       "url": "https://doi.org/10.1103/revmodphys.93.025005",
       "countryEvidence": "institution country codes [CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA] → CA",
-      "citations": 2656,
+      "citations": 2659,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "canadian institute for advanced research",
       "relevanceScore": 0.6
@@ -27734,7 +27734,7 @@
       "date": "2022-02-15",
       "url": "https://doi.org/10.1103/revmodphys.94.015004",
       "countryEvidence": "institution country codes [SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG, SG] → SG",
-      "citations": 2984,
+      "citations": 2987,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "centre for quantum technologies",
       "relevanceScore": 0.6
@@ -27766,7 +27766,7 @@
       "date": "2021-03-19",
       "url": "https://doi.org/10.1038/s41467-021-21728-w",
       "countryEvidence": "institution country codes [US, US, US, US, US] → US",
-      "citations": 2048,
+      "citations": 2050,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "los alamos national laboratory",
       "relevanceScore": 0.6
@@ -27782,7 +27782,7 @@
       "date": "2022-06-01",
       "url": "https://doi.org/10.1038/s41586-022-04725-x",
       "countryEvidence": "institution country codes [US, US, US] → US",
-      "citations": 1603,
+      "citations": 1605,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "national institute of standards and technology",
       "relevanceScore": 0.6
@@ -27798,7 +27798,7 @@
       "date": "2021-01-06",
       "url": "https://doi.org/10.1038/s41586-020-03093-8",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
-      "citations": 1421,
+      "citations": 1422,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "university of science and technology of china",
       "relevanceScore": 0.6
@@ -27835,7 +27835,7 @@
       "date": "2021-07-07",
       "url": "https://doi.org/10.1038/s41586-021-03582-4",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, AT, AT, AT, US, US, US, US, US, US, US] → US",
-      "citations": 1622,
+      "citations": 1624,
       "collaboratingCountries": [
         "AT",
         "US"
@@ -27887,7 +27887,7 @@
       "date": "2021-03-24",
       "url": "https://doi.org/10.1103/physreva.103.032430",
       "countryEvidence": "institution country codes [CA, DE, DE] → DE",
-      "citations": 1472,
+      "citations": 1478,
       "collaboratingCountries": [
         "CA",
         "DE"
@@ -27929,7 +27929,7 @@
       "date": "2021-05-11",
       "url": "https://doi.org/10.1038/s41467-021-22539-9",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US] → US",
-      "citations": 1640,
+      "citations": 1643,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "google united states",
       "relevanceScore": 0.6
@@ -27945,7 +27945,7 @@
       "date": "2021-07-07",
       "url": "https://doi.org/10.1038/s41586-021-03585-1",
       "countryEvidence": "institution country codes [FR, FR, FR, FR, AT, AT, FR, FR, FR, FR, AT, FR, ES, ES, FR, FR, FR, ES, FR, FR, FR, FR, FR, FR, FR, FR, DE, AT, FR, FR, FR, FR, AT, FR, FR, FR, FR] → FR",
-      "citations": 1044,
+      "citations": 1045,
       "collaboratingCountries": [
         "AT",
         "DE",
@@ -27967,7 +27967,7 @@
       "date": "2021-04-15",
       "url": "https://doi.org/10.22331/q-2021-04-15-433",
       "countryEvidence": "institution country codes [US, SE, SE] → SE",
-      "citations": 1735,
+      "citations": 1738,
       "collaboratingCountries": [
         "SE",
         "US"
@@ -28007,7 +28007,7 @@
       "date": "2021-04-15",
       "url": "https://doi.org/10.1126/science.abg1919",
       "countryEvidence": "institution country codes [NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL] → NL",
-      "citations": 1091,
+      "citations": 1092,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "qutech",
       "relevanceScore": 0.6
@@ -28131,7 +28131,7 @@
       "date": "2022-04-20",
       "url": "https://doi.org/10.1038/s41586-022-04603-6",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, GB, GB, GB, US, US, US] → US",
-      "citations": 757,
+      "citations": 758,
       "collaboratingCountries": [
         "GB",
         "US"
@@ -28194,7 +28194,7 @@
       "date": "2022-06-09",
       "url": "https://doi.org/10.1126/science.abn7293",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, AT, US, US, US] → US",
-      "citations": 989,
+      "citations": 991,
       "collaboratingCountries": [
         "AT",
         "US"
@@ -28214,7 +28214,7 @@
       "date": "2021-07-12",
       "url": "https://doi.org/10.1038/s41567-021-01287-z",
       "countryEvidence": "institution country codes [US, US, US, US] → US",
-      "citations": 1142,
+      "citations": 1144,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "ibm research thomas j watson research center",
       "relevanceScore": 0.6
@@ -28328,7 +28328,7 @@
       "date": "2021-02-01",
       "url": "https://doi.org/10.1103/physrevx.11.011020",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 1062,
+      "citations": 1063,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "joint center for quantum information and computer science",
       "relevanceScore": 0.6
@@ -28344,7 +28344,7 @@
       "date": "2022-08-22",
       "url": "https://doi.org/10.1038/s41467-022-32550-3",
       "countryEvidence": "institution country codes [DE, DE, US, US, US, US, US, US, US, US] → US",
-      "citations": 831,
+      "citations": 832,
       "collaboratingCountries": [
         "DE",
         "US"
@@ -28385,7 +28385,7 @@
       "date": "2022-05-05",
       "url": "https://doi.org/10.1126/science.abo6587",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, CA, CA, US, US, US, US, US, US, US, US, US, US, US, US, AT, AT, AT, US, US, US, US] → US",
-      "citations": 712,
+      "citations": 713,
       "collaboratingCountries": [
         "AT",
         "CA",
@@ -28406,7 +28406,7 @@
       "date": "2021-10-25",
       "url": "https://doi.org/10.1103/physrevlett.127.180502",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, NL, CN, CN, CN, CN, CN, CN] → CN",
-      "citations": 644,
+      "citations": 645,
       "collaboratingCountries": [
         "CN",
         "NL"
@@ -28451,7 +28451,7 @@
       "date": "2021-09-17",
       "url": "https://doi.org/10.1103/physrevlett.127.120502",
       "countryEvidence": "institution country codes [DE, DE] → DE",
-      "citations": 727,
+      "citations": 728,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "heinrich heine university düsseldorf",
       "relevanceScore": 0.6
@@ -28555,7 +28555,7 @@
       "date": "2022-06-29",
       "url": "https://doi.org/10.1103/revmodphys.94.025008",
       "countryEvidence": "no institution country on record",
-      "citations": 635,
+      "citations": 636,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "concordium ag",
       "relevanceScore": 0.6
@@ -28609,7 +28609,7 @@
       "date": "2022-01-13",
       "url": "https://doi.org/10.1038/s41534-021-00510-2",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
-      "citations": 544,
+      "citations": 545,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "beijing academy of quantum information sciences",
       "relevanceScore": 0.6
@@ -28714,7 +28714,7 @@
       "date": "2022-05-25",
       "url": "https://doi.org/10.1038/s41586-022-04697-y",
       "countryEvidence": "institution country codes [NL, NL, NL, NL, NL, NL, AT, NL, NL, NL, NL, NL, NL] → NL",
-      "citations": 529,
+      "citations": 530,
       "collaboratingCountries": [
         "AT",
         "NL"
@@ -28755,7 +28755,7 @@
       "date": "2021-07-06",
       "url": "https://doi.org/10.22331/q-2021-07-06-497",
       "countryEvidence": "institution country codes [US] → US",
-      "citations": 1355,
+      "citations": 1360,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "google united states",
       "relevanceScore": 0.6
@@ -28771,7 +28771,7 @@
       "date": "2021-04-09",
       "url": "https://doi.org/10.1103/physreva.103.042605",
       "countryEvidence": "institution country codes [US, US, US, US, US] → US",
-      "citations": 551,
+      "citations": 554,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "ibm research thomas j watson research center",
       "relevanceScore": 0.6
@@ -28851,7 +28851,7 @@
       "date": "2021-01-25",
       "url": "https://doi.org/10.1007/s42484-020-00036-4",
       "countryEvidence": "institution country codes [NL, DE, DE, US, US, HU, DE, DE] → DE",
-      "citations": 475,
+      "citations": 476,
       "collaboratingCountries": [
         "DE",
         "HU",
@@ -28973,7 +28973,7 @@
       "date": "2021-10-11",
       "url": "https://doi.org/10.1103/prxquantum.2.040101",
       "countryEvidence": "institution country codes [GB, DE] → GB",
-      "citations": 797,
+      "citations": 798,
       "collaboratingCountries": [
         "DE",
         "GB"
@@ -29089,7 +29089,7 @@
       "date": "2021-05-06",
       "url": "https://doi.org/10.1126/science.abf2998",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 387,
+      "citations": 388,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "national institute of standards and technology",
       "relevanceScore": 0.6
@@ -29158,7 +29158,7 @@
       "date": "2022-04-07",
       "url": "https://doi.org/10.1007/s10479-022-04634-2",
       "countryEvidence": "institution country codes [US] → US",
-      "citations": 526,
+      "citations": 527,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "university of colorado denver",
       "relevanceScore": 0.6
@@ -29252,7 +29252,7 @@
       "date": "2021-07-08",
       "url": "https://doi.org/10.1103/prxquantum.2.030305",
       "countryEvidence": "institution country codes [US, AU, US, US, US, US, US, US] → US",
-      "citations": 615,
+      "citations": 616,
       "collaboratingCountries": [
         "AU",
         "US"
@@ -29378,7 +29378,7 @@
       "date": "2022-02-04",
       "url": "https://doi.org/10.1103/physrevlett.128.050402",
       "countryEvidence": "institution country codes [US, US, FR, US, FR, FR] → US",
-      "citations": 754,
+      "citations": 756,
       "collaboratingCountries": [
         "FR",
         "US"
@@ -29709,7 +29709,7 @@
       "date": "2021-04-12",
       "url": "https://doi.org/10.1038/s41467-021-22274-1",
       "countryEvidence": "institution country codes [AU, AU, AU, US, AU] → AU",
-      "citations": 490,
+      "citations": 491,
       "collaboratingCountries": [
         "AU",
         "US"
@@ -29791,7 +29791,7 @@
       "date": "2021-07-16",
       "url": "https://doi.org/10.1038/s42005-021-00647-8",
       "countryEvidence": "institution country codes [NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, US, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL, NL] → NL",
-      "citations": 461,
+      "citations": 463,
       "collaboratingCountries": [
         "NL",
         "US"
@@ -29831,7 +29831,7 @@
       "date": "2021-06-16",
       "url": "https://doi.org/10.1103/physrevx.11.021058",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 485,
+      "citations": 486,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "massachusetts institute of technology",
       "relevanceScore": 0.6
@@ -29847,7 +29847,7 @@
       "date": "2022-11-02",
       "url": "https://doi.org/10.1007/s10462-022-10280-8",
       "countryEvidence": "institution country codes [IR, IR] → IR",
-      "citations": 324,
+      "citations": 325,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "islamic azad university",
       "relevanceScore": 0.6
@@ -30039,7 +30039,7 @@
       "date": "2021-01-29",
       "url": "https://doi.org/10.1140/epjqt/s40507-021-00091-1",
       "countryEvidence": "institution country codes [CA, CA, CA, CA, CA, CA, CA] → CA",
-      "citations": 368,
+      "citations": 369,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "creative destruction lab",
       "relevanceScore": 0.6
@@ -30273,7 +30273,7 @@
       "date": "2022-09-15",
       "url": "https://doi.org/10.1038/s41567-022-01741-6",
       "countryEvidence": "institution country codes [CA, JP, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, CA, US, JP, JP, JP, JP, CA, CA] → CA",
-      "citations": 345,
+      "citations": 346,
       "collaboratingCountries": [
         "CA",
         "JP",
@@ -30403,7 +30403,7 @@
       "date": "2022-06-02",
       "url": "https://doi.org/10.1038/s41928-022-00774-2",
       "countryEvidence": "institution country codes [US, IT, IT, US, US, US, IT, US] → US",
-      "citations": 329,
+      "citations": 330,
       "collaboratingCountries": [
         "IT",
         "US"
@@ -30571,7 +30571,7 @@
       "date": "2022-07-14",
       "url": "https://doi.org/10.1103/prxquantum.3.030101",
       "countryEvidence": "institution country codes [CA, CA] → CA",
-      "citations": 432,
+      "citations": 433,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "xanadu quantum technologies canada",
       "relevanceScore": 0.6
@@ -30603,7 +30603,7 @@
       "date": "2022-06-01",
       "url": "https://doi.org/10.1103/prxquantum.3.020101",
       "countryEvidence": "institution country codes [FR, FR, FR, FR] → FR",
-      "citations": 329,
+      "citations": 330,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "institut polytechnique de grenoble",
       "relevanceScore": 0.6
@@ -30776,7 +30776,7 @@
       "date": "2021-03-19",
       "url": "https://doi.org/10.1038/s41534-021-00379-1",
       "countryEvidence": "institution country codes [CH, CH, CH, CH, CH, CH, CH, CH] → CH",
-      "citations": 454,
+      "citations": 455,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "ibm",
       "relevanceScore": 0.6
@@ -30938,7 +30938,7 @@
       "date": "2021-09-14",
       "url": "https://doi.org/10.1103/prxquantum.2.030203",
       "countryEvidence": "institution country codes [FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR] → FR",
-      "citations": 321,
+      "citations": 323,
       "ingestedAt": "2026-07-20T19:44:32.653Z",
       "orgId": "centre national de la recherche scientifique",
       "relevanceScore": 0.6
@@ -30996,7 +30996,7 @@
       "date": "2021-05-17",
       "url": "https://doi.org/10.1103/physreva.103.052416",
       "countryEvidence": "institution country codes [GB, NL, GB, NL, NL] → NL",
-      "citations": 326,
+      "citations": 327,
       "collaboratingCountries": [
         "GB",
         "NL"
@@ -31460,7 +31460,7 @@
       "date": "2021-07-14",
       "url": "https://doi.org/10.1103/prxquantum.2.030201",
       "countryEvidence": "institution country codes [AT, AT, AU] → AT",
-      "citations": 321,
+      "citations": 325,
       "collaboratingCountries": [
         "AT",
         "AU"
@@ -106463,7 +106463,7 @@
       "date": "2021-06-24",
       "url": "https://doi.org/10.1038/s43588-021-00084-1",
       "countryEvidence": "institution country codes [CH, ZA, CH, CH, CH, CH, CH, CH] → CH",
-      "citations": 1833,
+      "citations": 1834,
       "collaboratingCountries": [
         "CH",
         "ZA"
@@ -106483,7 +106483,7 @@
       "date": "2021-11-29",
       "url": "https://doi.org/10.1038/s41467-021-27045-6",
       "countryEvidence": "institution country codes [US, GB, US, GB, GB, US, US, US, US, US, US, US, US] → US",
-      "citations": 1486,
+      "citations": 1487,
       "collaboratingCountries": [
         "GB",
         "US"
@@ -106503,7 +106503,7 @@
       "date": "2022-05-25",
       "url": "https://doi.org/10.1038/s41586-022-04566-8",
       "countryEvidence": "institution country codes [CH, CH, CH, CA, CA, CA, CA, CA, CA, CH, CH, CH, CH, CH, CH, NL, NL, DE, DE, CA, CA, CA, CH, CH] → CH",
-      "citations": 1144,
+      "citations": 1146,
       "collaboratingCountries": [
         "CA",
         "CH",
@@ -106602,7 +106602,7 @@
       "date": "2021-11-08",
       "url": "https://doi.org/10.1103/prxquantum.2.040326",
       "countryEvidence": "institution country codes [US, US, US, US] → US",
-      "citations": 499,
+      "citations": 502,
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "ibm",
       "relevanceScore": 0.6
@@ -106618,7 +106618,7 @@
       "date": "2021-11-22",
       "url": "https://doi.org/10.22331/q-2021-11-22-585",
       "countryEvidence": "institution country codes [RU, RU] → RU",
-      "citations": 695,
+      "citations": 696,
       "ingestedAt": "2026-09-25T14:26:15.922Z",
       "orgId": "lomonosov moscow state university",
       "relevanceScore": 0.6
@@ -106634,7 +106634,7 @@
       "date": "2022-09-06",
       "url": "https://doi.org/10.1145/3505636",
       "countryEvidence": "institution country codes [US, US, US, GB, US, US, US, US, US, US, US] → US",
-      "citations": 552,
+      "citations": 553,
       "collaboratingCountries": [
         "GB",
         "US"
@@ -118480,7 +118480,7 @@
       "date": "2022-03-07",
       "url": "https://doi.org/10.1002/wcms.1606",
       "countryEvidence": "institution country codes [DE] → DE",
-      "citations": 6180,
+      "citations": 6181,
       "ingestedAt": "2026-10-06T12:35:06.729Z",
       "orgId": "max planck institut für kohlenforschung",
       "relevanceScore": 0.6
@@ -118496,7 +118496,7 @@
       "date": "2025-03-01",
       "url": "https://doi.org/10.1002/wcms.70019",
       "countryEvidence": "institution country codes [DE] → DE",
-      "citations": 2246,
+      "citations": 2248,
       "ingestedAt": "2026-10-06T12:35:06.729Z",
       "orgId": "max planck institut für kohlenforschung",
       "relevanceScore": 0.6
@@ -118512,7 +118512,7 @@
       "date": "2021-03-19",
       "url": "https://doi.org/10.1038/s41467-021-22030-5",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 888,
+      "citations": 889,
       "ingestedAt": "2026-10-06T12:35:06.729Z",
       "orgId": "princeton university",
       "relevanceScore": 0.6
@@ -118528,7 +118528,7 @@
       "date": "2022-06-09",
       "url": "https://doi.org/10.1002/jcc.26942",
       "countryEvidence": "institution country codes [DE] → DE",
-      "citations": 695,
+      "citations": 696,
       "ingestedAt": "2026-10-06T12:35:06.729Z",
       "orgId": "max planck institut für kohlenforschung",
       "relevanceScore": 0.6
@@ -118544,7 +118544,7 @@
       "date": "2021-04-26",
       "url": "https://doi.org/10.1038/s41566-021-00793-z",
       "countryEvidence": "institution country codes [AU, US, AU] → AU",
-      "citations": 560,
+      "citations": 561,
       "collaboratingCountries": [
         "AU",
         "US"
@@ -124106,7 +124106,7 @@
       "date": "2021-01-28",
       "url": "https://doi.org/10.1038/s41565-020-00831-x",
       "countryEvidence": "institution country codes [CH, CH, CH, CH, CH, CH, DE, DE, DE, DE, DE, CH] → CH",
-      "citations": 792,
+      "citations": 793,
       "collaboratingCountries": [
         "CH",
         "DE"
@@ -124126,7 +124126,7 @@
       "date": "2021-02-25",
       "url": "https://doi.org/10.1126/science.abg2530",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, AT, US, US, US, US, AT, US, US, US] → US",
-      "citations": 667,
+      "citations": 668,
       "collaboratingCountries": [
         "AT",
         "US"
@@ -124284,7 +124284,7 @@
       "date": "2025-02-26",
       "url": "https://doi.org/10.1038/s41586-025-08820-7",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
-      "citations": 565,
+      "citations": 566,
       "ingestedAt": "2026-10-06T20:02:24.535Z",
       "orgId": "psiquantum united states",
       "relevanceScore": 0.6
@@ -162581,7 +162581,7 @@
       "date": "2022-08-24",
       "url": "https://doi.org/10.1038/s41586-022-04987-5",
       "countryEvidence": "institution country codes [DE, DE, DE, DE] → DE",
-      "citations": 330,
+      "citations": 331,
       "ingestedAt": "2026-10-31T16:44:55.786Z",
       "orgId": "max planck institute of quantum optics",
       "relevanceScore": 0.6
@@ -168589,7 +168589,7 @@
       "date": "2021-12-02",
       "url": "https://doi.org/10.1126/science.abi8378",
       "countryEvidence": "institution country codes [US, DE, DE, GB, DE, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, FR, FR, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, DE, DE, DE, DE, US] → US",
-      "citations": 653,
+      "citations": 654,
       "collaboratingCountries": [
         "DE",
         "FR",
@@ -174872,7 +174872,7 @@
       "date": "2025-09-24",
       "url": "https://doi.org/10.1038/s41586-025-09641-4",
       "countryEvidence": "institution country codes [US, US, US, US, CN, CN, US, US] → US",
-      "citations": 571,
+      "citations": 572,
       "collaboratingCountries": [
         "CN",
         "US"
@@ -177169,7 +177169,7 @@
       "date": "2026-12-22",
       "url": "https://doi.org/10.1103/8ncv-2mcx",
       "countryEvidence": "institution country codes [US, US, US, US, US, US] → US",
-      "citations": 12,
+      "citations": 13,
       "abstract": "Neutral atom arrays have seen tremendous progress in quantum simulation, quantum metrology, and fault-tolerant quantum computing. However, hardware constraints such as atom loss and heating remain significant challenges. In this work, we…",
       "authors": [
         "Richard Bing-Shiun Tsai",
@@ -178466,7 +178466,7 @@
       "date": "2021-08-04",
       "url": "https://doi.org/10.1103/physrevlett.127.060503",
       "countryEvidence": "institution country codes [US] → US",
-      "citations": 341,
+      "citations": 342,
       "ingestedAt": "2026-11-10T21:13:34.782Z",
       "orgId": "university of washington",
       "relevanceScore": 0.6
@@ -187062,7 +187062,7 @@
       "date": "2022-04-20",
       "url": "https://doi.org/10.1038/s41586-022-04592-6",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, AT, AT, AT, US, US, US] → US",
-      "citations": 1288,
+      "citations": 1290,
       "collaboratingCountries": [
         "AT",
         "US"
@@ -187205,7 +187205,7 @@
       "date": "2022-10-12",
       "url": "https://doi.org/10.1103/prxquantum.3.040305",
       "countryEvidence": "institution country codes [US, US, US, US] → US",
-      "citations": 323,
+      "citations": 324,
       "ingestedAt": "2026-11-16T21:34:23.356Z",
       "orgId": "university of california berkeley",
       "relevanceScore": 0.6
@@ -199759,7 +199759,7 @@
         "Yangfan Zhai",
         "Yixin Huang",
         "Shaoming Fei",
-        "ZunLue Zhu"
+        "Zunlue Zhu"
       ],
       "venue": "Optics Letters",
       "ingestedAt": "2026-11-24T19:56:25.214Z",
@@ -208814,7 +208814,7 @@
       "date": "2026-12-23",
       "url": "https://doi.org/10.1103/l8sv-4fgs",
       "countryEvidence": "institution country codes [AU, AU, AU, AU, AU, AU, AU] → AU",
-      "citations": 4,
+      "citations": 5,
       "abstract": "Scalable realisation of quantum computing is reliant on the development of fault tolerant devices. Analysis of quantum error correction protocols typically considers incoherent noise models or noise-free syndrome measurements. While this…",
       "authors": [
         "Ben Harper",
@@ -210605,7 +210605,7 @@
       "date": "2026-12-01",
       "url": "https://doi.org/10.1103/phvx-62rn",
       "countryEvidence": "no institution country on record",
-      "citations": 11,
+      "citations": 12,
       "abstract": "Proposed experiments for gravitationally induced entanglement (GIE) typically require electromagnetic shielding to suppress direct non-gravitational interactions between the particles. Here, we show that the shield itself introduces two…",
       "authors": [
         "Jan Bulling",
@@ -214250,7 +214250,7 @@
       "date": "2026-12-01",
       "url": "https://doi.org/10.70961/qpbn3691",
       "countryEvidence": "institution country codes [MG, MG, MG] → MG",
-      "citations": 0,
+      "citations": 1,
       "abstract": "La téléportation quantique à longue distance est limitée par la décohérence des mémoires qui conservent l’intrication pendant l’attente des signaux classiques. Cet article évalue, dans le formalisme de la fonction de filtrage, l’effet d’un…",
       "authors": [
         "Andry Nandrianina Franck RAMANAHARIVONY",
@@ -215782,7 +215782,7 @@
         "Hugo Costa",
         "Gil Fernandes",
         "Alimi Isiaka Ajewale",
-        "Fernando Guiomar",
+        "Fernando P. Guiomar",
         "Armando Pinto",
         "Nelson Muga"
       ],
@@ -217299,7 +217299,7 @@
       "date": "2026-12-04",
       "url": "https://doi.org/10.3390/math14234483",
       "countryEvidence": "institution country codes [US, US, US, US, US] → US",
-      "citations": 14,
+      "citations": 15,
       "abstract": "Variational quantum circuits (VQCs) are a central building block of near-term quantum machine learning, yet designing expressive and trainable architectures remains an open challenge, as the design space grows combinatorially with qubits,…",
       "authors": [
         "Marco Knipfer",
@@ -217575,8 +217575,8 @@
         "De-Mao Wang",
         "Runqing Zhang",
         "Xiao-Yu Cao",
-        "Hua-Lei Yin",
-        "Zeng-Bing Chen"
+        "Hua‐Lei Yin",
+        "Zeng‐Bing Chen"
       ],
       "venue": "Physical Review A",
       "ingestedAt": "2026-12-05T15:03:33.853Z",
@@ -229151,7 +229151,7 @@
       "date": "2025-10-15",
       "url": "https://doi.org/10.1038/s41586-025-09583-x",
       "countryEvidence": "institution country codes [US, US, DK, US, US, US, HU] → US",
-      "citations": 383,
+      "citations": 384,
       "collaboratingCountries": [
         "DK",
         "HU",
@@ -239545,7 +239545,7 @@
         "Ke-Xiong Yan",
         "Jun-Hao Lin",
         "Jie Song",
-        "Ye-Hong Chen",
+        "Ye‐Hong Chen",
         "Yan Xia"
       ],
       "venue": "Optics Express",
@@ -246003,7 +246003,7 @@
         "Pan Yue",
         "Ben Wang",
         "Huigen Liu",
-        "Jilin Zhou"
+        "Ji‐Lin Zhou"
       ],
       "venue": "Optica",
       "ingestedAt": "2026-12-22T09:50:58.259Z",
@@ -246353,9 +246353,9 @@
       "country": "CN",
       "provenance": "live",
       "source": "paper",
-      "title": "Quantum x-entropy: a fine-grained entropy for entanglement quantification",
+      "title": "Quantum X-entropy: a fine-grained entropy for entanglement quantification",
       "org": "Chongqing University",
-      "date": "2026-12-01",
+      "date": "2026-12-21",
       "url": "https://doi.org/10.1016/j.ins.2026.124605",
       "countryEvidence": "institution country codes [CN, CN, CN, JP, CA, TR, PL, PL] → CN",
       "citations": 0,
@@ -251430,7 +251430,7 @@
         "Emanuele Polino",
         "Marwan Haddara",
         "Lynden K. Shalm",
-        "Varun B. Verma"
+        "Varun Boehm Verma"
       ],
       "venue": "Newton",
       "collaboratingCountries": [
@@ -252019,7 +252019,7 @@
       "date": "2026-12-24",
       "url": "https://doi.org/10.1103/c4w6-xq9x",
       "countryEvidence": "institution country codes [PL, IE, PL, PL] → PL",
-      "citations": 3,
+      "citations": 4,
       "abstract": "Discrete structures in product Hilbert spaces are investigated. For monopartite systems of size d one relies on the Weyl–Heisenberg group W H ( d ) , while in the case of composite Hilbert spaces with the local dimensions d i we identify…",
       "authors": [
         "Bogdan Damski",
@@ -252767,7 +252767,7 @@
       "source": "paper",
       "title": "Decoherence function as a probe of non-Markovianity and environmental redundancy in an Ising spin bath",
       "org": "University of Massachusetts Boston",
-      "date": "2026-12-01",
+      "date": "2026-12-23",
       "url": "https://doi.org/10.1016/j.physleta.2026.132484",
       "countryEvidence": "institution country codes [US, BR, BR] → BR",
       "citations": 0,
@@ -253222,14 +253222,14 @@
     {
       "id": "oa-W7254531746",
       "stage": "innovation",
-      "country": null,
+      "country": "IN",
       "provenance": "live",
       "source": "paper",
       "title": "A Comparative Study of Quantum Gates: Mathematical Foundations, Bloch-Sphere Representation, and Qiskit-Based Experimental Analysis",
-      "org": "",
+      "org": "Vishnu Institute of Technology",
       "date": "2026-12-01",
       "url": "https://doi.org/10.55041/ijsrem70458",
-      "countryEvidence": "no institution country on record",
+      "countryEvidence": "institution country codes [IN, IN, IN] → IN",
       "citations": 0,
       "abstract": "Quantum gates are the fundamental operational units of quantum circuits and play a central role in quantum algorithms, quantum communication, quantum cryptography, and quantum machine learning. Unlike classical logic gates, quantum gates…",
       "authors": [
@@ -253240,19 +253240,20 @@
       ],
       "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
       "ingestedAt": "2026-12-26T09:23:45.461Z",
+      "orgId": "vishnu institute of technology",
       "relevanceScore": 0.6
     },
     {
       "id": "oa-W7254589974",
       "stage": "innovation",
-      "country": null,
+      "country": "CN",
       "provenance": "live",
       "source": "paper",
       "title": "Quench assisted controllable quantum entanglements in a bosonic junction",
-      "org": "",
+      "org": "Northwest Normal University",
       "date": "2026-12-01",
       "url": "https://doi.org/10.1016/j.physleta.2026.132497",
-      "countryEvidence": "no institution country on record",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
       "authors": [
         "Hong-Ping Xu",
@@ -253264,6 +253265,7 @@
       ],
       "venue": "Physics Letters A",
       "ingestedAt": "2026-12-26T09:23:45.461Z",
+      "orgId": "northwest normal university",
       "relevanceScore": 0.6
     },
     {
@@ -253581,6 +253583,515 @@
       "abstract": "Unlike the conventional quantum geometric tensor, this work demonstrates that its symplectic counterpart isn’t always positively defined, invalidating established methods when dealing with paired bosons. A new decomposition yields a…",
       "ingestedAt": "2026-12-27T03:43:11.935Z",
       "relevanceScore": 0.75
+    },
+    {
+      "id": "oa-W4415275302",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Agency cannot be a purely quantum phenomenon",
+      "org": "Chapman University",
+      "date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.shpsa.2026.102277",
+      "countryEvidence": "institution country codes [US, US, US] → US",
+      "citations": 13,
+      "abstract": "What are the physical requirements for agency? We investigate whether a purely quantum system (one evolving unitarily in a coherent regime without decoherence or collapse) can satisfy three minimal conditions for agency: an agent must be…",
+      "authors": [
+        "Emily Adlam",
+        "Kelvin J. McQueen",
+        "Mordecai Waegell"
+      ],
+      "venue": "Studies in History and Philosophy of Science Part A",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "orgId": "chapman university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4416855541",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "Spin-orbit-enabled near-arbitrary two-qubit gates on moving spin",
+      "org": "",
+      "date": "2026-12-26",
+      "url": "https://doi.org/10.1103/vjtr-njxx",
+      "countryEvidence": "no institution country on record",
+      "citations": 7,
+      "abstract": "Shuttling spin qubits in the presence of spin-orbit interaction (SOI) is often treated as a coherence challenge. Here we show theoretically that the same ingredients can be used as a control resource for two-qubit (2Q) gates performed…",
+      "authors": [
+        "David Fernández-Fernández",
+        "Yuta Matsumoto",
+        "Lieven M. K. Vandersypen",
+        "G. Platero",
+        "Stefano Bosco"
+      ],
+      "venue": "Physical Review Research",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7151806463",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "A superconducting quantum controller at millikelvin temperatures achieving 99.9% average single-qubit Clifford fidelity",
+      "org": "Chinese Academy of Sciences",
+      "date": "2026-12-26",
+      "url": "https://doi.org/10.1093/nsr/nwag794",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, JP, JP, CN, CN, CN] → CN",
+      "citations": 3,
+      "abstract": "The development of large-scale superconducting quantum computing requires efficient in-situ control methods that allow high-fidelity operations at millikelvin temperatures. Superconducting circuits based on Josephson junctions offer a…",
+      "authors": [
+        "Kuang Liu",
+        "Zhiyuan Wang",
+        "Xiaoliang He",
+        "Siqi Li",
+        "Hao Wu",
+        "Xiangyu Ren"
+      ],
+      "venue": "National Science Review",
+      "collaboratingCountries": [
+        "CN",
+        "JP"
+      ],
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "orgId": "chinese academy of sciences",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7254778095",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "Large-scale photonic quantum computing: Technological evolution and future prospects of the Jiuzhang series",
+      "org": "",
+      "date": "2026-12-26",
+      "url": "https://doi.org/10.7498/aps.76.20261341",
+      "countryEvidence": "no institution country on record",
+      "citations": 0,
+      "abstract": "实现可扩展量子计算系统是当前量子信息领域的重要挑战。近年来，超导、离子阱、中性原子以及光量子等多种技术路线围绕量子资源规模化制备和容错量子计算展开探索。其中，光量子计算利用光子的低退相干特性以及空间、时间等多自由度编码优势，为构建大规模量子信息处理系统提供了一条不同于传统量子比特扩展的发展路径。基于高斯玻色采样（Gaussian boson…",
+      "authors": [
+        "刘华亮",
+        "粟昊",
+        "Yuhao Deng",
+        "龚思秋",
+        "顾义超",
+        "唐浩洋"
+      ],
+      "venue": "Acta Physica Sinica",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7254784656",
+      "stage": "innovation",
+      "country": "IN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Quantum-Inspired Deep Learning Optimization for Secure and Resource-Efficient Network Engineering",
+      "org": "SRM Institute of Science and Technology",
+      "date": "2026-12-26",
+      "url": "https://doi.org/10.70470/khwarizmia/2026/012",
+      "countryEvidence": "institution country codes [IN, JO] → IN",
+      "citations": 0,
+      "abstract": "This study presents a QDL framework, a hybrid quantum-classical detection framework in which a lightweight supervised compressor maps a 23-dimensional flow record to six rotation angles, a six-qubit data re-uploading circuit with a…",
+      "authors": [
+        "Chindiyababy Uthayakumar",
+        "Mohammad Mansour Al-Khasawneh"
+      ],
+      "venue": "Khwarizmia",
+      "collaboratingCountries": [
+        "IN",
+        "JO"
+      ],
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "orgId": "srm institute of science and technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7160865259",
+      "stage": "innovation",
+      "country": "BR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Effective Generalized Measurement Channels as a Resource for Quantum Thermal Machines in a Double Quantum Dot",
+      "org": "Universidade Federal de Lavras",
+      "date": "2026-12-25",
+      "url": "https://doi.org/10.1002/andp.70352",
+      "countryEvidence": "institution country codes [BR, BR, BR] → BR",
+      "citations": 0,
+      "abstract": "We investigated quantum thermal machines powered by sequential effective non‐unital quantum channels associated with generalized nonselective measurements, using a double quantum dot with coherent interdot tunneling as the working…",
+      "authors": [
+        "Bruno Calgaro de Carvalho",
+        "Jonas Santos",
+        "Moisés Rojas"
+      ],
+      "venue": "Annalen der Physik",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "orgId": "universidade federal de lavras",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7171493713",
+      "stage": "innovation",
+      "country": "KR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "A Design Space for Quantum Circuit Visualizations",
+      "org": "Korea Advanced Institute of Science and Technology",
+      "date": "2026-12-25",
+      "url": "https://doi.org/10.1109/tvcg.2026.3767796",
+      "countryEvidence": "institution country codes [KR, US] → KR",
+      "citations": 0,
+      "abstract": "Quantum circuit visualizations play an essential role in supporting sense-making and communication of quantum programs. While several tools exist for rendering quantum circuits, they vary widely in encoding options due to idiosyncrasies…",
+      "authors": [
+        "Hyeok Kim",
+        "Leilani Battle"
+      ],
+      "venue": "IEEE Transactions on Visualization and Computer Graphics",
+      "collaboratingCountries": [
+        "KR",
+        "US"
+      ],
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "orgId": "korea advanced institute of science and technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7254657899",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "paper",
+      "title": "Anti‐Bunched Field",
+      "org": "",
+      "date": "2026-12-25",
+      "url": "https://doi.org/10.1002/nap2.70432",
+      "countryEvidence": "no institution country on record",
+      "citations": 0,
+      "abstract": "The cover image shows the direct transformation of laser light into a continuous-wave anti-bunched optical field in a thin-film periodically poled lithium niobate waveguide. Destructive interference between two-photon probability…",
+      "venue": "Nanophotonics",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7254807237",
+      "stage": "innovation",
+      "country": "IN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "RIS Assisted Context‐Aware Quantum Safe Authentication and Key Management for IoT in 6G Non‐Terrestrial Networks",
+      "org": "MVSR Engineering College",
+      "date": "2026-12-25",
+      "url": "https://doi.org/10.1002/sat.70101",
+      "countryEvidence": "institution country codes [IN] → IN",
+      "citations": 0,
+      "abstract": "The integration of Internet of Things (IoT) devices with 6G non‐terrestrial networks (NTN) like satellite networks, UAV networks, and high‐altitude networks has also created challenges for secure authentication. In addition, the high…",
+      "authors": [
+        "N. Sumalatha",
+        "M. Sheshi Rekha",
+        "J. Lavanya"
+      ],
+      "venue": "International Journal of Satellite Communications and Networking",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "orgId": "mvsr engineering college",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7254826738",
+      "stage": "innovation",
+      "country": "UA",
+      "provenance": "live",
+      "source": "paper",
+      "title": "ПІДГОТОВКА ІТ-ІНФРАСТРУКТУРИ ДО КВАНТОВОЇ ЕПОХИ: ВПРОВАДЖЕННЯ ПОСТКВАНТОВОЇ КРИПТОГРАФІЇ У ПРОТОКОЛІ SSH",
+      "org": "Lviv Polytechnic National University",
+      "date": "2026-12-24",
+      "url": "https://openalex.org/W7254826738",
+      "countryEvidence": "institution country codes [UA, UA] → UA",
+      "citations": 0,
+      "abstract": "The rapid development of quantum computing threatens the asymmetric cryptographic mechanisms on which the security of modern IT infrastructure relies. Shor's algorithm enables efficient solution of the integer factorization and discrete…",
+      "authors": [
+        "Павло Воробець",
+        "Andrii Horpeniuk"
+      ],
+      "venue": "Cybersecurity: Education, Science, Technique",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "orgId": "lviv polytechnic national university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7254796753",
+      "stage": "innovation",
+      "country": "MG",
+      "provenance": "live",
+      "source": "paper",
+      "title": "End-to-End Modelling of NV-13C Quantum-Repeater Chains: Range, Secret-Key Rate and Control Tolerance",
+      "org": "University of Antananarivo",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.11648/j.net.20261302.13",
+      "countryEvidence": "institution country codes [MG, MG, MG] → MG",
+      "citations": 0,
+      "abstract": "Quantum key distribution networks over long distances rely on chains of quantum repeaters, whose range and rate are limited by the dephasing of the spin memories of the nodes while classical signals travel along the chain. Existing studies…",
+      "authors": [
+        "Franck RAMANAHARIVONY",
+        "Ramafiarisona Hajasoa Malalatiana",
+        "Rasoamanana Radoniaina Andriantsiresy"
+      ],
+      "venue": "Advances in Networks",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "orgId": "university of antananarivo",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W7254789668",
+      "stage": "innovation",
+      "country": "RU",
+      "provenance": "live",
+      "source": "paper",
+      "title": "A Formal and Reproducible Reduction Framework for ML-KEM Decapsulation in the Quantum Random-Oracle Model",
+      "org": "ITMO University",
+      "date": "2026-12-21",
+      "url": "https://doi.org/10.55648/1998-6920-2026-20-4-61-78",
+      "countryEvidence": "institution country codes [RU, RU, RU] → RU",
+      "citations": 0,
+      "abstract": "The Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM), standardized in FIPS 203, is the primary post-quantum key-encapsulation mechanism in current deployment practice. Beyond implementation-level specification to obtain…",
+      "authors": [
+        "Abdul Qayyum",
+        "Muhammad Qasim",
+        "Sergey Valentinovich Bezzateev"
+      ],
+      "venue": "The Herald of the Siberian State University of Telecommunications and Information Science",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "orgId": "itmo university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "rss-ough-2030-for-industrial-quantum-adoption-and-packaging-infrastructure",
+      "stage": "adoption",
+      "country": null,
+      "provenance": "auto",
+      "source": "deployment",
+      "title": "Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and Packaging Infrastructure",
+      "org": "",
+      "date": "2026-12-27",
+      "url": "https://quantumcomputingreport.com/seoul-allocates-krw-63-1-billion-47-1m-through-2030-for-industrial-quantum-adoption-and-packaging-infrastructure/",
+      "publisher": "Quantum Computing Report",
+      "countryEvidence": "no location match (auto-classified from Quantum Computing Report RSS, unverified)",
+      "abstract": "Seoul has announced a KRW 63.1 billion (~$47.1 million) quantum industry promotion plan through 2030 to drive industrial adoption, infrastructure development, and workforce training. Designated as a national quantum computing cluster, the…",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-it-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027",
+      "stage": "scaling",
+      "country": "IN",
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting Processor in Amaravati, Target 65 Qubits in Mid-2027",
+      "org": "",
+      "date": "2026-12-27",
+      "url": "https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027/",
+      "publisher": "Quantum Computing Report",
+      "countryEvidence": "matched \"India\" (auto-classified from Quantum Computing Report RSS, unverified)",
+      "abstract": "Srsti Quantum and SRMIST unveiled India's domestically developed 10-qubit superconducting transmon processor in Amaravati, targeting 65 qubits by mid-2027 and 100 qubits by the end of 2027. The Quantum Leap Day event also featured…",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-s-quantumzeitgeist-com-ciencia-materiales-quantum-gates-realized-qubit",
+      "stage": "scaling",
+      "country": "NL",
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Quantum gates can be realized during qubit transport",
+      "org": "",
+      "date": "2026-12-27",
+      "url": "https://quantumzeitgeist.com/ciencia-materiales-quantum-gates-realized-qubit/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "matched \"Delft\" (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Arbitrary high-fidelity two-qubit gates can be realized during qubit transport, leveraging spin-orbit interaction in a double quantum dot. The work comes from researchers at Delft University of Technology and CSIC.",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-https-quantumzeitgeist-com-timeleap-decoder-for-atom-loss-in-qubits",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "New algorithm could speed real-time decoding of atom loss in qubits",
+      "org": "",
+      "date": "2026-12-27",
+      "url": "https://quantumzeitgeist.com/timeleap-decoder-for-atom-loss-in-qubits/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Quantum error correction must swiftly address errors introduced by atom loss in neutral-atom qubits, but identifying when these losses occur is challenging. This work presents a decoder that cuts failures by 68% on complex circuits…",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-https-quantumzeitgeist-com-cz-gates-timing-errors-virtual-z-rotations",
+      "stage": "scaling",
+      "country": "US",
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "A qubit ‘remembers’ the last gate, LKS Next Quantum Group’s finding",
+      "org": "",
+      "date": "2026-12-27",
+      "url": "https://quantumzeitgeist.com/cz-gates-timing-errors-virtual-z-rotations/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "matched \"IBM\" (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "The coherent error made by CZ gates on an IBM Heron processor isn’t fixed, its behaviour changes depending on preceding or following operations, altering both qubit rotations and conditional phases. This challenges standard quantum gate…",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-st-com-quantum-circuits-variational-ansatz-materials-thermal-behaviour",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "New method trains quantum circuits to simulate materials’ thermal behaviour",
+      "org": "",
+      "date": "2026-12-27",
+      "url": "https://quantumzeitgeist.com/quantum-circuits-variational-ansatz-materials-thermal-behaviour/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Detecting subtle signs of order within complex materials requires computational power often beyond reach. A new approach uses an IQP+1q circuit trained classically, up to 96 qubits, to prepare approximate Gibbs states on Quantinuum’s…",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-zeitgeist-com-fault-tolerant-quantum-computing-roadmap-hardware-limits",
+      "stage": "scaling",
+      "country": "CN",
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Fault tolerance road map separates quantum needs from hardware limits now",
+      "org": "",
+      "date": "2026-12-27",
+      "url": "https://quantumzeitgeist.com/fault-tolerant-quantum-computing-roadmap-hardware-limits/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "matched \"Peking Univ\" (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Despite recent progress suppressing errors, two fundamental questions about building practical quantum computers remain open. This work proposes an architecture separating essential components from those limited by current technology,…",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-https-quantumzeitgeist-com-zhejiang-normal-three-qubit-gates-native",
+      "stage": "scaling",
+      "country": "CN",
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Native three-qubit gates may compress quantum error-correction circuits",
+      "org": "",
+      "date": "2026-12-25",
+      "url": "https://quantumzeitgeist.com/zhejiang-normal-three-qubit-gates-native/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "matched \"Zhejiang\" (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Native circuits using a Rydberg CZZ, a type of multiqubit gate, can boost fault thresholds by 35-44% for quantum error correction, research shows. The work comes from researchers at Zhejiang Normal University and Zhejiang Institute of…",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-tps-quantumzeitgeist-com-norwegian-science-singlet-triplet-qubits-gain",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Singlet-triplet qubits gain long-range links with new design",
+      "org": "",
+      "date": "2026-12-25",
+      "url": "https://quantumzeitgeist.com/norwegian-science-singlet-triplet-qubits-gain/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "A novel Andreev singlet-triplet (AST) qubit design uses two quantum dots and superconducting leads, enabling long-range connectivity. The work comes from researchers at Norwegian University of Science and Technology and Lund University.",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-s-quantumzeitgeist-com-connecticut-trapped-charge-single-affect-qubits",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "A single trapped charge can affect qubits up to 1 micrometer away",
+      "org": "",
+      "date": "2026-12-25",
+      "url": "https://quantumzeitgeist.com/connecticut-trapped-charge-single-affect-qubits/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Ionizing radiation creates electron–hole pairs in the substrate of semiconductor quantum processors, and trapped charge near the qubits shifts their operating points. A single trapped charge shifts the qubit frequency appreciably from as…",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-antumzeitgeist-com-shaanxi-university-simulations-robust-quantum-gates",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Shaanxi University simulations predict robust quantum gates",
+      "org": "",
+      "date": "2026-12-25",
+      "url": "https://quantumzeitgeist.com/shaanxi-university-simulations-robust-quantum-gates/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "This paper proposes a scheme for constructing three-qubit quantum gates based on the Rydberg antiblockade effect, introducing an intermediate-energy level to counteract the Stark shift. Numerical simulations predict that the fidelities of…",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-https-quantumzeitgeist-com-casco-compiler-moves-quantum-gates-cut",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Compiler moves quantum gates to cut neutral-atom computer costs",
+      "org": "",
+      "date": "2026-12-25",
+      "url": "https://quantumzeitgeist.com/casco-compiler-moves-quantum-gates-cut/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "CASCO, a new compiler for neutral-atom quantum computers, treats two-qubit gates as movable events, reducing two-qubit depth by 11.0%.",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-https-quantumzeitgeist-com-epfl-ten-photons-boost-cat-qubit",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Ten photons boost cat qubit stability, researchers calculate",
+      "org": "",
+      "date": "2026-12-25",
+      "url": "https://quantumzeitgeist.com/epfl-ten-photons-boost-cat-qubit/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Researchers found that utilizing ten photons can dramatically improve cat qubit stability, exceeding two hours with a quality factor of 5x10^6. The work comes from researchers at the Institute of Physics and Center for Quantum Science and…",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "gnews-TVXI1NmxadS04YXpISjlqb04yX05uRl9sR2xrNEVNbURLWHVVNVlqXzN0SDVoOC00-oc-5",
+      "stage": "investment",
+      "country": null,
+      "provenance": "auto",
+      "source": "news",
+      "title": "Quantinuum Announces Strategic Investment in Monarch Quantum to Strengthen U.S. Supply Chain for Utility-Scale Quantum Computing",
+      "org": "",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONDAxZUdGMzZtaFRhQjBrRS1kSXVQTjBrYlU5MGw2VEs4NUl2aTdXRWF1RTZfLTNyUkNfVG10M3BrUWRMaWFpX1czOHdEVzltTmU4RF9zd3lteGF6UWVDeVRTNi1MUmlWRE9TRjllQ1U0QXFpUmdrTHBHMHVXVkhucnFjTmdkQzN6RU1VaVVHdXZ0RFdNTzd6cnZlZEp1bHZFSV9CTm9IQmR4bTV3QnhjU0xid19VZFZWUHRmQ3pfWU9LZkRjRmhuRlZzRHNQRkFyb1c2MGk2dDFiT3dVQ2pTVXI1NmxadS04YXpISjlqb04yX05uRl9sR2xrNEVNbURLWHVVNVlqXzN0SDVoOC00?oc=5",
+      "publisher": "PR Newswire",
+      "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
+      "abstract": "Quantinuum Announces Strategic Investment in Monarch Quantum to Strengthen U.S. Supply Chain for Utility-Scale Quantum Computing PR Newswire",
+      "ingestedAt": "2026-12-27T12:31:56.727Z",
+      "relevanceScore": 0.7
     }
   ],
   "trend": [
@@ -266876,35 +267387,36 @@
     {
       "date": "2026-12-27",
       "counts": {
-        "IN": 33,
+        "IN": 35,
         "CA": 12,
         "GB": 10,
-        "US": 63,
+        "US": 64,
         "FR": 16,
         "TW": 5,
         "PK": 4,
-        "CN": 89,
+        "CN": 87,
         "JO": 1,
         "ID": 2,
-        "SA": 9,
-        "JP": 16,
+        "SA": 8,
+        "BR": 9,
+        "KR": 17,
+        "JP": 15,
         "PL": 4,
         "AU": 9,
-        "BR": 7,
         "MX": 5,
         "NL": 5,
         "GR": 3,
         "EG": 1,
-        "TR": 7,
+        "TR": 6,
+        "UA": 5,
         "HU": 3,
         "IT": 14,
-        "DE": 30,
+        "DE": 29,
         "SG": 2,
         "IR": 6,
         "LU": 1,
         "ES": 6,
-        "IL": 5,
-        "KR": 16,
+        "IL": 4,
         "SE": 3,
         "GH": 1,
         "VN": 2,
@@ -266924,24 +267436,24 @@
         "BD": 1,
         "SI": 1,
         "RO": 1,
+        "MG": 1,
         "MA": 3,
-        "UA": 4,
         "FI": 3,
         "CZ": 1,
         "BE": 1,
-        "ZA": 3,
+        "ZA": 2,
         "AT": 1,
         "OM": 1,
         "PE": 1
       },
       "stageCounts": {
-        "innovation": 1089,
-        "scaling": 399,
-        "adoption": 145,
-        "investment": 103
+        "innovation": 1103,
+        "scaling": 411,
+        "adoption": 146,
+        "investment": 104
       },
       "fundingUsd": 7847157,
-      "totalEntries": 13642,
+      "totalEntries": 13668,
       "windowCap": 600
     }
   ],
@@ -266978,7 +267490,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-12-27T03:43:11.935Z",
+      "lastSuccessfulPull": "2026-12-27T12:31:56.727Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -267178,7 +267690,7 @@
     },
     {
       "sourceName": "EPO Patents",
-      "lastSuccessfulPull": "2026-12-27T03:43:11.935Z",
+      "lastSuccessfulPull": "2026-12-27T12:31:56.727Z",
       "pollCadence": "every 3 hours (the same GitHub Actions run as every other automated source)",
       "structuralLag": "~18 months typical (patent office filing-to-publication lag)",
       "coverageGaps": "needs EPO_KEY/EPO_SECRET — skipped entirely (soft-fail) if unset",
@@ -267193,7 +267705,7 @@
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-12-27T03:43:11.935Z",
+      "lastSuccessfulPull": "2026-12-27T12:31:56.727Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -267202,7 +267714,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-12-27T03:43:11.935Z",
+      "lastSuccessfulPull": "2026-12-27T12:31:56.727Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -267593,7 +268105,7 @@
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-12-27T03:43:11.935Z",
+      "lastSuccessfulPull": "2026-12-27T12:31:56.727Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -267602,7 +268114,7 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-12-27T03:43:11.935Z",
+      "lastSuccessfulPull": "2026-12-27T12:31:56.727Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
@@ -267621,7 +268133,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-12-27T03:43:11.935Z",
+      "lastSuccessfulPull": "2026-12-27T12:31:56.727Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -267630,7 +268142,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-12-27T03:43:11.935Z",
+      "lastSuccessfulPull": "2026-12-27T12:31:56.727Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -267639,7 +268151,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-12-27T03:43:11.935Z",
+      "lastSuccessfulPull": "2026-12-27T12:31:56.727Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -267648,7 +268160,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-12-27T03:43:11.935Z",
+      "lastSuccessfulPull": "2026-12-27T12:31:56.727Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -267657,7 +268169,7 @@
     },
     {
       "sourceName": "PitchBook via WRDS (VC + PE funding)",
-      "lastSuccessfulPull": "2026-12-27T03:43:11.935Z",
+      "lastSuccessfulPull": "2026-12-27T12:31:56.727Z",
       "pollCadence": "manual — re-run `npm run import-pitchbook -- <vertical-id>` locally against WRDS whenever fresh data is wanted; deliberately never automated (see scripts/import-pitchbook.ts's header comment on why this stays a personal-credential, manual pull, not a CI-scheduled one)",
       "structuralLag": "however current the last manual import was — WRDS itself 'does not maintain historical snapshots,' so a real deal that ages out of PitchBook's current-state view isn't detected, just never updated further",
       "coverageGaps": "entity-consolidated by the same heuristic as CapIQ (entityResolution.ts) — a company may appear as a separate row from its CapIQ counterpart rather than one merged entity; quantum coverage is a keyword search against company text (no dedicated PitchBook tag exists), a weaker precision tier than AI's real vertical-tag match",
@@ -267666,7 +268178,7 @@
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-12-27T03:43:11.935Z",
+      "lastSuccessfulPull": "2026-12-27T12:31:56.727Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -267679,182 +268191,182 @@
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
       "marketCapUsd": 14358596413.92,
-      "asOf": "2026-12-27T03:34:59.373Z",
+      "asOf": "2026-12-27T12:24:11.394Z",
       "url": "https://www.ionq.com"
     },
     {
       "symbol": "RGTI",
       "name": "Rigetti Computing, Inc. Common Stock",
       "marketCapUsd": 3695200934.04,
-      "asOf": "2026-12-27T03:35:14.461Z",
+      "asOf": "2026-12-27T12:24:26.599Z",
       "url": "https://www.rigetti.com"
     },
     {
       "symbol": "QBTS",
       "name": "D-Wave Quantum Inc. Common Stock",
       "marketCapUsd": 3488978275.74,
-      "asOf": "2026-12-27T03:35:29.544Z",
+      "asOf": "2026-12-27T12:24:41.793Z",
       "url": "https://www.dwavequantum.com"
     },
     {
       "symbol": "QUBT",
       "name": "Quantum Computing Inc. Common",
       "marketCapUsd": 1257201939.32,
-      "asOf": "2026-12-27T03:35:44.651Z",
+      "asOf": "2026-12-27T12:24:57.050Z",
       "url": "https://www.quantumcomputinginc.com"
     },
     {
       "symbol": "ARQQ",
       "name": "Arqit Quantum Inc. Ordinary Shares",
       "marketCapUsd": 335344459.96999997,
-      "asOf": "2026-12-27T03:35:59.722Z",
+      "asOf": "2026-12-27T12:25:12.269Z",
       "url": "https://www.arqit.uk"
     },
     {
       "symbol": "LAES",
       "name": "SEALSQ Corp Ordinary Shares",
       "marketCapUsd": 533503053.76,
-      "asOf": "2026-12-27T03:36:14.771Z",
+      "asOf": "2026-12-27T12:25:27.481Z",
       "url": "https://www.sealsq.com"
     },
     {
       "symbol": "IBM",
       "name": "International Business Machines Corporation",
       "marketCapUsd": 268915222646.64996,
-      "asOf": "2026-12-27T03:36:29.821Z",
+      "asOf": "2026-12-27T12:25:42.689Z",
       "url": "https://www.ibm.com"
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc. Class A Common Stock",
       "marketCapUsd": 3601035540000.0005,
-      "asOf": "2026-12-27T03:36:44.873Z",
+      "asOf": "2026-12-27T12:25:57.882Z",
       "url": "https://www.abc.xyz"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
       "marketCapUsd": 3465285163799.76,
-      "asOf": "2026-12-27T03:36:59.946Z",
+      "asOf": "2026-12-27T12:26:13.086Z",
       "url": "https://www.microsoft.com"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.Com Inc",
       "marketCapUsd": 2965070654888.26,
-      "asOf": "2026-12-27T03:37:15.002Z",
+      "asOf": "2026-12-27T12:26:28.298Z",
       "url": "https://www.amazon.com"
     },
     {
       "symbol": "HON",
       "name": "Honeywell International, Inc.",
       "marketCapUsd": 74414225300.64,
-      "asOf": "2026-12-27T03:37:30.062Z",
+      "asOf": "2026-12-27T12:26:43.509Z",
       "url": "https://www.honeywell.com"
     },
     {
       "symbol": "INTC",
       "name": "Intel Corp",
       "marketCapUsd": 303327050000,
-      "asOf": "2026-12-27T03:37:45.118Z",
+      "asOf": "2026-12-27T12:26:58.718Z",
       "url": "https://www.intel.com"
     },
     {
       "symbol": "NVDA",
       "name": "Nvidia Corp",
       "marketCapUsd": 3403920000000.0005,
-      "asOf": "2026-12-27T03:38:00.174Z",
+      "asOf": "2026-12-27T12:27:13.935Z",
       "url": "https://www.nvidia.com"
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corp.",
       "marketCapUsd": 144329389025.6,
-      "asOf": "2026-12-27T03:38:15.230Z",
+      "asOf": "2026-12-27T12:27:29.183Z",
       "url": "https://www.lockheedmartin.com"
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman Corp.",
       "marketCapUsd": 82715628075.36,
-      "asOf": "2026-12-27T03:38:30.284Z",
+      "asOf": "2026-12-27T12:27:44.423Z",
       "url": "https://www.northropgrumman.com"
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
       "marketCapUsd": 285244743036.24,
-      "asOf": "2026-12-27T03:38:45.329Z",
+      "asOf": "2026-12-27T12:27:59.626Z",
       "url": "https://www.rtx.com"
     },
     {
       "symbol": "GD",
       "name": "General Dynamics Corporation",
       "marketCapUsd": 103041704715.88,
-      "asOf": "2026-12-27T03:39:00.419Z",
+      "asOf": "2026-12-27T12:28:14.838Z",
       "url": "https://www.gd.com"
     },
     {
       "symbol": "LHX",
       "name": "L3Harris Technologies, Inc.",
       "marketCapUsd": 51158651391.75,
-      "asOf": "2026-12-27T03:39:15.540Z",
+      "asOf": "2026-12-27T12:28:30.024Z",
       "url": "https://www.l3harris.com"
     },
     {
       "symbol": "LDOS",
       "name": "Leidos Holdings, Inc.",
       "marketCapUsd": 17034119542.109999,
-      "asOf": "2026-12-27T03:39:30.657Z",
+      "asOf": "2026-12-27T12:28:45.232Z",
       "url": "https://www.leidos.com"
     },
     {
       "symbol": "BAH",
       "name": "Booz Allen Hamilton Holding Corporation",
       "marketCapUsd": 12710644714.460001,
-      "asOf": "2026-12-27T03:39:45.748Z",
+      "asOf": "2026-12-27T12:29:00.442Z",
       "url": "https://www.boozallen.com"
     },
     {
       "symbol": "AMAT",
       "name": "Applied Materials Inc",
       "marketCapUsd": 236111111241.36,
-      "asOf": "2026-12-27T03:40:00.861Z",
+      "asOf": "2026-12-27T12:29:15.658Z",
       "url": "https://www.appliedmaterials.com"
     },
     {
       "symbol": "ASML",
       "name": "ASML Holding NV",
       "marketCapUsd": 518209570828.68,
-      "asOf": "2026-12-27T03:40:15.949Z",
+      "asOf": "2026-12-27T12:29:30.850Z",
       "url": "https://www.asml.com"
     },
     {
       "symbol": "HPE",
       "name": "Hewlett Packard Enterprise Company",
       "marketCapUsd": 67010720000,
-      "asOf": "2026-12-27T03:40:31.013Z",
+      "asOf": "2026-12-27T12:29:46.047Z",
       "url": "https://www.hpe.com"
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems, Inc. Common Stock (DE)",
       "marketCapUsd": 525252371554.31995,
-      "asOf": "2026-12-27T03:40:46.091Z",
+      "asOf": "2026-12-27T12:30:01.242Z",
       "url": "https://www.cisco.com"
     },
     {
       "symbol": "NOK",
       "name": "Nokia Corporation",
       "marketCapUsd": 46855986925.32,
-      "asOf": "2026-12-27T03:41:01.180Z",
+      "asOf": "2026-12-27T12:30:16.467Z",
       "url": "https://www.nokia.com"
     },
     {
       "symbol": "SKM",
       "name": "SK Telecom Co., Ltd.  American Depositary Shares (Each representing 5/9th of a Ordinary Share of SK Telecom Co., LTD.)",
       "marketCapUsd": 11931302443.199999,
-      "asOf": "2026-12-27T03:41:16.251Z",
+      "asOf": "2026-12-27T12:30:31.663Z",
       "url": "https://www.sktelecom.com"
     }
   ],
