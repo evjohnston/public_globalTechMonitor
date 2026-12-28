@@ -1,6 +1,6 @@
 {
   "technology": "quantum-computing",
-  "generatedAt": "2026-12-28T10:48:03.755Z",
+  "generatedAt": "2026-12-28T21:58:15.819Z",
   "entries": [
     {
       "id": "seed-ibm-roadmap-2025",
@@ -227560,8 +227560,8 @@
         "Makihara, Takuma",
         "Jiang, Wentao"
       ],
-      "classification": "G06N10/40, H01P3/00",
-      "abstract": "Improved quantum data links are provided by transducing information to lower frequencies, preferably on the order of kT/h, for transmission over a transmission line. We have found that the resulting decrease in attenuation more than…",
+      "classification": "G06N10/00, G06N10/40, H01P3/00",
+      "abstract": "[0000]    Improved quantum data links are provided by transducing information to lower frequencies, preferably on the order of kT/h, for transmission over a transmission line. We have found that the resulting decrease in attenuation more…",
       "ingestedAt": "2026-12-11T22:48:44.165Z",
       "orgId": "the board of trustees of the leland stanford junior university",
       "relevanceScore": 0.85
@@ -227583,7 +227583,7 @@
         "Pinto, João Victor da Fonseca",
         "Pinho, Rômulo Teixeira de Abreu"
       ],
-      "classification": "G06N10/20, G06N10/40, G06N10/70",
+      "classification": "G06N10/00, G06N10/20, G06N10/40, G06N10/60, G06N10/70",
       "abstract": "One example method includes appending repetitions of a decoder circuit on an original quantum circuit to create a total quantum circuit, and the decoder circuit comprises a quantum to classical decoder, running the total quantum circuit a…",
       "ingestedAt": "2026-12-11T22:48:44.165Z",
       "orgId": "dell products l p",
@@ -227604,7 +227604,7 @@
         "JONES, Matthew",
         "PATTI, Taylor Lee"
       ],
-      "classification": "G06N10/20",
+      "classification": "G06N10/00, G06N10/20, G06N10/40, G06N10/60, G06N10/80, G06N5/01",
       "abstract": "[0000]    In various examples, systems and methods for simulating quantum circuits using sparse state partitioning are provided. The quantum state of a quantum circuit may be partitioned into one or more state vector partition candidates…",
       "ingestedAt": "2026-12-11T22:48:44.165Z",
       "orgId": "nvidia",
@@ -227630,8 +227630,8 @@
         "HORVATH, Sebastian",
         "MA, Shuo"
       ],
-      "classification": "G06N10/40, G21K1/093, G21K1/16, G21K1/30",
-      "abstract": "Systems and methods for transferring a neutral atom qubit between optical traps without inducing decoherence from vector light shifts include aligning polarizations of first and second optical traps parallel to an applied bias magnetic…",
+      "classification": "G06N10/00, G06N10/20, G06N10/40, G06N10/60, G06N10/80, G21K1/093, G21K1/16, G21K1/30",
+      "abstract": "[0000]    Systems and methods for transferring a neutral atom qubit between optical traps without inducing decoherence from vector light shifts include aligning polarizations of first and second optical traps parallel to an applied bias…",
       "ingestedAt": "2026-12-11T22:48:44.165Z",
       "orgId": "the trustees of princeton university",
       "relevanceScore": 0.85
@@ -227652,7 +227652,7 @@
         "CHEN, KUAN-CHENG",
         "CHEN, CHENG-YU"
       ],
-      "classification": "A61B5/0042, A61B5/055, A61B5/4088, A61B5/4842, A61B5/7275, G01R33/5608, G01R33/56563, G06N10/60, G06N10/80, G06T7/0016, G06V10/26, G06V10/7715, G06V10/82, G06T2207/10088, G06T2207/20076, G06T2207/20081, G06T2207/20084, G06T2207/30016, G06V2201/031",
+      "classification": "A61B5/0042, A61B5/055, A61B5/4088, A61B5/4842, A61B5/7264, A61B5/7267, A61B5/7275, G01R33/4806, G01R33/5608, G01R33/56563, G06N10/60, G06N10/80, G06N20/00, G06N20/10, G06N3/045, G06N3/0464, G06N3/09, G06N5/01, G06T7/0012, G06T7/0016, G06V10/26, G06V10/7715, G06V10/82, G06T2207/10088, G06T2207/20076, G06T2207/20081, G06T2207/20084, G06T2207/30016, G06V2201/031",
       "abstract": "[0000]    A method for predicting a stage of a dementia using a hybrid classical-quantum pipeline is provided, which includes the following steps: obtaining brain magnetic resonance imaging (MRI) data of a patient; performing a feature…",
       "ingestedAt": "2026-12-11T22:48:44.165Z",
       "orgId": "taipei medical university",
@@ -227702,8 +227702,8 @@
         "PISTOIA, Marco",
         "GANESAN, Rajagopal"
       ],
-      "classification": "G06N10/60, G06N10/80",
-      "abstract": "A method may include: a quantum hardware-agnostic computer program receiving an input quantum circuit and target hardware parameters for a target quantum computer, retrieving a configuration file for the target quantum computer, converting…",
+      "classification": "G06N10/00, G06N10/20, G06N10/40, G06N10/60, G06N10/80, G06N20/00, G06N20/10, G06N3/04, G06N3/044, G06N3/045, G06N3/047, G06N3/0475, G06N3/063, G06N3/08, G06N3/084, G06N3/09, G06N3/0985, G06N5/01, G06N7/01",
+      "abstract": "[0000]    A method may include: a quantum hardware-agnostic computer program receiving an input quantum circuit and target hardware parameters for a target quantum computer, retrieving a configuration file for the target quantum computer,…",
       "ingestedAt": "2026-12-11T22:48:44.165Z",
       "orgId": "jpmorgan chase bank",
       "relevanceScore": 0.85
@@ -227722,8 +227722,8 @@
       "authors": [
         "Xin, Yufeng"
       ],
-      "classification": "G06N10/40",
-      "abstract": "[0000]    Quantum Data Centers (QDC) are needed to support large-scale quantum processing for variety of application. While large-scale quantum computers are constrained by technological and financial barriers, a modules approach that…",
+      "classification": "G06N10/40, G06N10/80",
+      "abstract": "Quantum Data Centers (QDC) are needed to support large-scale quantum processing for variety of application. While large-scale quantum computers are constrained by technological and financial barriers, a modules approach that clusters small…",
       "ingestedAt": "2026-12-11T22:48:44.165Z",
       "orgId": "the university of north carolina at chapel hill",
       "relevanceScore": 0.85
@@ -227745,8 +227745,8 @@
         "Paredes Quiñones, Miguel",
         "Pinho, Rômulo Teixeira de Abreu"
       ],
-      "classification": "G06N10/20",
-      "abstract": "[0000]    One example method includes receiving input including a quantum circuit, a fidelity constraint on an output of the quantum circuit, and a list of classical computing resources included in a resource pool, running a resource…",
+      "classification": "G06N10/00, G06N10/20, G06N10/60, G06N10/80, G06N5/01",
+      "abstract": "One example method includes receiving input including a quantum circuit, a fidelity constraint on an output of the quantum circuit, and a list of classical computing resources included in a resource pool, running a resource prediction…",
       "ingestedAt": "2026-12-11T22:48:44.165Z",
       "orgId": "dell products l p",
       "relevanceScore": 0.85
@@ -227768,8 +227768,8 @@
         "SVORE, Krysta Marie",
         "HASTINGS, Matthew Benjamin"
       ],
-      "classification": "G06N10/20, G06N10/40, G06N10/70",
-      "abstract": "[0000]    The invention relates to a method of performing quantum error correction according to a rotated, loop-only toric code, implementing a syndrome extraction circuit based on the rotated, loop-only toric code to execute a series of…",
+      "classification": "G06N10/00, G06N10/20, G06N10/40, G06N10/70",
+      "abstract": "The invention relates to a method of performing quantum error correction according to a rotated, loop-only toric code, implementing a syndrome extraction circuit based on the rotated, loop-only toric code to execute a series of extraction…",
       "ingestedAt": "2026-12-11T22:48:44.165Z",
       "orgId": "microsoft technology licensing",
       "relevanceScore": 0.85
@@ -227791,8 +227791,8 @@
         "KYAW, Thi Ha",
         "SAXENA, Gaurav"
       ],
-      "classification": "G06N10/20, G06N10/80",
-      "abstract": "[0000]    A method for processing physical parameters using a quantum computing device can include receiving physical parameters defining a physical layout of a plurality of quantum particles within an environment, generating a…",
+      "classification": "G06N10/00, G06N10/20, G06N10/40, G06N10/60, G06N10/80, G06N20/00, G06N5/01, G06N7/01",
+      "abstract": "A method for processing physical parameters using a quantum computing device can include receiving physical parameters defining a physical layout of a plurality of quantum particles within an environment, generating a mathematical model…",
       "ingestedAt": "2026-12-11T22:48:44.165Z",
       "orgId": "lg electronics",
       "relevanceScore": 0.85
@@ -227812,8 +227812,8 @@
         "PENDLETON, Joel Kieron",
         "SEVERIN, Brandon"
       ],
-      "classification": "G06N10/40",
-      "abstract": "[0000]    A method for determining one or more peak voltages of a quantum dot region of a quantum device comprising applying a range of voltages to a quantum dot region of a quantum device and measuring resulting currents, inputting the…",
+      "classification": "G06N10/40, G06N20/00, G06N3/044, G06N3/0442, G06N3/045, G06N3/0455, G06N3/0464, G06N3/048, G06N3/049, G06N3/0495, G06N3/06, G06N3/065, G06N3/08, G06N3/084, G06N3/088, G06N3/09",
+      "abstract": "A method for determining one or more peak voltages of a quantum dot region of a quantum device comprising applying a range of voltages to a quantum dot region of a quantum device and measuring resulting currents, inputting the measured…",
       "ingestedAt": "2026-12-11T22:48:44.165Z",
       "orgId": "conductor quantum",
       "relevanceScore": 0.85
@@ -253898,6 +253898,354 @@
       "ingestedAt": "2026-12-28T10:48:03.755Z",
       "orgId": "consejo superior de investigaciones científicas",
       "relevanceScore": 0.6
+    },
+    {
+      "id": "epo-WO2026257252",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "QUANTUM PROCESSING SYSTEM WITH OPTICAL ROUTING INTERPOSER",
+      "org": "HOMATCH.AI",
+      "date": "2026-12-10",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026257252",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "WANG, Mingjun"
+      ],
+      "classification": "G06N10/40, B82Y20/00, G02F1/365, G06N10/20, H04B10/70",
+      "abstract": "A quantum processing system is disclosed. The quantum processing system includes one or more package sections. Each package section includes an interposer having an optical layer configured to propagate optical signals. The optical layer…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "orgId": "homatch ai",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026256779",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "METHODS AND SYSTEMS FOR CAVITY DIFFRACTION",
+      "org": "ATOM COMPUTING INC.",
+      "date": "2026-12-10",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026256779",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "STONE, Mark",
+        "NORCIA, Matthew A.",
+        "MCDONALD, Mickey"
+      ],
+      "classification": "G02B27/09, G02B5/08, G06N10/40, G02B5/18, G02B6/35, G02F1/11, G06N10/20, G21K1/06, G21K1/30",
+      "abstract": "Systems, methods, and computer-readable media for beam steering may include: an optical cavity comprising a plurality of mirrors, wherein said optical cavity is configured to couple an input beam from a light source to a cavity mode of…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "orgId": "atom computing",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026256612",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "HYBRID QUANTUM MEMORY SYSTEM WITH ACOUSTIC QUBITS",
+      "org": "UNIVERSITY OF WASHINGTON",
+      "date": "2026-12-10",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026256612",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "CHEN, Mo"
+      ],
+      "classification": "G06N10/40, B82Y10/00, H03K17/92, H10N60/12",
+      "abstract": "Embodiments herein relate to a hybrid quantum memory system, including: a nano-acoustic cavity configured to operate as a memory qubit; a superconducting circuit configured to operate as a data qubit; and a tunable two-level system coupler…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "orgId": "university of washington",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-US20260397875",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "patent",
+      "title": "Fluid Probability Transform and Adaptive Search",
+      "org": "Sevem Matthew",
+      "date": "2026-12-10",
+      "url": "https://worldwide.espacenet.com/patent/search?q=US20260397875",
+      "countryEvidence": "EPO filing country US",
+      "authors": [
+        "Sevem, Matthew"
+      ],
+      "classification": "G06N10/60, G06N20/00, G06N3/044, G06N3/045, G06N3/084, G06N3/092, G06N3/126, G06N5/01, G06N7/01",
+      "abstract": "A computer-implemented optimization system is provided herein. The computer-implemented optimization system comprises a processor configured to execute instructions and a memory storing the instructions that, when executed by the…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "orgId": "sevem matthew",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026256377",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "EFFICIENT PREPARATION OF NON-CLIFFORD QUANTUM STATES VIA CULTIVATION",
+      "org": "GOOGLE LLC",
+      "date": "2026-12-10",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026256377",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "GIDNEY, Craig"
+      ],
+      "classification": "G06N10/20, G06N10/40, G06N10/70",
+      "abstract": "A method for operating a quantum computing system (QCS) is disclosed. The QCS includes a set of physical qubits (PQs). The method includes injecting a non-Clifford quantum state (NCQS) into a first logical qubit (LQ) formed via a first…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "orgId": "google",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026255069",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "OPTICAL TWEEZER QUANTUM CONTROL",
+      "org": "QUANTUM ART LTD.",
+      "date": "2026-12-10",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026255069",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "SCHWERDT, David",
+        "AKERMAN, Nitzan",
+        "RAJAGOPAL, Lekshmi",
+        "SHAPIRA, Yotam",
+        "PELEG, Lee",
+        "MATOKI, Oz",
+        "GROSS, Avram",
+        "DEKEL, Gal",
+        "OZERI, Roee"
+      ],
+      "classification": "G06N10/20, G06N10/40, G21K1/30",
+      "abstract": "A plurality of trapped ion qubits includes at least one control qubit and at least one target qubit. The at least one control qubit is illuminated with at least one optical tweezer beam to create a state-dependent optical potential such…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "orgId": "quantum art",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026256416",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "QUANTUM PORTAL SYSTEM",
+      "org": "AP CYBER LLC",
+      "date": "2026-12-10",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026256416",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "GREGORY, Daniel Constantine",
+        "GREGORY, Adam",
+        "GREGORY, Benjamin Walker"
+      ],
+      "classification": "G06N10/80, G06N20/00, H02J3/32, H04L41/16, H04L67/12, G05B13/00, G06N3/04, H02J13/10",
+      "abstract": "The present subject matter discloses a quantum portal system that includes a network security manager for encrypting data that is stored at and/or traverses the quantum portal system; a battery energy storage system (BESS) device for…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "orgId": "ap cyber",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026254844",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "A QUANTUM-BASED SYSTEM AND A METHOD FOR EARLY DETECTION AND REVERSAL OF TOBACCO-INDUCED CANCER",
+      "org": "SAHASRABUDDHE, Rajesh Ashok",
+      "date": "2026-12-10",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026254844",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "SAHASRABUDDHE, Rajesh Ashok"
+      ],
+      "classification": "C12Q1/6886, G06N10/20, G06N10/60",
+      "abstract": "A quantum-based system (100) for early detection and reversal of tobacco-induced cancer is disclosed. A blood sample analysis unit (120) collects a blood sample from a subject and extracts a p53 tumor suppressor protein from it. An…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "orgId": "sahasrabuddhe rajesh ashok",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-US20260397806",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "patent",
+      "title": "SYSTEM",
+      "org": "SoftBank Group Corp.",
+      "date": "2026-12-10",
+      "url": "https://worldwide.espacenet.com/patent/search?q=US20260397806",
+      "countryEvidence": "EPO filing country US",
+      "authors": [
+        "HASEGAWA, Shoma"
+      ],
+      "classification": "G06N10/00, G06N10/60, G06N20/00, G06N20/10, G06N3/006, G06N3/042, G06N3/044, G06N3/0442, G06N3/045, G06N3/0455, G06N3/0464, G06N3/047, G06N3/0475, G06N3/048, G06N3/08, G06N3/082, G06N3/084, G06N3/088, G06N3/0895, G06N3/09, G06N3/092, G06N3/096, G06N5/01, G06N7/01, G10L15/26, G10L25/18, G10L25/63, H04L9/0852, G06Q20/4016, H04L63/1483",
+      "abstract": "The present invention relates to a multi-layered defense type security system combining generative AI and quantum cryptography communication technology in order to strengthen cybersecurity of financial institutions, securities companies,…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "orgId": "softbank group",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026255072",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "QUANTUM COMPUTING USING INTERLEAVED MULTI-QUBIT AND SINGLE-QUBIT OPERATIONS",
+      "org": "QUANTUM ART LTD.",
+      "date": "2026-12-10",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026255072",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "SOLOMONS, Yakov Israel",
+        "KADISH, Yotam",
+        "PELEG, Lee",
+        "NEMIROVSKY, Jonathan",
+        "SHAPIRA, Yotam"
+      ],
+      "classification": "G06N10/00, G06N10/20, G06N10/40",
+      "abstract": "An array of qubits is provided. A quantum operation is decomposed into an interleaved sequence of multi-qubit operations over one or more parallel registers and single- qubit rotations of selected individual qubits within the registers.…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "orgId": "quantum art",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026256342",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "SCALABLE WIRING OF SUPERCONDUCTING QUBITS WITH SILICON WAFERS",
+      "org": "QOLAB, INC.",
+      "date": "2026-12-10",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026256342",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "MARTINIS, John",
+        "MCDEROTT III, Robert",
+        "HO, Alan"
+      ],
+      "classification": "G06N10/40, H10N69/00, H10W70/668",
+      "abstract": "A quantum computing system with structures for wiring superconducting qubits between varying thermal regimes is presented. This system enables the control of many thousands to millions of qubits operated at typical qubit operating…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "orgId": "qolab",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026256391",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "METHODS AND SYSTEMS FOR BUILDUP CAVITIES FOR ENHANCEMENT OF MULTI-PHOTON TRANSITIONS",
+      "org": "ATOM COMPUTING INC.",
+      "date": "2026-12-10",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026256391",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "STONE, Mark",
+        "BLOOM, Benjamin",
+        "CAIRNCROSS, William"
+      ],
+      "classification": "B82Y10/00, G06N10/20, G06N10/40",
+      "abstract": "Systems, methods, and computer-readable media for performing an operation on a quantum computer may include: (a) amplifying, with an optical cavity, a first electromagnetic wave by a first enhancement factor, wherein said optical cavity…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "orgId": "atom computing",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "epo-WO2026255734",
+      "stage": "innovation",
+      "country": null,
+      "provenance": "live",
+      "source": "patent",
+      "title": "LIQUID CRYSTAL LAYER, LIQUID CRYSTAL CELL, OPTICAL ELEMENT, AND QUANTUM LIGHT GENERATION DEVICE",
+      "org": "富士フイルム株式会社",
+      "date": "2026-12-10",
+      "url": "https://worldwide.espacenet.com/patent/search?q=WO2026255734",
+      "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
+      "authors": [
+        "齊藤　之人",
+        "塚本　直樹",
+        "吉田　慎平",
+        "中村　祐貴",
+        "星野　渉"
+      ],
+      "classification": "G02F1/13, G02F1/1337, G02F1/141, G06N10/40",
+      "abstract": "The present invention addresses the problem of providing a novel liquid crystal layer and liquid crystal cell capable of generating quantum light, and an optical element and quantum light generation device using the liquid crystal layer…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "orgId": "富士フイルム株式会社",
+      "relevanceScore": 0.85
+    },
+    {
+      "id": "rss-250-million-75m-usd-for-national-quantum-computing-center-in-jerusalem",
+      "stage": "adoption",
+      "country": null,
+      "provenance": "auto",
+      "source": "deployment",
+      "title": "Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Center in Jerusalem",
+      "org": "",
+      "date": "2026-12-28",
+      "url": "https://quantumcomputingreport.com/israel-allocates-nis-250-million-75m-usd-for-national-quantum-computing-center-in-jerusalem/",
+      "publisher": "Quantum Computing Report",
+      "countryEvidence": "no location match (auto-classified from Quantum Computing Report RSS, unverified)",
+      "abstract": "Israel is establishing a national quantum computing center in Jerusalem backed by a total investment of NIS 250 million ($75 million). Construction of the Jerusalem facility is scheduled for completion toward the end of 2027, with the…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-quantumzeitgeist-com-circe-technology-entanglement-steers-qubit-purity",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "Entanglement steers qubit purity, preserving quantum battery capacity",
+      "org": "",
+      "date": "2026-12-28",
+      "url": "https://quantumzeitgeist.com/circe-technology-entanglement-steers-qubit-purity/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "no location match (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "A two-qubit open-system control scheme is proposed to preserve the reduced purity of a target qubit by using a second qubit and the interaction with qubit 1 as an ancillary correlation reservoir, redirecting the dissipative loss of the…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "rss-https-quantumzeitgeist-com-quantum-x-ai-error-correction-labs",
+      "stage": "adoption",
+      "country": "US",
+      "provenance": "auto",
+      "source": "deployment",
+      "title": "Quantum X Labs Receives U.S. Patent Allowance for AI Error Correction",
+      "org": "",
+      "date": "2026-12-28",
+      "url": "https://quantumzeitgeist.com/quantum-x-ai-error-correction-labs/",
+      "publisher": "Quantum Zeitgeist",
+      "countryEvidence": "matched \"Google\" (auto-classified from Quantum Zeitgeist RSS, unverified)",
+      "abstract": "Quantum X Labs Inc. (NASDAQ: QXL) announced a U.S. patent allowance for its exclusively licensed, AI-powered quantum error correction decoder, following benchmark results on data from Google quantum hardware and NVIDIA CUDA-Q. The patent,…",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "gnews-A2Wjg4aDM0V2xiUW5ZMHVicnNGcmJzUVJ6RkFybkc4ODhDbWE0Yjhjb0VZdWZWeFM-oc-5",
+      "stage": "investment",
+      "country": null,
+      "provenance": "auto",
+      "source": "news",
+      "title": "enQase Completes $3 Million Seed Funding to Accelerate Enterprise Quantum-Safe Security",
+      "org": "",
+      "date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb0hxT2d1a3Naa1JCUzNUZkhybEtoUXp3OW5WMGNKd1RNb2xJeVVDeU1pd2NrWWlnN3d0UGsyOXJYRWRXTFNZVW02MVYwZEFYNUpjODBIc0drTEtNMktndVQ0WWpxdEN6UHZYVjFLNG9mR05jdzRnRl9aUTFmemNFQnFxRTVwRnpXUFYyZGg3azI5R2ZaRE56OFhSRm9zOEt1NzZHVWZyYVA2Wjg4aDM0V2xiUW5ZMHVicnNGcmJzUVJ6RkFybkc4ODhDbWE0Yjhjb0VZdWZWeFM?oc=5",
+      "publisher": "Cincinnati Enquirer",
+      "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
+      "abstract": "enQase Completes $3 Million Seed Funding to Accelerate Enterprise Quantum-Safe Security Cincinnati Enquirer",
+      "ingestedAt": "2026-12-28T21:58:15.819Z",
+      "relevanceScore": 0.7
     }
   ],
   "trend": [
@@ -267324,13 +267672,13 @@
         "OM": 1
       },
       "stageCounts": {
-        "innovation": 1022,
-        "scaling": 391,
-        "adoption": 136,
-        "investment": 96
+        "innovation": 1035,
+        "scaling": 392,
+        "adoption": 138,
+        "investment": 97
       },
       "fundingUsd": 7547157,
-      "totalEntries": 13678,
+      "totalEntries": 13695,
       "windowCap": 600
     }
   ],
@@ -267367,7 +267715,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-12-28T10:48:03.755Z",
+      "lastSuccessfulPull": "2026-12-28T21:58:15.819Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -267567,7 +267915,7 @@
     },
     {
       "sourceName": "EPO Patents",
-      "lastSuccessfulPull": "2026-12-28T10:48:03.755Z",
+      "lastSuccessfulPull": "2026-12-28T21:58:15.819Z",
       "pollCadence": "every 3 hours (the same GitHub Actions run as every other automated source)",
       "structuralLag": "~18 months typical (patent office filing-to-publication lag)",
       "coverageGaps": "needs EPO_KEY/EPO_SECRET — skipped entirely (soft-fail) if unset",
@@ -267582,7 +267930,7 @@
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-12-28T10:48:03.755Z",
+      "lastSuccessfulPull": "2026-12-28T21:58:15.819Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -267591,7 +267939,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-12-28T10:48:03.755Z",
+      "lastSuccessfulPull": "2026-12-28T21:58:15.819Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -267982,7 +268330,7 @@
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-12-28T10:48:03.755Z",
+      "lastSuccessfulPull": "2026-12-28T21:58:15.819Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -267991,7 +268339,7 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-12-28T10:48:03.755Z",
+      "lastSuccessfulPull": "2026-12-28T21:58:15.819Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
@@ -268010,7 +268358,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-12-28T10:48:03.755Z",
+      "lastSuccessfulPull": "2026-12-28T21:58:15.819Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -268019,7 +268367,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-12-28T10:48:03.755Z",
+      "lastSuccessfulPull": "2026-12-28T21:58:15.819Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -268028,7 +268376,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-12-28T10:48:03.755Z",
+      "lastSuccessfulPull": "2026-12-28T21:58:15.819Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -268037,7 +268385,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-12-28T10:48:03.755Z",
+      "lastSuccessfulPull": "2026-12-28T21:58:15.819Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -268046,7 +268394,7 @@
     },
     {
       "sourceName": "PitchBook via WRDS (VC + PE funding)",
-      "lastSuccessfulPull": "2026-12-28T10:48:03.755Z",
+      "lastSuccessfulPull": "2026-12-28T21:58:15.819Z",
       "pollCadence": "manual — re-run `npm run import-pitchbook -- <vertical-id>` locally against WRDS whenever fresh data is wanted; deliberately never automated (see scripts/import-pitchbook.ts's header comment on why this stays a personal-credential, manual pull, not a CI-scheduled one)",
       "structuralLag": "however current the last manual import was — WRDS itself 'does not maintain historical snapshots,' so a real deal that ages out of PitchBook's current-state view isn't detected, just never updated further",
       "coverageGaps": "entity-consolidated by the same heuristic as CapIQ (entityResolution.ts) — a company may appear as a separate row from its CapIQ counterpart rather than one merged entity; quantum coverage is a keyword search against company text (no dedicated PitchBook tag exists), a weaker precision tier than AI's real vertical-tag match",
@@ -268055,7 +268403,7 @@
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-12-28T10:48:03.755Z",
+      "lastSuccessfulPull": "2026-12-28T21:58:15.819Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -268068,182 +268416,182 @@
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
       "marketCapUsd": 14358596413.92,
-      "asOf": "2026-12-28T10:39:38.866Z",
+      "asOf": "2026-12-28T21:51:01.294Z",
       "url": "https://www.ionq.com"
     },
     {
       "symbol": "RGTI",
       "name": "Rigetti Computing, Inc. Common Stock",
       "marketCapUsd": 3695200934.04,
-      "asOf": "2026-12-28T10:39:53.956Z",
+      "asOf": "2026-12-28T21:51:16.337Z",
       "url": "https://www.rigetti.com"
     },
     {
       "symbol": "QBTS",
       "name": "D-Wave Quantum Inc. Common Stock",
       "marketCapUsd": 3488978275.74,
-      "asOf": "2026-12-28T10:40:09.043Z",
+      "asOf": "2026-12-28T21:51:31.377Z",
       "url": "https://www.dwavequantum.com"
     },
     {
       "symbol": "QUBT",
       "name": "Quantum Computing Inc. Common",
       "marketCapUsd": 1257201939.32,
-      "asOf": "2026-12-28T10:40:24.131Z",
+      "asOf": "2026-12-28T21:51:46.409Z",
       "url": "https://www.quantumcomputinginc.com"
     },
     {
       "symbol": "ARQQ",
       "name": "Arqit Quantum Inc. Ordinary Shares",
       "marketCapUsd": 335344459.96999997,
-      "asOf": "2026-12-28T10:40:39.290Z",
+      "asOf": "2026-12-28T21:52:01.453Z",
       "url": "https://www.arqit.uk"
     },
     {
       "symbol": "LAES",
       "name": "SEALSQ Corp Ordinary Shares",
       "marketCapUsd": 533503053.76,
-      "asOf": "2026-12-28T10:40:54.429Z",
+      "asOf": "2026-12-28T21:52:16.492Z",
       "url": "https://www.sealsq.com"
     },
     {
       "symbol": "IBM",
       "name": "International Business Machines Corporation",
       "marketCapUsd": 268915222646.64996,
-      "asOf": "2026-12-28T10:41:09.531Z",
+      "asOf": "2026-12-28T21:52:31.534Z",
       "url": "https://www.ibm.com"
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc. Class A Common Stock",
       "marketCapUsd": 3601035540000.0005,
-      "asOf": "2026-12-28T10:41:24.639Z",
+      "asOf": "2026-12-28T21:52:46.573Z",
       "url": "https://www.abc.xyz"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
       "marketCapUsd": 3465285163799.76,
-      "asOf": "2026-12-28T10:41:39.748Z",
+      "asOf": "2026-12-28T21:53:01.618Z",
       "url": "https://www.microsoft.com"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.Com Inc",
       "marketCapUsd": 2965070654888.26,
-      "asOf": "2026-12-28T10:41:54.845Z",
+      "asOf": "2026-12-28T21:53:16.658Z",
       "url": "https://www.amazon.com"
     },
     {
       "symbol": "HON",
       "name": "Honeywell International, Inc.",
       "marketCapUsd": 74414225300.64,
-      "asOf": "2026-12-28T10:42:09.953Z",
+      "asOf": "2026-12-28T21:53:31.687Z",
       "url": "https://www.honeywell.com"
     },
     {
       "symbol": "INTC",
       "name": "Intel Corp",
       "marketCapUsd": 303327050000,
-      "asOf": "2026-12-28T10:42:25.038Z",
+      "asOf": "2026-12-28T21:53:46.725Z",
       "url": "https://www.intel.com"
     },
     {
       "symbol": "NVDA",
       "name": "Nvidia Corp",
       "marketCapUsd": 3403920000000.0005,
-      "asOf": "2026-12-28T10:42:40.148Z",
+      "asOf": "2026-12-28T21:54:01.768Z",
       "url": "https://www.nvidia.com"
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corp.",
       "marketCapUsd": 144329389025.6,
-      "asOf": "2026-12-28T10:42:55.256Z",
+      "asOf": "2026-12-28T21:54:16.813Z",
       "url": "https://www.lockheedmartin.com"
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman Corp.",
       "marketCapUsd": 82715628075.36,
-      "asOf": "2026-12-28T10:43:10.395Z",
+      "asOf": "2026-12-28T21:54:31.843Z",
       "url": "https://www.northropgrumman.com"
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
       "marketCapUsd": 285244743036.24,
-      "asOf": "2026-12-28T10:43:25.502Z",
+      "asOf": "2026-12-28T21:54:46.882Z",
       "url": "https://www.rtx.com"
     },
     {
       "symbol": "GD",
       "name": "General Dynamics Corporation",
       "marketCapUsd": 103041704715.88,
-      "asOf": "2026-12-28T10:43:40.664Z",
+      "asOf": "2026-12-28T21:55:01.926Z",
       "url": "https://www.gd.com"
     },
     {
       "symbol": "LHX",
       "name": "L3Harris Technologies, Inc.",
       "marketCapUsd": 51158651391.75,
-      "asOf": "2026-12-28T10:43:55.777Z",
+      "asOf": "2026-12-28T21:55:16.966Z",
       "url": "https://www.l3harris.com"
     },
     {
       "symbol": "LDOS",
       "name": "Leidos Holdings, Inc.",
       "marketCapUsd": 17034119542.109999,
-      "asOf": "2026-12-28T10:44:10.865Z",
+      "asOf": "2026-12-28T21:55:31.999Z",
       "url": "https://www.leidos.com"
     },
     {
       "symbol": "BAH",
       "name": "Booz Allen Hamilton Holding Corporation",
       "marketCapUsd": 12710644714.460001,
-      "asOf": "2026-12-28T10:44:25.946Z",
+      "asOf": "2026-12-28T21:55:47.037Z",
       "url": "https://www.boozallen.com"
     },
     {
       "symbol": "AMAT",
       "name": "Applied Materials Inc",
       "marketCapUsd": 236111111241.36,
-      "asOf": "2026-12-28T10:44:41.033Z",
+      "asOf": "2026-12-28T21:56:02.082Z",
       "url": "https://www.appliedmaterials.com"
     },
     {
       "symbol": "ASML",
       "name": "ASML Holding NV",
       "marketCapUsd": 518209570828.68,
-      "asOf": "2026-12-28T10:44:56.114Z",
+      "asOf": "2026-12-28T21:56:17.112Z",
       "url": "https://www.asml.com"
     },
     {
       "symbol": "HPE",
       "name": "Hewlett Packard Enterprise Company",
       "marketCapUsd": 67010720000,
-      "asOf": "2026-12-28T10:45:11.195Z",
+      "asOf": "2026-12-28T21:56:32.155Z",
       "url": "https://www.hpe.com"
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems, Inc. Common Stock (DE)",
       "marketCapUsd": 525252371554.31995,
-      "asOf": "2026-12-28T10:45:26.292Z",
+      "asOf": "2026-12-28T21:56:47.195Z",
       "url": "https://www.cisco.com"
     },
     {
       "symbol": "NOK",
       "name": "Nokia Corporation",
       "marketCapUsd": 46855986925.32,
-      "asOf": "2026-12-28T10:45:41.390Z",
+      "asOf": "2026-12-28T21:57:02.234Z",
       "url": "https://www.nokia.com"
     },
     {
       "symbol": "SKM",
       "name": "SK Telecom Co., Ltd.  American Depositary Shares (Each representing 5/9th of a Ordinary Share of SK Telecom Co., LTD.)",
       "marketCapUsd": 11931302443.199999,
-      "asOf": "2026-12-28T10:45:56.501Z",
+      "asOf": "2026-12-28T21:57:17.272Z",
       "url": "https://www.sktelecom.com"
     }
   ],
