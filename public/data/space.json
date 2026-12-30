@@ -1,6 +1,6 @@
 {
   "technology": "space",
-  "generatedAt": "2026-12-29T22:39:35.500Z",
+  "generatedAt": "2026-12-30T05:10:22.339Z",
   "entries": [
     {
       "id": "seed-falcon9-first-landing-2015",
@@ -47227,7 +47227,6 @@
       "org": "",
       "date": "2026-10-01",
       "url": "https://sam.gov/workspace/contract/opp/23f4a6bccab74856bfa774902fccd296/view",
-      "venue": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR FORCE MATERIEL COMMAND.AIR FORCE LIFE CYCLE MANAGEMENT CENTER.HANSCOM AIR FORCE LIFE CYCLE MANAGEMENT CENTER.COMMAND, CONTROL AND COMMUNICATION BATTLE MANAGEMENT - HANSCOM AIR FORCE B.FA2291 AFLCMC C3NK",
       "countryEvidence": "US federal solicitation (SAM.gov)",
       "ingestedAt": "2026-10-01T12:55:02.851Z",
       "relevanceScore": 0.75
@@ -47244,7 +47243,6 @@
       "url": "https://www.nasaspaceflight.com/2026/10/canada-rocket-company-engine-test-site-ontario/",
       "publisher": "NASASpaceflight",
       "countryEvidence": "matched \"Canada\" (auto-classified from NASASpaceflight RSS, unverified)",
-      "abstract": "Canada Rocket Company (CRC) will build Canada’s first large-scale rocket engine test facility at London… The post Canada Rocket Company plans first large-scale engine test site in London, Ontario appeared first on NASASpaceFlight.com .",
       "ingestedAt": "2026-10-01T21:15:23.578Z",
       "relevanceScore": 0.75
     },
@@ -47293,15 +47291,6 @@
       "url": "https://doi.org/10.1038/s44459-026-00087-2",
       "countryEvidence": "institution country codes [SA, CA, CA, ES, SA, SA] → SA",
       "citations": 0,
-      "abstract": "Low Earth orbit (LEO) satellites, as a prominent technology in the sixth generation non-terrestrial network, offer both positioning and communication capabilities. While these two applications have each been extensively studied and have…",
-      "authors": [
-        "Jie Ma",
-        "Pinjun Zheng",
-        "Xing Liu",
-        "Yuchen Zhang",
-        "Tareq Y. Al-Naffouri"
-      ],
-      "venue": "npj Wireless Technology",
       "collaboratingCountries": [
         "CA",
         "ES",
@@ -47323,14 +47312,6 @@
       "url": "https://doi.org/10.1016/j.ast.2026.113948",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Jiawei Zhang",
-        "Xinhao Miao",
-        "Jifeng Guo",
-        "Qinghua Li",
-        "Chengchao Bai"
-      ],
-      "venue": "Aerospace Science and Technology",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "harbin institute of technology",
       "relevanceScore": 0.6
@@ -47347,15 +47328,6 @@
       "url": "https://doi.org/10.32014/2026.2518-1726.450",
       "countryEvidence": "institution country codes [KZ, KZ, KZ] → KZ",
       "citations": 0,
-      "abstract": "В статье рассматривается механическая устойчивость конструкции наноспутника формата 12U CubeSat. Платформы CubeSat широко применяются для дистанционного зондирования Земли, связи, а также проведения научных и технологических экспериментов.…",
-      "authors": [
-        "Dulat Akzhigitov",
-        "Muslim Mukhtarkhanov",
-        "Аinur Zhetpisbayeva",
-        "Aigul Kulakayeva",
-        "Kairatbek Zhetpisbayev"
-      ],
-      "venue": "NEWS OF THE NATIONAL ACADEMY OF SCIENCES OF THE REPUBLIC OF KAZAKHSTAN",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "nazarbayev university",
       "relevanceScore": 0.6
@@ -47372,10 +47344,6 @@
       "url": "https://doi.org/10.46620/26-0124",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Mary Dusabe"
-      ],
-      "venue": "URSI Radio Science Letters",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "kenya space agency",
       "relevanceScore": 0.6
@@ -47392,14 +47360,6 @@
       "url": "https://doi.org/10.1080/07370652.2026.2740443",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "Ammonium perchlorate (AP)/nitramine propellants can be used in commercial and military applications. Cyclotrimethylenetrinitramine (RDX) and cyclotetramethylenetetranitramine (HMX) were used as nitramine sources. This study investigated…",
-      "authors": [
-        "Makoto Kohga",
-        "Koichiro Urano",
-        "Hiroki Matsunaga",
-        "Kazuki Inoue"
-      ],
-      "venue": "Journal of Energetic Materials",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "national defense academy",
       "relevanceScore": 0.6
@@ -47416,13 +47376,6 @@
       "url": "https://doi.org/10.2514/1.a36766",
       "countryEvidence": "institution country codes [IT, IT, IT] → IT",
       "citations": 0,
-      "abstract": "This study proposes the integration of a chemical reactor network into the design optimization procedure of hybrid rocket engines. The adoption of a chemical reactor network enables a more realistic representation of combustion phenomena…",
-      "authors": [
-        "Lorenzo Folcarelli",
-        "Filippo Masseni",
-        "Dario G. Pastrone"
-      ],
-      "venue": "Journal of Spacecraft and Rockets",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "politecnico di torino",
       "relevanceScore": 0.6
@@ -47439,16 +47392,6 @@
       "url": "https://doi.org/10.3390/rs18193371",
       "countryEvidence": "institution country codes [AU, FR, IT, FR, IT, AU] → AU",
       "citations": 0,
-      "abstract": "Geospatial foundation models (GeoFMs) offer broad generalisation across Earth observation (EO) tasks, particularly under data-limited conditions. However, their large model size and computational requirements remain major barriers to…",
-      "authors": [
-        "Andrew Du",
-        "Roberto Del Prete",
-        "Alejandro D. Mousist",
-        "Fabrice Marre",
-        "Carl R. Seubert",
-        "Gabriele Meoni"
-      ],
-      "venue": "Remote Sensing",
       "collaboratingCountries": [
         "AU",
         "FR",
@@ -47470,16 +47413,6 @@
       "url": "https://doi.org/10.2514/1.a36577",
       "countryEvidence": "institution country codes [IT, NL, ES, IT, IT, IT] → IT",
       "citations": 0,
-      "abstract": "The context is satellite systems with an antenna array payload. The satellite has to geolocate an emitter of electromagnetic waves placed on the surface of the Earth. The sensing technique is angle of arrival (AOA). The objective of the…",
-      "authors": [
-        "Marcello Asciolla",
-        "Angela Cratere",
-        "Rodrigo Blázquez García",
-        "Pedro Bossi-Núñez",
-        "Teresa Natale",
-        "Francesco Dell’Olio"
-      ],
-      "venue": "Journal of Spacecraft and Rockets",
       "collaboratingCountries": [
         "ES",
         "IT",
@@ -47501,12 +47434,6 @@
       "url": "https://doi.org/10.1016/j.cplett.2026.143066",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Pietra S. Puppi",
-        "Marina Pelegrini",
-        "Rene F. K. Spada"
-      ],
-      "venue": "Chemical Physics Letters",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "relevanceScore": 0.6
     },
@@ -47522,12 +47449,6 @@
       "url": "https://doi.org/10.2514/1.a36799",
       "countryEvidence": "institution country codes [US, KR, KR] → KR",
       "citations": 0,
-      "authors": [
-        "Euihyeon Choi",
-        "Jinsung Lee",
-        "Jaemyung Ahn"
-      ],
-      "venue": "Journal of Spacecraft and Rockets",
       "collaboratingCountries": [
         "KR",
         "US"
@@ -47548,14 +47469,6 @@
       "url": "https://doi.org/10.1016/j.enconman.2026.122155",
       "countryEvidence": "institution country codes [CN, IT, IT, IT, CN] → IT",
       "citations": 0,
-      "abstract": "This study presents a preliminary analysis of the steady-state off-design performance of a nuclear-powered supercritical CO 2 (sCO 2 ) system, focusing on part-load operation, seawater temperature variations, and coordination strategies…",
-      "authors": [
-        "Xingji Ma",
-        "Darío Alfani",
-        "Paolo Silva",
-        "Baozhi Sun"
-      ],
-      "venue": "Energy Conversion and Management",
       "collaboratingCountries": [
         "CN",
         "IT"
@@ -47576,10 +47489,6 @@
       "url": "https://doi.org/10.46620/26-0101",
       "countryEvidence": "institution country codes [FR] → FR",
       "citations": 0,
-      "authors": [
-        "Giulio Tagliaferro"
-      ],
-      "venue": "URSI Radio Science Letters",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "bureau international des poids et mesures",
       "relevanceScore": 0.6
@@ -47596,14 +47505,6 @@
       "url": "https://doi.org/10.1063/5.0351301",
       "countryEvidence": "institution country codes [JP, AU, AU, FR] → AU",
       "citations": 0,
-      "abstract": "Convergent and divergent magnetic field configurations, commonly referred to as magnetic nozzles, give rise to a variety of plasma processes, including plasma generation, acceleration, momentum and energy transfer, wave excitation, and…",
-      "authors": [
-        "Kazunori Takahashi",
-        "Christine Charles",
-        "Rod Boswell",
-        "Antonella Caldarelli"
-      ],
-      "venue": "Physics of Plasmas",
       "collaboratingCountries": [
         "AU",
         "FR",
@@ -47625,16 +47526,6 @@
       "url": "https://doi.org/10.1038/s44459-026-00078-3",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "The rapid deployment of LEO mega-constellations has increased radio frequency interference (RFI) risks, requiring efficient RFI source localization. Multi-satellite TDOA and FDOA are restricted to clock synchronization and simultaneous…",
-      "authors": [
-        "Meng Sun",
-        "Jingtong Lv",
-        "Maoxiang Quan",
-        "Keyuan Jiao",
-        "Jingjing Pan",
-        "Jianfeng Li"
-      ],
-      "venue": "npj Wireless Technology",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "nanjing university of aeronautics and astronautics",
       "relevanceScore": 0.6
@@ -47651,16 +47542,6 @@
       "url": "https://doi.org/10.1051/0004-6361/202661418",
       "countryEvidence": "institution country codes [FR, FR, FR, FR, JP, FR, FR, FR, FR, UA, FR, FR, FR, FR, FR, FR, FR, FR, US, US, UA] → FR",
       "citations": 0,
-      "abstract": "Context. The potentially hazardous asteroid (153814) 2001 WN 5 will pass inside the lunar distance on June 26, 2028, offering a rare opportunity to characterize a kilometer-scale near-Earth asteroid at high angular resolution. However,…",
-      "authors": [
-        "Jin Beniyama",
-        "Alexey V. Sergeyev",
-        "Konstantinos Odysseas Xenos",
-        "B. Carry",
-        "Petr Pravec",
-        "Petr Fatka"
-      ],
-      "venue": "Astronomy and Astrophysics",
       "collaboratingCountries": [
         "FR",
         "JP",
@@ -47683,14 +47564,6 @@
       "url": "https://doi.org/10.3390/rs18193374",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Space-to-ground collaborative remote sensing has become a promising mode for global-scale earth observation. However, the open satellite-ground communication link faces severe security threats, especially when unauthorized eavesdroppers…",
-      "authors": [
-        "Kun Wang",
-        "Yuan Gao",
-        "Yuanqiao Zhang",
-        "Hua Zhong"
-      ],
-      "venue": "Remote Sensing",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "xidian university",
       "relevanceScore": 0.6
@@ -47707,14 +47580,6 @@
       "url": "https://doi.org/10.1016/j.ast.2026.113947",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Zihuan Zhu",
-        "Ping Ren",
-        "Zhenliang Liu",
-        "Yadong Wu",
-        "Hua Ouyang"
-      ],
-      "venue": "Aerospace Science and Technology",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "shanghai jiao tong university",
       "relevanceScore": 0.6
@@ -47731,16 +47596,6 @@
       "url": "https://doi.org/10.1016/j.dt.2026.09.003",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "High-power electronics in highly integrated microsatellites intended for rapid-response space missions require passive thermal links that can bridge non-coplanar interfaces without substantial mass or thickness penalties. Here, an…",
-      "authors": [
-        "Zhanxiao Liu",
-        "Junxiang Wang",
-        "Hongming Li",
-        "Haibo Yang",
-        "Wenhe Liao",
-        "Chang Xu"
-      ],
-      "venue": "Defence Technology",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "nanjing tech university",
       "relevanceScore": 0.6
@@ -47757,13 +47612,6 @@
       "url": "https://doi.org/10.1017/s0263574726103956",
       "countryEvidence": "institution country codes [CN, CN, GB] → CN",
       "citations": 0,
-      "abstract": "Abstract The reachable velocity of a serial robot within its workspace is crucial for planning complex robotic tasks. Traditional methods often struggle to accurately assess the maximum reachable velocity of both redundant and nonredundant…",
-      "authors": [
-        "Kai Wu",
-        "Haill An",
-        "Mingfeng Wang"
-      ],
-      "venue": "Robotica",
       "collaboratingCountries": [
         "CN",
         "GB"
@@ -47784,11 +47632,6 @@
       "url": "https://doi.org/10.1016/j.actaastro.2026.10.001",
       "countryEvidence": "inferred from raw affiliation text \"Independent Researcher in Space Law and AI Governance, Miami, FL, USA\" → US",
       "citations": 0,
-      "abstract": "Rapid growth in satellite deployments has transformed Earth orbit from a sparse operational environment into a continuously negotiated shared domain. Modern tracking networks increasingly detect conjunction risks, yet collision avoidance…",
-      "authors": [
-        "Tuana Yazici"
-      ],
-      "venue": "Acta Astronautica",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "independent researcher in space law and ai governance",
       "relevanceScore": 0.6
@@ -47805,10 +47648,6 @@
       "url": "https://doi.org/10.1016/j.jsse.2026.09.006",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Christina G. Giannopapa"
-      ],
-      "venue": "Journal of Space Safety Engineering",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "european union agency for the space programme",
       "relevanceScore": 0.6
@@ -47825,13 +47664,6 @@
       "url": "https://doi.org/10.2514/1.a36419",
       "countryEvidence": "institution country codes [US, US, US] → US",
       "citations": 0,
-      "abstract": "Growing interest in cislunar space has motivated the study of orbits suitable for sustained lunar operations, among which the Earth–moon 9:2 [Formula: see text] southern near-rectilinear halo orbit (NRHO) has emerged as a key orbit of…",
-      "authors": [
-        "Abram R Aguilar",
-        "Brian P. McCarthy",
-        "Rohan Sood"
-      ],
-      "venue": "Journal of Spacecraft and Rockets",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "university of alabama",
       "relevanceScore": 0.6
@@ -47848,16 +47680,6 @@
       "url": "https://doi.org/10.1016/j.joule.2026.102678",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US] → US",
       "citations": 3,
-      "abstract": "The sun is the largest energy source in our solar system, and thus it warrants consideration how future AI infrastructure could most efficiently tap into that power. We explore a scalable compute system for machine learning (ML) in space:…",
-      "authors": [
-        "Blaise Agüera y Arcas",
-        "Travis Roland Beals",
-        "Maria Biggs",
-        "Jessica V. Bloom",
-        "Thomas Fischbacher",
-        "Konstantin Gromov"
-      ],
-      "venue": "Joule",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "google united states",
       "relevanceScore": 0.6
@@ -47874,14 +47696,6 @@
       "url": "https://doi.org/10.3847/psj/aea3f4",
       "countryEvidence": "institution country codes [US, US, US, US, US, US] → US",
       "citations": 0,
-      "abstract": "Abstract Discovering solar system objects in time-domain survey data requires linking: determining which detections observed at different times were produced by the same moving object. In wide-field surveys, this association problem is…",
-      "authors": [
-        "Thomas R. Ruch",
-        "Kevin J. Napier",
-        "D. W. Gerdes",
-        "Hsing Wen Lin"
-      ],
-      "venue": "The Planetary Science Journal",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "university of michigan",
       "relevanceScore": 0.6
@@ -47898,14 +47712,6 @@
       "url": "https://doi.org/10.1016/j.anucene.2026.112883",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "The Moon is the only natural satellite of the Earth and also the closest celestial body to the Earth. The Moon is regarded as an outpost of deep space exploration. The construction of lunar base infrastructure, polar exploration, and…",
-      "authors": [
-        "Xinyu Miao",
-        "Yongfa Zhang",
-        "Ling Chen",
-        "Haochun Zhang"
-      ],
-      "venue": "Annals of Nuclear Energy",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "naval university of engineering",
       "relevanceScore": 0.6
@@ -47922,13 +47728,6 @@
       "url": "https://doi.org/10.1007/s11227-026-08901-y",
       "countryEvidence": "institution country codes [TN, TN, TN, TN] → TN",
       "citations": 0,
-      "authors": [
-        "Azer Saidi",
-        "Bacem Touati",
-        "Rehab Naily",
-        "Mourad Zaied"
-      ],
-      "venue": "The Journal of Supercomputing",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "university of gabès",
       "relevanceScore": 0.6
@@ -47945,16 +47744,6 @@
       "url": "https://doi.org/10.1515/joc-2026-0421",
       "countryEvidence": "institution country codes [IN, SA, MA, IN, SA, IN] → IN",
       "citations": 0,
-      "abstract": "Abstract Visible-light communication (VLC) and free-space optical wireless communication offer high-frequency platforms for high-rate satellite links, while nonorthogonal multiple access (NOMA) enables multiple users to share the same…",
-      "authors": [
-        "N.V. Uma Reddy",
-        "Muhannad Alshareef",
-        "Fateh Bahadur Kunwar",
-        "Abdennabi Morchid",
-        "K. Shashi Raj",
-        "Abdullah Alwabli"
-      ],
-      "venue": "Journal of Optical Communications",
       "collaboratingCountries": [
         "IN",
         "MA",
@@ -47976,12 +47765,6 @@
       "url": "https://doi.org/10.2514/1.a36783",
       "countryEvidence": "institution country codes [US, US] → US",
       "citations": 0,
-      "abstract": "This paper reviews the Atmospheric Waves Experiment (AWE) detector thermal control system’s (TCS) performance for over two years of operation on the International Space Station (ISS). The TCS employs active thermal control for the InGaAs…",
-      "authors": [
-        "Matthew Ralphs",
-        "Mike Holt"
-      ],
-      "venue": "Journal of Spacecraft and Rockets",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "utah state university space dynamics laboratory",
       "relevanceScore": 0.6
@@ -47998,12 +47781,6 @@
       "url": "https://doi.org/10.2514/1.g009818",
       "countryEvidence": "institution country codes [JP, JP] → JP",
       "citations": 0,
-      "abstract": "Small bodies such as asteroids and comets present highly perturbed environments that pose significant challenges to spacecraft operations. Frozen orbits offer a practical means to maintain periodic motion; however, conventional frozen…",
-      "authors": [
-        "Yuki Takao",
-        "Shota Kikuchi"
-      ],
-      "venue": "Journal of Guidance Control and Dynamics",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "yokohama national university",
       "relevanceScore": 0.6
@@ -48020,16 +47797,6 @@
       "url": "https://doi.org/10.3390/electronics15194514",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Accurate and continuous onboard real-time orbit determination (RTOD) is essential for Low Earth Orbit (LEO) satellites, but temporary interruptions of onboard Global Navigation Satellite Systems (GNSS) observations can degrade orbit…",
-      "authors": [
-        "Dingyi Liu",
-        "Chuntao Chang",
-        "Longjiang Li",
-        "Jinglei Zhang",
-        "Ying Xu",
-        "Xiaoming Wang"
-      ],
-      "venue": "Electronics",
       "ingestedAt": "2026-10-02T17:53:50.349Z",
       "orgId": "chinese academy of sciences",
       "relevanceScore": 0.6
@@ -48366,14 +48133,7 @@
       "date": "2026-10-01",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260296682",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "WALTON, Cody",
-        "KANJI, Shahil Salim",
-        "HONEYBROWN, Michael Robert",
-        "BOERMANS, Lucas"
-      ],
       "classification": "B64G1/52, B64G1/6464, B64G4/00, B64G1/2222, B64G2004/005, H01R13/5213",
-      "abstract": "[0000]    A cover apparatus and cover system for protecting a vulnerable component in space from environmental damage is provided. The cover apparatus includes a cover that rotates about a pivot point between a closed position and an open…",
       "ingestedAt": "2026-10-02T22:26:45.624Z",
       "orgId": "macdonald dettwiler and associates",
       "relevanceScore": 0.85
@@ -48389,14 +48149,7 @@
       "date": "2026-10-01",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260295868",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "EDWARDS, John Duncan",
-        "BASSALIOUS, Mina",
-        "JOVANOVIC, Nebojsa",
-        "NARRA, Bala Krishna"
-      ],
       "classification": "B25J15/0433, B64G1/6464, B64G1/6462, B64G2004/005",
-      "abstract": "A system and method for capturing a grapple fixture as part of a separable robotic interface is provided. The system includes: a probe capture system for grappling a probe of the grapple fixture, comprising: an outer nested component and…",
       "ingestedAt": "2026-10-02T22:26:45.624Z",
       "orgId": "macdonald dettwiler and associates",
       "relevanceScore": 0.85
@@ -48412,13 +48165,7 @@
       "date": "2026-10-01",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260300583",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "EL SAMID, Nader Abu",
-        "PANKOV, Taras",
-        "AHMAD, Usman"
-      ],
       "classification": "B25J9/1671, B64G1/244, B64G4/00, G06F30/17, G06F30/27, G06N3/02, G06N3/045, G06N3/08, G06N3/084, G06N3/092, B64G2004/005",
-      "abstract": "A computer system for modeling dynamics of a space robotic system is provided. The system includes a simulator module for simulating dynamics of at least one dynamical system, the simulator module including a dynamics engine module and a…",
       "ingestedAt": "2026-10-02T22:26:45.624Z",
       "orgId": "macdonald dettwiler and associates",
       "relevanceScore": 0.85
@@ -48434,12 +48181,7 @@
       "date": "2026-10-01",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260296679",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "Baker, James Dwight",
-        "Rowley, Mark David"
-      ],
       "classification": "B64G1/002, B64G1/10, B64G1/2225, B64G1/2229, B64G1/641, B64G1/642, B64G1/643, B64G1/644",
-      "abstract": "[0000]    An adapter system for a CubeSat deployer is a system that enables a CubeSat to be transported by any CubeSat deployer even if the CubeSat specifications do not match the CubeSat deployer specifications. The system includes one or…",
       "ingestedAt": "2026-10-02T22:26:45.624Z",
       "orgId": "arrow science and technology",
       "relevanceScore": 0.85
@@ -48455,17 +48197,7 @@
       "date": "2026-10-01",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260296680",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "MARK, Kevin R.",
-        "JENS, Elizabeth",
-        "TIMMONS, Cory A.",
-        "STEWART, Maggie M.",
-        "BALZER, Mark A.",
-        "PICHA, Frank Q.",
-        "PARKER, J. Morgan"
-      ],
       "classification": "B64G1/402, F16K1/12, F16K1/123, F16K1/126, F16K1/36, F16K1/38, F16K1/54, F16K3/24, F16K3/26, F16K3/265, F16K39/022",
-      "abstract": "[0000]    A small thruster throttle valve (STTV) assembly for fluid modulation is presented. The STTV assembly includes a housing defining a cavitating venturi and a modulating pintle configured for linear translation along a centerline to…",
       "ingestedAt": "2026-10-02T22:26:45.624Z",
       "orgId": "california institute of technology",
       "relevanceScore": 0.85
@@ -48481,12 +48213,7 @@
       "date": "2026-10-01",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260296681",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "Gasowski, Cezary",
-        "Kallas, Krzysztof"
-      ],
       "classification": "B32B1/00, B32B9/007, B32B9/04, B64G1/2225, B64G1/50, B64G1/503, B64G1/58, B32B2307/302, B32B2605/18",
-      "abstract": "[0000]    The invention comprises a radiator for the dissipation of heat from a spacecraft in outer space that comprises radiator panel B made of a sheet of composite material that has an arc- or C channel-shaped cross-section and consists…",
       "ingestedAt": "2026-10-02T22:26:45.624Z",
       "orgId": "gasowski cezary",
       "relevanceScore": 0.85
@@ -48502,12 +48229,7 @@
       "date": "2026-10-01",
       "url": "https://worldwide.espacenet.com/patent/search?q=US20260296678",
       "countryEvidence": "EPO filing country US",
-      "authors": [
-        "O'Hara, IV, William Joseph",
-        "Drever, Michael Gerry"
-      ],
       "classification": "B64G1/12, B64G1/2226, B64G1/2227, B64G1/223, B64G1/46, B64G1/60, B64G99/00",
-      "abstract": "[0000]    Habitats with inflatable hardshell modules are disclosed. In one aspect, a deployable habitat includes a main body and a habitat module coupled to the main body. The habitat module includes a plurality of nested hardshells. The…",
       "ingestedAt": "2026-10-02T22:26:45.624Z",
       "orgId": "blue origin manufacturing",
       "relevanceScore": 0.85
@@ -48892,10 +48614,6 @@
       "url": "https://doi.org/10.1016/s0262-4079(26)01563-0",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Matthew Sparkes"
-      ],
-      "venue": "The New Scientist",
       "ingestedAt": "2026-10-03T16:15:54.280Z",
       "relevanceScore": 0.6
     },
@@ -48911,13 +48629,6 @@
       "url": "https://doi.org/10.1016/j.fpc.2026.10.003",
       "countryEvidence": "institution country codes [PL, DE, PL] → PL",
       "citations": 0,
-      "abstract": "Thermobaric explosives derive their effectiveness from energy release during both anaerobic reactions in expanding detonation products and aerobic combustion involving atmospheric oxygen. Researchers have proposed numerous alternatives to…",
-      "authors": [
-        "Stanisław Cudziło",
-        "Thomas Matthias Klapötke",
-        "Dominika Lewczuk"
-      ],
-      "venue": "FirePhysChem",
       "collaboratingCountries": [
         "DE",
         "PL"
@@ -48963,13 +48674,6 @@
       "url": "https://doi.org/10.1016/j.fpc.2026.10.002",
       "countryEvidence": "institution country codes [IN, IN, IN] → IN",
       "citations": 0,
-      "abstract": "The research presented the hypergolicity of a paraffin-based hybrid solid fuel with biomass based additive and demonstrated the feasibility of using it in combination with rocket-grade hydrogen peroxide as an oxidizer. Corn cob biomass was…",
-      "authors": [
-        "Nitesh Kumar",
-        "Rajiv Kumar",
-        "Shelly Biswas"
-      ],
-      "venue": "FirePhysChem",
       "ingestedAt": "2026-10-03T16:15:54.280Z",
       "orgId": "birla institute of technology mesra",
       "relevanceScore": 0.6
@@ -48986,15 +48690,6 @@
       "url": "https://doi.org/10.1016/j.ast.2026.113969",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Yang Rao",
-        "Baoyi Cui",
-        "Panxing Huang",
-        "Youmin Gong",
-        "Jie Mei",
-        "Guangfu Ma"
-      ],
-      "venue": "Aerospace Science and Technology",
       "ingestedAt": "2026-10-03T16:15:54.280Z",
       "orgId": "harbin institute of technology",
       "relevanceScore": 0.6
@@ -49036,15 +48731,6 @@
       "url": "https://doi.org/10.1016/j.dsp.2026.106540",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Xianlei Song",
-        "Bihai Ling",
-        "Fanglin Gu",
-        "Guangda Li",
-        "Jun Xiong",
-        "Haitao Zhao"
-      ],
-      "venue": "Digital Signal Processing",
       "ingestedAt": "2026-10-03T16:15:54.280Z",
       "orgId": "national university of defense technology",
       "relevanceScore": 0.6
@@ -49089,16 +48775,6 @@
       "url": "https://doi.org/10.1016/j.ast.2026.113957",
       "countryEvidence": "institution country codes [IT, IT, IT, IT, IT, IT, IT, IT] → IT",
       "citations": 0,
-      "abstract": "The rapid growth of satellite constellations is pushing mission control toward automated Prognostics and Health Management (PHM), yet objective evaluation of anomaly detection methods has long been limited by the scarcity of labeled…",
-      "authors": [
-        "Lorenzo Brancato",
-        "Alessandro Lucchetti",
-        "Yu Kimura",
-        "Noriyasu Omata",
-        "Marco Giglio",
-        "Seiji Tsutsumi"
-      ],
-      "venue": "Aerospace Science and Technology",
       "ingestedAt": "2026-10-03T16:15:54.280Z",
       "orgId": "ospedale san giuseppe",
       "relevanceScore": 0.6
@@ -49115,16 +48791,6 @@
       "url": "https://doi.org/10.3390/aerospace13100898",
       "countryEvidence": "institution country codes [TH, TH, TH, TH, TH, TH] → TH",
       "citations": 0,
-      "abstract": "Hydrogen peroxide (H2O2) is a promising green propellant for CubeSat propulsion and is compatible with both monopropellant and hybrid propulsion systems. This study investigates the application of silver-coated Triply Periodic Minimal…",
-      "authors": [
-        "Pitipat Parittothok",
-        "S Modechang",
-        "P Chiewchanchang",
-        "Nawaphat Thaiseeharach",
-        "Khasemsak Leelaroj",
-        "Jakrapop Wongwiwat"
-      ],
-      "venue": "Aerospace",
       "ingestedAt": "2026-10-03T16:15:54.280Z",
       "orgId": "king mongkut s university of technology thonburi",
       "relevanceScore": 0.6
@@ -49141,13 +48807,6 @@
       "url": "https://doi.org/10.1007/s40430-026-06876-8",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Wenyu Cai",
-        "华展弘",
-        "Hao Chen",
-        "Zhan Wang"
-      ],
-      "venue": "Journal of the Brazilian Society of Mechanical Sciences and Engineering",
       "ingestedAt": "2026-10-03T16:15:54.280Z",
       "orgId": "hangzhou dianzi university",
       "relevanceScore": 0.6
@@ -49164,16 +48823,6 @@
       "url": "https://doi.org/10.1002/rar2.70615",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "ABSTRACT Dihydroxylammonium 5,5′‐bistetrazole‐1,1′‐diolate (TKX‐50) is a promising energetic material that possesses both exceptional energy density and low sensitivity. Nevertheless, its application is hindered by incomplete pyrolysis…",
-      "authors": [
-        "Jingwen Chen",
-        "Yong Kou",
-        "Qiangqiang Lu",
-        "Hongfeng Ji",
-        "Dongqi Liu",
-        "Xiaojun Feng"
-      ],
-      "venue": "Rare Metals",
       "ingestedAt": "2026-10-03T16:15:54.280Z",
       "orgId": "nanjing university of science and technology",
       "relevanceScore": 0.6
@@ -49432,10 +49081,6 @@
       "url": "https://doi.org/10.1007/s11107-026-01060-3",
       "countryEvidence": "institution country codes [IN] → IN",
       "citations": 0,
-      "authors": [
-        "Abhijeet Upadhya"
-      ],
-      "venue": "Photonic Network Communications",
       "ingestedAt": "2026-10-04T12:21:14.567Z",
       "orgId": "jaypee institute of information technology",
       "relevanceScore": 0.6
@@ -49452,15 +49097,6 @@
       "url": "https://doi.org/10.1016/j.ast.2026.113980",
       "countryEvidence": "institution country codes [US, US, US, US] → US",
       "citations": 0,
-      "authors": [
-        "Gabriel B. Goodwin",
-        "Ryan D. DeBoskey",
-        "David A. Kessler",
-        "Luca Macarie",
-        "William C. B. Senior",
-        "Carson D. Slabaugh"
-      ],
-      "venue": "Aerospace Science and Technology",
       "ingestedAt": "2026-10-04T12:21:14.567Z",
       "orgId": "united states naval research laboratory",
       "relevanceScore": 0.6
@@ -49477,15 +49113,6 @@
       "url": "https://doi.org/10.1007/s40430-026-06723-w",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Feng Guo",
-        "Hongsheng Li",
-        "Gang Cheng",
-        "Botao Li",
-        "Shuaishuai Zhu",
-        "Kai Qiao"
-      ],
-      "venue": "Journal of the Brazilian Society of Mechanical Sciences and Engineering",
       "ingestedAt": "2026-10-04T12:21:14.567Z",
       "orgId": "xuzhou university of technology",
       "relevanceScore": 0.6
@@ -49502,16 +49129,6 @@
       "url": "https://doi.org/10.1016/j.enmf.2026.09.009",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Water suspension granulation is a key route for preparing ultrafine hexanitrostilbene (HNS)-based polymer-bonded explosive (PBX) molding powders. However, the microstructural evolution during this process remains unclear. In this study,…",
-      "authors": [
-        "Yu Luo",
-        "Chengcheng Zeng",
-        "Bo Jin",
-        "Jin-jiang Xu",
-        "Shichun Li",
-        "Haobin Zhang"
-      ],
-      "venue": "Energetic Materials Frontiers",
       "ingestedAt": "2026-10-04T12:21:14.567Z",
       "orgId": "china academy of engineering physics",
       "relevanceScore": 0.6
@@ -50308,16 +49925,6 @@
       "url": "https://doi.org/10.1051/0004-6361/202661440",
       "countryEvidence": "institution country codes [FR, FR, FR, FR, DE, CL, CZ, US, US, US, FR, FR] → FR",
       "citations": 0,
-      "abstract": "Context. Space missions to near-Earth objects (NEOs) provide remarkable opportunities to study and characterise their physical and compositional properties in detail. Interpreting these results in a broader context requires knowledge of…",
-      "authors": [
-        "P.N. Simon",
-        "Pierre Vernazza",
-        "Michaël Marsset",
-        "M. Brož",
-        "R. P. Binzel",
-        "F. E. DeMeo"
-      ],
-      "venue": "Astronomy and Astrophysics",
       "collaboratingCountries": [
         "CL",
         "CZ",
@@ -50737,14 +50344,6 @@
       "url": "https://doi.org/10.1063/5.0344579",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Among other important considerations in rocket nozzle design, the geometry limitations remained a big challenge. The geometry constraint imposed by the throat section can greatly influence the effects of flow choking, pressure profiles,…",
-      "authors": [
-        "Muhammad Arif",
-        "Xiaobing Zhang",
-        "Muhammad Haseeb",
-        "Sinha Nawaz"
-      ],
-      "venue": "Physics of Fluids",
       "ingestedAt": "2026-10-06T13:16:38.698Z",
       "orgId": "nanjing university of science and technology",
       "relevanceScore": 0.6
@@ -50761,16 +50360,6 @@
       "url": "https://doi.org/10.1063/5.0345140",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "In a liquid–liquid coaxial dual-swirl injector, the tangential-orifice diameters affect the tangential-entry area, pressure drop, swirl strength, liquid-sheet momentum balance, and injector dynamic response, thereby influencing combustion…",
-      "authors": [
-        "Kaiqi Yang",
-        "Yadong Yao",
-        "Wei Cao",
-        "Futao Gu",
-        "Kaiyuan Cai",
-        "Yiheng Tong"
-      ],
-      "venue": "Physics of Fluids",
       "ingestedAt": "2026-10-06T13:16:38.698Z",
       "orgId": "space engineering university",
       "relevanceScore": 0.6
@@ -50787,16 +50376,6 @@
       "url": "https://doi.org/10.1063/5.0340533",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Thermochemical non-equilibrium effects directly influence temperature and species distributions in rocket exhaust plumes. However, studies focusing on the thermochemical non-equilibrium effects in rocket plumes are limited. This study…",
-      "authors": [
-        "Wenqiang Gao",
-        "Youhong Yuan",
-        "Ao Sun",
-        "Zengjie Zhou",
-        "Hui Wang",
-        "Qinglin Niu"
-      ],
-      "venue": "Physics of Fluids",
       "ingestedAt": "2026-10-06T13:16:38.698Z",
       "orgId": "north university of china",
       "relevanceScore": 0.6
@@ -50813,12 +50392,6 @@
       "url": "https://doi.org/10.1007/s10569-026-10334-x",
       "countryEvidence": "institution country codes [US, US] → US",
       "citations": 0,
-      "abstract": "Abstract Low lunar orbits that persist over a long duration without impacting the Moon continue to interest the astrodynamics community for trajectory design and space situational awareness. To support exploratory analysis of these low…",
-      "authors": [
-        "Natasha Bosanac",
-        "Giuliana Elena Miceli"
-      ],
-      "venue": "Celestial Mechanics and Dynamical Astronomy",
       "ingestedAt": "2026-10-06T13:16:38.698Z",
       "orgId": "university of colorado boulder",
       "relevanceScore": 0.6
@@ -50860,15 +50433,6 @@
       "url": "https://doi.org/10.3847/psj/aea848",
       "countryEvidence": "institution country codes [TW, TW, TW, US, TW, TW, TW] → TW",
       "citations": 0,
-      "abstract": "Abstract The Saturnian rings are continuously bombarded by interplanetary dust, which delivers exogenic material, generates impact ejecta, and contributes to the dynamical and compositional evolution of the rings. Recent Cassini Cosmic…",
-      "authors": [
-        "Ian-Lin Lai",
-        "W. L. Tseng",
-        "Hsiang‐Wen Hsu",
-        "H. H. Shih",
-        "W.-H. Ip"
-      ],
-      "venue": "The Planetary Science Journal",
       "collaboratingCountries": [
         "TW",
         "US"
@@ -50889,14 +50453,6 @@
       "url": "https://doi.org/10.3847/psj/aea569",
       "countryEvidence": "institution country codes [GB, GB, GB, GB] → GB",
       "citations": 0,
-      "abstract": "Abstract Small solar system bodies are often geologically complex rubble-pile aggregates defined by stochastic internal heterogeneity, yet current modeling paradigms typically rely on boundary representations or uniform-density…",
-      "authors": [
-        "William Hickmott",
-        "Jiafeng Zhou",
-        "Stefania Soldini",
-        "Kai F. Hoettges"
-      ],
-      "venue": "The Planetary Science Journal",
       "ingestedAt": "2026-10-06T13:16:38.698Z",
       "orgId": "university of liverpool",
       "relevanceScore": 0.6
@@ -50913,15 +50469,6 @@
       "url": "https://doi.org/10.1016/j.ast.2026.113961",
       "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US] → US",
       "citations": 0,
-      "authors": [
-        "Vincent A. Onoja",
-        "Keerthan Ganeshan",
-        "Daniel R. Cuppoletti",
-        "Tony Ryu",
-        "David Darmofal",
-        "Marshall C. Galbraith"
-      ],
-      "venue": "Aerospace Science and Technology",
       "ingestedAt": "2026-10-06T13:16:38.698Z",
       "orgId": "massachusetts institute of technology",
       "relevanceScore": 0.6
@@ -50938,12 +50485,6 @@
       "url": "https://doi.org/10.53364/24138614_2026_42_3_3",
       "countryEvidence": "institution country codes [KZ, KZ] → KZ",
       "citations": 0,
-      "abstract": "Шағын ғарыш аппараттары, әсіресе CubeSat тәрізді наноспутниктер, шектеулі өлшемдері мен қуат көздерінің аздығына байланысты энергия балансын сақтау мәселесіне жиі тап болады. Мұндай аппараттардың негізгі артықшылығы – олардың салыстырмалы…",
-      "authors": [
-        "А.Б. Саурбекова",
-        "Ә.С. Ғұсман"
-      ],
-      "venue": "Вестник Академии гражданской авиации",
       "ingestedAt": "2026-10-06T13:16:38.698Z",
       "orgId": "almaty university of power engineering and telecommunications",
       "relevanceScore": 0.6
@@ -50960,12 +50501,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.09.080",
       "countryEvidence": "institution country codes [IT, IT] → IT",
       "citations": 0,
-      "abstract": "Light curve observations of space debris often reveal either periodic brightness variations or highly irregular trends, reflecting the wide range of attitude states in which these objects can be observed. Based on their rotational…",
-      "authors": [
-        "Lorenzo Cimino",
-        "Fabrizio Piergentili"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-06T13:16:38.698Z",
       "orgId": "sapienza university of rome",
       "relevanceScore": 0.6
@@ -50982,16 +50517,6 @@
       "url": "https://doi.org/10.1007/s11071-026-13037-y",
       "countryEvidence": "institution country codes [IT, FR, FR, FR, IT, IT] → IT",
       "citations": 0,
-      "abstract": "Abstract The growing complexity of modern space missions calls for guidance and targeting methods that are both robust and computationally efficient. This paper introduces a sample-based nonlinear guidance approach that combines…",
-      "authors": [
-        "Andrea Jimmy Pacursa",
-        "Lorenzo Bucci",
-        "Alessandro Masat",
-        "Andrea Pasquale",
-        "Alessandro Martinelli",
-        "Paolo Lunghi"
-      ],
-      "venue": "Nonlinear Dynamics",
       "collaboratingCountries": [
         "FR",
         "IT"
@@ -51012,10 +50537,6 @@
       "url": "https://doi.org/10.1007/s10569-026-10335-w",
       "countryEvidence": "institution country codes [IT] → IT",
       "citations": 0,
-      "authors": [
-        "Giacomo Tommei"
-      ],
-      "venue": "Celestial Mechanics and Dynamical Astronomy",
       "ingestedAt": "2026-10-06T13:16:38.698Z",
       "orgId": "university of pisa",
       "relevanceScore": 0.6
@@ -51451,7 +50972,6 @@
       "url": "https://doi.org/10.47287/cen.614802.reactions",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "venue": "Chemical & Engineering News",
       "ingestedAt": "2026-10-06T20:45:27.505Z",
       "relevanceScore": 0.6
     },
@@ -56796,11 +56316,6 @@
       "url": "https://doi.org/10.33166/aetic.2026.04.002",
       "countryEvidence": "institution country codes [CN] → CN",
       "citations": 0,
-      "abstract": "Unmanned Aerial Vehicle (UAV) cluster communication networks play a vital role in Space-Air-Ground Integrated Networks (SAGIN), offering flexible deployment and high mobility for emergency communications, disaster relief, and edge…",
-      "authors": [
-        "Fan Zhou"
-      ],
-      "venue": "Annals of Emerging Technologies in Computing",
       "ingestedAt": "2026-10-07T19:00:08.102Z",
       "orgId": "urban vocational college of sichuan",
       "relevanceScore": 0.6
@@ -56817,12 +56332,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.09.091",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Zi-Jie Ni",
-        "Mingjiang Zhang",
-        "Ying-Ji Yuan"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-07T19:00:08.102Z",
       "orgId": "university of science and technology of china",
       "relevanceScore": 0.6
@@ -56863,15 +56372,6 @@
       "url": "https://doi.org/10.1007/s10291-026-02151-4",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Zhixin Yang",
-        "Zhicheng Zhang",
-        "Feifei Tang",
-        "Hui Liu",
-        "Bin Wang",
-        "Xiangqiang Zeng"
-      ],
-      "venue": "GPS Solutions",
       "ingestedAt": "2026-10-07T19:00:08.102Z",
       "orgId": "chongqing jiaotong university",
       "relevanceScore": 0.6
@@ -56913,12 +56413,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.09.086",
       "countryEvidence": "institution country codes [FR, FR, FR, FR, FR, FR, FR] → FR",
       "citations": 0,
-      "abstract": "The establishment of electric plasma thrusters as the main solution to perform propulsion tasks onboard satellites introduces the need for careful investigation of interactions between the spacecraft components and the plume of the…",
-      "authors": [
-        "Luca Chiabò",
-        "Sebastien L. G. Hess"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-07T19:00:08.102Z",
       "orgId": "office national d études et de recherches aérospatiales",
       "relevanceScore": 0.6
@@ -56982,13 +56476,6 @@
       "url": "https://doi.org/10.1134/s2070048226700304",
       "countryEvidence": "institution country codes [RU, RU, RU, RU] → RU",
       "citations": 0,
-      "abstract": "Abstract This paper aims to determine the weighting coefficients of the particle swarm optimization (PSO) algorithm to provide the convergence to the minimum of the cost function in the time-optimal spacecraft reorientation problem. The…",
-      "authors": [
-        "G. R. Makarov",
-        "Stepan Sergeevich Tkachev",
-        "A.S. Drobysheva"
-      ],
-      "venue": "Mathematical Models and Computer Simulations",
       "ingestedAt": "2026-10-07T19:00:08.102Z",
       "orgId": "russian academy of sciences",
       "relevanceScore": 0.6
@@ -57005,13 +56492,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.09.087",
       "countryEvidence": "institution country codes [JP, JP, AU] → JP",
       "citations": 0,
-      "abstract": "The increasing amount of space debris poses a significant threat to the long-term sustainability of space activities, necessitating effective debris-removal methods. A major challenge in active debris removal is detumbling uncooperative…",
-      "authors": [
-        "Hirohisa Kojima",
-        "Sajjad Keshtkar",
-        "Pavel M. Trivailo"
-      ],
-      "venue": "Advances in Space Research",
       "collaboratingCountries": [
         "AU",
         "JP"
@@ -57032,15 +56512,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.09.085",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Biao Wang",
-        "Meihua Fang",
-        "Hongtao Zhou",
-        "Jiangxianze Zhao",
-        "Anqin Chen",
-        "Qian Ye"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-07T19:00:08.102Z",
       "orgId": "nanjing university of aeronautics and astronautics",
       "relevanceScore": 0.6
@@ -58000,15 +57471,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.010",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Tao Geng",
-        "Feng Xiong",
-        "Zhang Chao",
-        "Qiang Chai",
-        "Hanlin Chen",
-        "Kun Yan"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-08T19:04:58.297Z",
       "orgId": "wuhan university",
       "relevanceScore": 0.6
@@ -58025,16 +57487,6 @@
       "url": "https://doi.org/10.1016/j.icte.2026.09.019",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Massive multiple-input multiple-output (MIMO) low Earth orbit (LEO) satellite communications suffer from non-stationary channels, leading to rapidly outdated instantaneous channel state information (CSI) and high pilot overhead. To tackle…",
-      "authors": [
-        "Huibin Liang",
-        "Chuanpeng Xu",
-        "Yunchao Song",
-        "Chen Liu",
-        "Xinting Song",
-        "Feng Shen"
-      ],
-      "venue": "ICT Express",
       "ingestedAt": "2026-10-08T19:04:58.297Z",
       "orgId": "nanjing university of posts and telecommunications",
       "relevanceScore": 0.6
@@ -58730,13 +58182,6 @@
       "url": "https://doi.org/10.1016/j.actaastro.2026.10.006",
       "countryEvidence": "institution country codes [IT, IT, IT] → IT",
       "citations": 0,
-      "abstract": "In recent years, on-orbit servicing has assumed a relevant position within the space industry, with agencies, such as the Italian Space Agency (ASI), and companies, i.e. Orbit Fab, expecting on-orbit refueling to be the next breakthrough…",
-      "authors": [
-        "Pietro Verga",
-        "Emanuele Casciaro",
-        "Paolo Bettini"
-      ],
-      "venue": "Acta Astronautica",
       "ingestedAt": "2026-10-09T10:41:42.603Z",
       "orgId": "politecnico di milano",
       "relevanceScore": 0.6
@@ -58753,13 +58198,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.016",
       "countryEvidence": "institution country codes [RU, CN, CN, RU, CN, RU] → RU",
       "citations": 0,
-      "authors": [
-        "Hang Wu",
-        "Yixin Huang",
-        "Shufan Wu",
-        "Vladimir Yu. Razoumny"
-      ],
-      "venue": "Advances in Space Research",
       "collaboratingCountries": [
         "CN",
         "RU"
@@ -58780,13 +58218,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.015",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Shi Qiu",
-        "Haihan Zhao",
-        "Xibin Cao",
-        "Longwei Xu"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-09T10:41:42.603Z",
       "orgId": "harbin institute of technology",
       "relevanceScore": 0.6
@@ -58803,13 +58234,6 @@
       "url": "https://doi.org/10.1109/mcs.2026.3717511",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Louis D. Albright",
-        "Richard S. Gates",
-        "Kostas G. Arvanitis",
-        "Alan E. Drysdale"
-      ],
-      "venue": "IEEE Control Systems",
       "ingestedAt": "2026-10-09T10:41:42.603Z",
       "relevanceScore": 0.6
     },
@@ -58825,13 +58249,6 @@
       "url": "https://doi.org/10.1007/s10509-026-04650-9",
       "countryEvidence": "institution country codes [CN, CN, CN, MO, CN, MO, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Linzhi Meng",
-        "Xingyu Zhou",
-        "Dong Qiao",
-        "Xiangyu Li"
-      ],
-      "venue": "Astrophysics and Space Science",
       "collaboratingCountries": [
         "CN",
         "MO"
@@ -59703,16 +59120,6 @@
       "url": "https://doi.org/10.1088/1742-6596/3330/1/012021",
       "countryEvidence": "institution country codes [CN, CN] → CN",
       "citations": 0,
-      "abstract": "Abstract With the rapid development of the commercial space industry, the frequency of rocket launch missions has increased significantly, and large-scale and normalized launches have become the mainstream trend in the aerospace industry.…",
-      "authors": [
-        "Xun Wen",
-        "Luo Guanghua",
-        "Zhenhua Wang",
-        "Hua Zhang",
-        "Zigang Niu",
-        "Tianshu Cai"
-      ],
-      "venue": "Journal of Physics Conference Series",
       "ingestedAt": "2026-10-10T12:26:27.819Z",
       "orgId": "china academy of space technology",
       "relevanceScore": 0.6
@@ -59729,10 +59136,6 @@
       "url": "https://doi.org/10.1016/s0262-4079(26)01602-7",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Jonathan O'Callaghan"
-      ],
-      "venue": "The New Scientist",
       "ingestedAt": "2026-10-10T12:26:27.819Z",
       "relevanceScore": 0.6
     },
@@ -59748,16 +59151,6 @@
       "url": "https://doi.org/10.1515/kern-2026-0081",
       "countryEvidence": "institution country codes [PL, PL, NL, DE, BR, DE, CZ, CN, DE, CZ] → DE",
       "citations": 0,
-      "abstract": "Abstract This storytelling overview focuses on technology, physics, strategy, the current status and the next steps towards human space transportation to Mars including the return to Earth, primarily carried out by 1 MW el class Nuclear…",
-      "authors": [
-        "Frank Jansen",
-        "M. Banaszkiewicz",
-        "Davar Feili",
-        "Franklin Chang-Díaz",
-        "Oliver Funke",
-        "Lamartine Nogueira Frutuoso Guimarães"
-      ],
-      "venue": "Kerntechnik",
       "collaboratingCountries": [
         "BR",
         "CN",
@@ -59807,15 +59200,6 @@
       "url": "https://doi.org/10.1016/j.preteyeres.2026.101535",
       "countryEvidence": "institution country codes [US, US, US, US, US, GB, US, US, US, US, US, US, US, US, US, US, US, US, US, US, GB, IE, US, US, US, US, US, US, US, US, US, US, US, US] → US",
       "citations": 0,
-      "authors": [
-        "Rohan Gupta",
-        "Roshan Dongre",
-        "William Langston",
-        "Brooke Stephanian",
-        "Abraham Alsawaf",
-        "Nicholas Panzo"
-      ],
-      "venue": "Progress in Retinal and Eye Research",
       "collaboratingCountries": [
         "GB",
         "IE",
@@ -59837,10 +59221,6 @@
       "url": "https://doi.org/10.55041/ijsrem.ncet022",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Anuprita P. Gawande"
-      ],
-      "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
       "ingestedAt": "2026-10-10T12:26:27.819Z",
       "relevanceScore": 0.6
     },
@@ -59856,11 +59236,6 @@
       "url": "https://doi.org/10.59231/sari7988",
       "countryEvidence": "institution country codes [IN] → IN",
       "citations": 0,
-      "abstract": "अंतरिक्ष मलबे (Space Debris) की समस्या आज केवल एक तकनीकी चुनौती नहीं रही, बल्कि यह एक गंभीर पर्यावरणीय संकट, एक जटिल कानूनी शून्यता और एक तीव्र भू-राजनीतिक प्रतिस्पर्धा का प्रतीक बन चुकी है। यूरोपीय अंतरिक्ष एजेंसी (ESA) की Space…",
-      "authors": [
-        "Karan Karan"
-      ],
-      "venue": "Shodh Sari-An International Multidisciplinary Journal",
       "ingestedAt": "2026-10-10T12:26:27.819Z",
       "orgId": "baba mastnath university",
       "relevanceScore": 0.6
@@ -60119,16 +59494,6 @@
       "url": "https://doi.org/10.1029/2026sw005147",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Abstract Thermospheric density is a critical parameter for low Earth orbit satellite applications, including orbit prediction, collision risk assessment, and atmospheric drag analysis. However, empirical atmospheric density models exhibit…",
-      "authors": [
-        "Weirong Huang",
-        "Shengfu Xia",
-        "Jiabao Sun",
-        "Xianglei ZHAO",
-        "Xiangxu Lei",
-        "Guangyu Zhao"
-      ],
-      "venue": "Space Weather",
       "ingestedAt": "2026-10-11T12:40:15.925Z",
       "orgId": "shandong university of technology",
       "relevanceScore": 0.6
@@ -60145,16 +59510,6 @@
       "url": "https://doi.org/10.1029/2026je009762",
       "countryEvidence": "institution country codes [GB, US, DE, US, US, US, US, US, US] → US",
       "citations": 0,
-      "abstract": "Abstract During their orbits of the Moon in 1972, Apollo astronauts reported three impact flashes, associated with meteoroids striking the surface and vaporizing. We examined data from the Apollo seismic network to investigate whether…",
-      "authors": [
-        "Benjamin A. Fernando",
-        "Nicholas Charles Schmerr",
-        "Detlef Koschny",
-        "N. E. Petro",
-        "R. Prabhakhar",
-        "A. N. Deutsch"
-      ],
-      "venue": "Journal of Geophysical Research Planets",
       "collaboratingCountries": [
         "DE",
         "GB",
@@ -60306,14 +59661,6 @@
       "url": "https://doi.org/10.55041/ijsrem67851",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Sandhyarani Madhukar Biradar",
-        "Atharv Mahadev Bhosale",
-        "Mr. Waghmode Mahesh Namdev",
-        "Jogeshwari Sachin Bhandare",
-        "Vaishanvi Mahadev Bhosale"
-      ],
-      "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
       "ingestedAt": "2026-10-12T14:50:32.670Z",
       "relevanceScore": 0.6
     },
@@ -60350,12 +59697,6 @@
       "url": "https://doi.org/10.21608/rijcs.2026.495666.1583",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "اهتمت الدراسة الحالية بالتعرف على دور التعاون الدولي في تشغيل الأقمار الصناعية في مكافحة الكوارث الطبيعية؛ مع التركيز على تحليل الأطر القانونية والتنظيمية والتقنية الحاكمة لهذا التعاون،واستكشاف مدى إسهام الأقمار الصناعية المدعومة بتقنيات…",
-      "authors": [
-        "أ.د غادة عامر",
-        "أ.نجوى أحمد عبد العاطي"
-      ],
-      "venue": "Mağallaẗ Rāyaẗ Al-Dawliyyaẗ Lil ʿulūm Al-Tiğāriyyaẗ",
       "ingestedAt": "2026-10-12T14:50:32.670Z",
       "relevanceScore": 0.6
     },
@@ -60861,11 +60202,6 @@
       "url": "https://doi.org/10.14324/111.444.2755-0877.2253",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "This is an accepted article with a DOI pre-assigned that is not yet published.Asteroid mining has increasingly attracted attention as a potential future source of critical minerals, particularly platinum-group metals (PGMs), due to…",
-      "authors": [
-        "Salman Maqubool Ansari"
-      ],
-      "venue": "UCL Journal of Economics",
       "ingestedAt": "2026-10-13T14:04:14.525Z",
       "relevanceScore": 0.6
     },
@@ -60881,14 +60217,6 @@
       "url": "https://doi.org/10.1016/j.lssr.2026.10.003",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Lei Zhao",
-        "Yuhan Dong",
-        "Xi Chen",
-        "Ruirui Yang",
-        "Dong Mi"
-      ],
-      "venue": "Life Sciences in Space Research",
       "ingestedAt": "2026-10-13T14:04:14.525Z",
       "orgId": "dalian maritime university",
       "relevanceScore": 0.6
@@ -60905,15 +60233,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.031",
       "countryEvidence": "institution country codes [DZ, DZ, DZ, DZ, DZ] → DZ",
       "citations": 0,
-      "authors": [
-        "Mohammed Amine Meghabber",
-        "Boualem Nasri",
-        "Youcef Bouziane",
-        "Youcef Benabdellah",
-        "Fayçal Bouchiba",
-        "Djamel Eddine Baba Hamed"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-13T14:04:14.525Z",
       "orgId": "agence spatiale algérienne",
       "relevanceScore": 0.6
@@ -60930,12 +60249,6 @@
       "url": "https://doi.org/10.64771/ijesat.2026.v26.i10.3984",
       "countryEvidence": "institution country codes [IN, IN] → IN",
       "citations": 0,
-      "abstract": "Allocating spectrum and choosing transmit powers in a 6G network made up of several unmanned aerial vehicles (UAVs) is a coupled, non-convex problem.A recent two-stage remedy [1] first divides the band with a graphcolouring model that is…",
-      "authors": [
-        "Sana Sateesh",
-        "K Srinivasa Rao"
-      ],
-      "venue": "International journal of engineering science and advanced technology.",
       "ingestedAt": "2026-10-13T14:04:14.525Z",
       "orgId": "jawaharlal nehru technological university anantapur",
       "relevanceScore": 0.6
@@ -60952,14 +60265,6 @@
       "url": "https://doi.org/10.1016/j.paerosci.2026.101251",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Jianjun Wu",
-        "Yuwei Liu",
-        "Yuqiang Cheng",
-        "Yang Shuming",
-        "Yang Li"
-      ],
-      "venue": "Progress in Aerospace Sciences",
       "ingestedAt": "2026-10-13T14:04:14.525Z",
       "orgId": "national university of defense technology",
       "relevanceScore": 0.6
@@ -60976,11 +60281,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.033",
       "countryEvidence": "institution country codes [CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Shuhao Cui",
-        "Yue Wang"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-13T14:04:14.525Z",
       "orgId": "beihang university",
       "relevanceScore": 0.6
@@ -61046,16 +60346,6 @@
       "url": "https://doi.org/10.1016/j.dt.2026.09.007",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "The energy release and combustion behavior of aluminum-based energetic materials under sub-atmospheric pressure are critical for aerospace and high-altitude applications. However, a systematic understanding of how pressure regulates…",
-      "authors": [
-        "Buhao Zheng",
-        "Qizhen Zhang",
-        "Zehui Dai",
-        "Qianwen Jiang",
-        "Chunpei yu",
-        "He Cheng"
-      ],
-      "venue": "Defence Technology",
       "ingestedAt": "2026-10-13T14:04:14.525Z",
       "orgId": "nanjing university of science and technology",
       "relevanceScore": 0.6
@@ -61143,14 +60433,6 @@
       "url": "https://doi.org/10.1016/j.ast.2026.114038",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Jinyan Xue",
-        "Zhenyu Li",
-        "Zhongtao Zhang",
-        "Shuailong Zhao",
-        "Yasheng Zhang"
-      ],
-      "venue": "Aerospace Science and Technology",
       "ingestedAt": "2026-10-13T14:04:14.525Z",
       "orgId": "space engineering university",
       "relevanceScore": 0.6
@@ -61839,16 +61121,6 @@
       "url": "https://doi.org/10.1016/j.dt.2026.09.010",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Hypervelocity impacts (HVIs) from micrometeoroids and orbital debris (MMOD) are a primary cause of perforation and power-output degradation in on-orbit solar arrays. Understanding the effects of impact location on mechanical damage to cell…",
-      "authors": [
-        "Jianxiang Li",
-        "Feiyang Yu",
-        "Zhiyong Yin",
-        "Ying Chen",
-        "Xiaowei Chen",
-        "Xiangbiao Liao"
-      ],
-      "venue": "Defence Technology",
       "ingestedAt": "2026-10-14T19:55:44.329Z",
       "orgId": "beijing institute of technology",
       "relevanceScore": 0.6
@@ -61865,11 +61137,6 @@
       "url": "https://doi.org/10.59332/jbis-079-10-0390",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "Tipler [26] argued that self-replicating von Neumann probes traveling at 0.1c could colonize the entire Galaxy within ~108 years. However, reaching 0.1c remains far beyond demonstrated technology. We show that propulsion speed is not the…",
-      "authors": [
-        "SÉBASTIEN LOISEL"
-      ],
-      "venue": "Journal of the British Interplanetary Society",
       "ingestedAt": "2026-10-14T19:55:44.329Z",
       "relevanceScore": 0.6
     },
@@ -61909,16 +61176,6 @@
       "url": "https://doi.org/10.1016/j.cja.2026.104514",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Pose estimation of non-cooperative spacecraft is a key visual perception problem in space rendezvous and docking, on-orbit servicing, and debris removal. Monocular vision schemes have the advantages of simple configuration, low cost, and…",
-      "authors": [
-        "Xin ZENG",
-        "Hairong CHU",
-        "Guoliang Wu",
-        "Miao XU",
-        "Dong Zhang",
-        "Yuanfu Yuan"
-      ],
-      "venue": "Chinese Journal of Aeronautics",
       "ingestedAt": "2026-10-14T19:55:44.329Z",
       "orgId": "chinese academy of sciences",
       "relevanceScore": 0.6
@@ -61935,16 +61192,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.042",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "Earth sits inside a dynamic and active interplanetary space environment where the Sun’s atmosphere, the solar corona, continually expands through the inner heliosphere at supersonic speeds carrying with it the interplanetary magnetic field…",
-      "authors": [
-        "M. M. Bisi",
-        "M. M. Kuznetsova",
-        "Edmund M. Henley",
-        "A. Vourlidas",
-        "Martin Reiß",
-        "Sean Bruinsma"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-14T19:55:44.329Z",
       "relevanceScore": 0.6
     },
@@ -61985,14 +61232,6 @@
       "url": "https://doi.org/10.1134/s0038094626600824",
       "countryEvidence": "institution country codes [RU, RU, RU, RU] → RU",
       "citations": 0,
-      "abstract": "Abstract Suprathermal particles form in the Earth’s upper atmosphere with energies an order of magnitude greater than the average kinetic energy of surrounding gas particles. In the polar regions, the main mechanism for the formation of…",
-      "authors": [
-        "V. I. Shematovich",
-        "A. G. Zhilkin",
-        "G. N. Tsurikov",
-        "D. V. Bisikalo"
-      ],
-      "venue": "Solar System Research",
       "ingestedAt": "2026-10-14T19:55:44.329Z",
       "orgId": "institute of astronomy",
       "relevanceScore": 0.6
@@ -62009,13 +61248,6 @@
       "url": "https://doi.org/10.1016/j.actaastro.2026.10.005",
       "countryEvidence": "institution country codes [SE, SE, SE] → SE",
       "citations": 0,
-      "abstract": "The circular economy is gaining momentum among the space community since the rise of the new space era stresses the linearity of the industry. Spacecraft are made, launched, used, left in orbit, as debris, or deorbited, with most of their…",
-      "authors": [
-        "Margot Clauss",
-        "René Laufer",
-        "Anna Öhrwall Rönnbäck"
-      ],
-      "venue": "Acta Astronautica",
       "ingestedAt": "2026-10-14T19:55:44.329Z",
       "orgId": "luleå university of technology",
       "relevanceScore": 0.6
@@ -62506,14 +61738,6 @@
       "url": "https://doi.org/10.1016/j.icte.2026.10.003",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Evaporation duct can provide low-loss beyond-line-of-sight (BLoS) transmission opportunities over the sea. Its occurrence and duct height are predictable and relatively stable, but still exhibit inherent randomness for BLoS communication…",
-      "authors": [
-        "Bilian Xu",
-        "Yuzhen Wang",
-        "Jiancheng An",
-        "Ting Zhou"
-      ],
-      "venue": "ICT Express",
       "ingestedAt": "2026-10-15T14:39:48.863Z",
       "orgId": "shanghai university",
       "relevanceScore": 0.6
@@ -62530,15 +61754,6 @@
       "url": "https://doi.org/10.3724/zrht.1674-5825.2025087",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Kai FAN",
-        "Baoheng Qi",
-        "Mingkuan LIU",
-        "Qixiang DONG",
-        "Hui WANG",
-        "YingXia SUN"
-      ],
-      "venue": "Manned Spaceflight",
       "ingestedAt": "2026-10-15T14:39:48.863Z",
       "relevanceScore": 0.6
     },
@@ -62554,13 +61769,6 @@
       "url": "https://doi.org/10.1016/j.actaastro.2026.10.020",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "YiTong GUO",
-        "Rong Liang",
-        "Jiajia Yang",
-        "Dong Ming"
-      ],
-      "venue": "Acta Astronautica",
       "ingestedAt": "2026-10-15T14:39:48.863Z",
       "orgId": "tianjin university",
       "relevanceScore": 0.6
@@ -62577,16 +61785,6 @@
       "url": "https://doi.org/10.58210/rie3924",
       "countryEvidence": "institution country codes [BR, BR, BR, BR, BR, BR, BR] → BR",
       "citations": 0,
-      "abstract": "O presente artigo analisa os impactos da economia cislunar na reconfiguração geopolítica da Amazônia, destacando a centralidade dos minerais críticos nas cadeias globais de valor. Investiga-se como a crescente demanda por recursos…",
-      "authors": [
-        "Alcian Pereira de Souza",
-        "Danielle Costa de Souza Simas",
-        "Jeibson dos Santos Justiniano",
-        "Albefredo Melo de Souza",
-        "Vânia Maria do Perpétuo Socorro Marques Marinho",
-        "Luis Fabian Pereira Barbosa"
-      ],
-      "venue": "Revista Inclusiones",
       "ingestedAt": "2026-10-15T14:39:48.863Z",
       "orgId": "universidade do estado do amazonas",
       "relevanceScore": 0.6
@@ -62651,16 +61849,6 @@
       "url": "https://doi.org/10.1016/j.fmre.2026.09.016",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, US] → CN",
       "citations": 0,
-      "abstract": "ABSTRACT The second climax of satellite communication development dominated by low Earth orbit (LEO) constellations, has attracted broader attention and reached an unprecedented height compared with the first. Beyond connectivity, these…",
-      "authors": [
-        "Di Zhou",
-        "Min Sheng",
-        "Chenxi Bao",
-        "Jiandong Li",
-        "Dong Chen",
-        "Zhu Han"
-      ],
-      "venue": "Fundamental Research",
       "collaboratingCountries": [
         "CN",
         "US"
@@ -62681,10 +61869,6 @@
       "url": "https://doi.org/10.1016/j.jsse.2026.10.001",
       "countryEvidence": "institution country codes [RU] → RU",
       "citations": 0,
-      "authors": [
-        "Victoria V. Svotina"
-      ],
-      "venue": "Journal of Space Safety Engineering",
       "ingestedAt": "2026-10-15T14:39:48.863Z",
       "orgId": "moscow aviation institute",
       "relevanceScore": 0.6
@@ -62775,11 +61959,6 @@
       "url": "https://doi.org/10.3724/zrht.1674-5825.2025110",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Shuqi LI",
-        "Hongyuan MEI"
-      ],
-      "venue": "Manned Spaceflight",
       "ingestedAt": "2026-10-15T14:39:48.863Z",
       "relevanceScore": 0.6
     },
@@ -63460,16 +62639,6 @@
       "url": "https://doi.org/10.1088/1538-3873/aea598",
       "countryEvidence": "institution country codes [US, US, US, US, US, US] → US",
       "citations": 0,
-      "abstract": "Abstract Renewed interest in lunar exploration is creating a growing population of poorly tracked cislunar objects, some of which will ultimately impact the Moon. The ultimate fate of rocket upper stages or failed mission payloads is often…",
-      "authors": [
-        "Tanner S. Campbell",
-        "Adam Battle",
-        "Bill Gray",
-        "Juan A. Sanchez",
-        "David C. Cantillo",
-        "Lucille LeCorre"
-      ],
-      "venue": "Publications of the Astronomical Society of the Pacific",
       "ingestedAt": "2026-10-16T14:29:56.181Z",
       "orgId": "university of arizona",
       "relevanceScore": 0.6
@@ -63486,14 +62655,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.030",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Yingjie Wang",
-        "Shulong Li",
-        "Zixuan Zheng",
-        "Jianlin Chen",
-        "Jianping Yuan"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-16T14:29:56.181Z",
       "orgId": "northwestern polytechnical university",
       "relevanceScore": 0.6
@@ -63533,15 +62694,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.047",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Zihao Wang",
-        "Donghui Zhang",
-        "Qianqian Du",
-        "Yi Jiang",
-        "Jinchuan Yang",
-        "Qiguang Yang"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-16T14:29:56.181Z",
       "orgId": "chinese academy of sciences",
       "relevanceScore": 0.6
@@ -63558,10 +62710,6 @@
       "url": "https://doi.org/10.5988/jime.61.425",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Su-Yen Chang"
-      ],
-      "venue": "Marine Engineering",
       "ingestedAt": "2026-10-16T14:29:56.181Z",
       "orgId": "株式会社オルカ",
       "relevanceScore": 0.6
@@ -63578,10 +62726,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.048",
       "countryEvidence": "institution country codes [US] → US",
       "citations": 0,
-      "authors": [
-        "Margaret Ann Shea"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-16T14:29:56.181Z",
       "orgId": "united states air force research laboratory",
       "relevanceScore": 0.6
@@ -63598,11 +62742,6 @@
       "url": "https://doi.org/10.1007/s10584-026-04318-x",
       "countryEvidence": "institution country codes [US] → US",
       "citations": 0,
-      "abstract": "Abstract Growing interest in using stratospheric aerosol injection (SAI) to reduce the impacts of global warming has been matched by growing concerns about the approach. While much has been written about the challenges of governing SAI…",
-      "authors": [
-        "C. Andrew Miller"
-      ],
-      "venue": "Climatic Change",
       "ingestedAt": "2026-10-16T14:29:56.181Z",
       "orgId": "north carolina state university",
       "relevanceScore": 0.6
@@ -63619,16 +62758,6 @@
       "url": "https://doi.org/10.1029/2026ja035611",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Abstract Using GNSS‐TEC observations and the computerized ionospheric tomography (CIT) technique, we investigated the three‐dimensional structure and spatiotemporal evolution of the ionospheric electron density depletion induced by the…",
-      "authors": [
-        "Xiaolin Li",
-        "Ge Tian",
-        "Bo Xiong",
-        "Feng Ding",
-        "Ge Chen",
-        "Xiaochen Ren"
-      ],
-      "venue": "Journal of Geophysical Research Space Physics",
       "ingestedAt": "2026-10-16T14:29:56.181Z",
       "orgId": "north china electric power university",
       "relevanceScore": 0.6
@@ -63645,15 +62774,6 @@
       "url": "https://doi.org/10.1016/j.cja.2026.104529",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "For trajectory design and visiting sequence planning in low-thrust multi-asteroid exploration missions, this paper proposes an Enhanced Finite Fourier Series (E-FFS) method and integrates it with Beam Search (BS) algorithm to effectively…",
-      "authors": [
-        "Fan Wu",
-        "Yutong GUAN",
-        "Zichen Zhao",
-        "Ruichen Xi",
-        "Xinlong LE"
-      ],
-      "venue": "Chinese Journal of Aeronautics",
       "ingestedAt": "2026-10-16T14:29:56.181Z",
       "orgId": "harbin institute of technology",
       "relevanceScore": 0.6
@@ -64385,16 +63505,6 @@
       "url": "https://doi.org/10.1016/j.geog.2026.09.001",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Low Earth orbit (LEO) satellites have shown great potential for enhancing global navigation satellite system (GNSS)-based positioning, navigation, and timing (PNT) services because of their high orbital velocity and strong signal power.…",
-      "authors": [
-        "Shuang Sun",
-        "柴洪洲",
-        "Min Wang",
-        "Kaidi Jin",
-        "Changjian Liu",
-        "Yingdong Zhou"
-      ],
-      "venue": "Geodesy and Geodynamics",
       "ingestedAt": "2026-10-17T13:25:33.302Z",
       "orgId": "pla information engineering university",
       "relevanceScore": 0.6
@@ -64575,12 +63685,6 @@
       "url": "https://doi.org/10.3724/zrht.1674-5825.2026127",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Weifen HUANG",
-        "Dawei WU",
-        "Yusheng SHI"
-      ],
-      "venue": "Manned Spaceflight",
       "ingestedAt": "2026-10-18T13:42:46.166Z",
       "relevanceScore": 0.6
     },
@@ -64596,15 +63700,6 @@
       "url": "https://doi.org/10.3724/zrht.1674-5825.2026084",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Shenquan WANG",
-        "Chenyue Zhang",
-        "Qibo Peng",
-        "Xuejiao Yan",
-        "Dongming YE",
-        "Yajun KOU"
-      ],
-      "venue": "Manned Spaceflight",
       "ingestedAt": "2026-10-18T13:42:46.166Z",
       "relevanceScore": 0.6
     },
@@ -64620,10 +63715,6 @@
       "url": "https://doi.org/10.1016/s0262-4079(26)01636-2",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Jonathan O’Callaghan"
-      ],
-      "venue": "The New Scientist",
       "ingestedAt": "2026-10-18T13:42:46.166Z",
       "relevanceScore": 0.6
     },
@@ -64639,13 +63730,6 @@
       "url": "https://doi.org/10.1016/j.lssr.2026.10.007",
       "countryEvidence": "institution country codes [GB, US, US, US, US, US] → US",
       "citations": 0,
-      "abstract": "Long-duration spaceflight may alter social cognition, yet the underlying biological mechanisms remain unclear. Emotion Recognition Task (ERT) performance remains stable during typical 6-month International Space Station (ISS) missions but…",
-      "authors": [
-        "Esila Keskin",
-        "Margaret Windy McNerney",
-        "Nilufar Ali"
-      ],
-      "venue": "Life Sciences in Space Research",
       "collaboratingCountries": [
         "GB",
         "US"
@@ -64666,14 +63750,6 @@
       "url": "https://doi.org/10.3724/zrht.1674-5825.2026071",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Wenshuang Dong",
-        "Xiaoma SHEN",
-        "Fangchao Huang",
-        "lingtong yun",
-        "Yunzhe Su"
-      ],
-      "venue": "Manned Spaceflight",
       "ingestedAt": "2026-10-18T13:42:46.166Z",
       "relevanceScore": 0.6
     },
@@ -64743,15 +63819,6 @@
       "url": "https://doi.org/10.3724/zrht.1674-5825.2026037",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Yang FU",
-        "Yaoyao ZHU",
-        "Changwei REN",
-        "Zhangpeng Ming",
-        "Li ZHANG",
-        "Chunyang NIU"
-      ],
-      "venue": "Manned Spaceflight",
       "ingestedAt": "2026-10-18T13:42:46.166Z",
       "relevanceScore": 0.6
     },
@@ -64767,12 +63834,6 @@
       "url": "https://doi.org/10.3724/zrht.1674-5825.2026008",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Gang LIU",
-        "Hui ZHANG",
-        "Wenxin WANG"
-      ],
-      "venue": "Manned Spaceflight",
       "ingestedAt": "2026-10-18T13:42:46.166Z",
       "relevanceScore": 0.6
     },
@@ -64788,12 +63849,6 @@
       "url": "https://doi.org/10.3724/zrht.1674-5825.2026065",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Jiangyong DUAN",
-        "Tiantian Yang",
-        "Hongfei WANG"
-      ],
-      "venue": "Manned Spaceflight",
       "ingestedAt": "2026-10-18T13:42:46.166Z",
       "relevanceScore": 0.6
     },
@@ -64809,15 +63864,6 @@
       "url": "https://doi.org/10.3724/zrht.1674-5825.2026070",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Qingshu ZHENG",
-        "Xiaotian Zhang",
-        "Jingyin HE",
-        "Hongxiang XIE",
-        "Peida Li",
-        "Yan FANG"
-      ],
-      "venue": "Manned Spaceflight",
       "ingestedAt": "2026-10-18T13:42:46.166Z",
       "relevanceScore": 0.6
     },
@@ -64853,16 +63899,6 @@
       "url": "https://openalex.org/W7222863870",
       "countryEvidence": "institution country codes [BR, BR] → BR",
       "citations": 0,
-      "abstract": "This article analyzes the impacts of the cislunar economy on the geopolitical reconfiguration of the Amazon, emphasizing the central role of critical minerals in global value chains. It examines how rising demand for strategic…",
-      "authors": [
-        "Alcian Pereira de Souza",
-        "Danielle Costa de Souza Simas",
-        "Jeibson dos Santos Justiniano",
-        "Albefredo Melo De Souza Júnior",
-        "Vânia Maria do Perpétuo Socorro Marques Marinho",
-        "Luis Fabian Pereira Barbosa"
-      ],
-      "venue": "Revista Inclusiones",
       "ingestedAt": "2026-10-18T13:42:46.166Z",
       "orgId": "universidade do estado do amazonas",
       "relevanceScore": 0.6
@@ -66360,14 +65396,7 @@
       "date": "2026-10-01",
       "url": "https://worldwide.espacenet.com/patent/search?q=WO2026199604",
       "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
-      "authors": [
-        "丁宇",
-        "邓一伟",
-        "刘凯",
-        "简沙希德"
-      ],
       "classification": "H04B7/185",
-      "abstract": "Provided in the present invention is a satellite communication method. The method comprises: a satellite base station determining beam hopping pattern information and transmitting same to a user equipment, wherein the pattern information…",
       "ingestedAt": "2026-10-19T22:41:03.165Z",
       "orgId": "深圳tcl新技术有限公司",
       "relevanceScore": 0.85
@@ -66383,11 +65412,7 @@
       "date": "2026-10-01",
       "url": "https://worldwide.espacenet.com/patent/search?q=WO2026199096",
       "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
-      "authors": [
-        "张敬"
-      ],
       "classification": "B64G1/28",
-      "abstract": "A modular rotor engine, relating to the technical field of rocket engines. The rigidity and precession of a gyroscope employing a split-type rotor module (4) differ from those of a conventional gyroscope. When the split-type rotor module…",
       "ingestedAt": "2026-10-19T22:41:03.165Z",
       "orgId": "张敬",
       "relevanceScore": 0.85
@@ -66403,13 +65428,7 @@
       "date": "2026-10-01",
       "url": "https://worldwide.espacenet.com/patent/search?q=WO2026202659",
       "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
-      "authors": [
-        "津田一樹",
-        "木村清貴",
-        "八窪裕人"
-      ],
       "classification": "B64G1/54, G05F3/26, G06G7/14, G06G7/16, G06G7/25, G06G7/60, G06N3/063, G06N3/065, H10D84/83, H10D84/85, H10D86/40",
-      "abstract": "Provided is a semiconductor device capable of calculating two different types of functions. The semiconductor device has first and second current generation circuits, a current source, and wiring. The first current generation circuit has a…",
       "ingestedAt": "2026-10-19T22:41:03.165Z",
       "orgId": "株式会社半導体エネルギー研究所",
       "relevanceScore": 0.85
@@ -66425,11 +65444,7 @@
       "date": "2026-10-01",
       "url": "https://worldwide.espacenet.com/patent/search?q=WO2026202951",
       "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
-      "authors": [
-        "KUMAR, N.praveen"
-      ],
       "classification": "B64G1/244, B64G1/26",
-      "abstract": "A hybrid space propulsion system enhances efficiency in spacecraft manoeuvring by integrating an electromagnetic repulsion mechanism with a hinged actuator, a differential damping mechanism, and a conveyor reset mechanism. The…",
       "ingestedAt": "2026-10-19T22:41:03.165Z",
       "orgId": "kumar n praveen",
       "relevanceScore": 0.85
@@ -66445,13 +65460,7 @@
       "date": "2026-10-01",
       "url": "https://worldwide.espacenet.com/patent/search?q=WO2026206027",
       "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
-      "authors": [
-        "조승권",
-        "이준환",
-        "이문식"
-      ],
       "classification": "H04B7/185, H04W24/08, H04W48/02, H04W48/10, H04W48/20, H04W68/02",
-      "abstract": "A method of a UE according to the present disclosure may comprise the steps of: receiving, from a serving satellite operating in a first mode having a service link and a feeder link, system information including first switching time…",
       "ingestedAt": "2026-10-19T22:41:03.165Z",
       "orgId": "한국전자통신연구원",
       "relevanceScore": 0.85
@@ -67280,13 +66289,6 @@
       "url": "https://doi.org/10.1029/2026sw005212",
       "countryEvidence": "institution country codes [CN, HK] → CN",
       "citations": 0,
-      "abstract": "Abstract Space weather can affect the reliability of satellite‐based positioning and thereby disrupt industrial operations that increasingly depend on Global Navigation Satellite System (GNSS) services. This concern is becoming more…",
-      "authors": [
-        "Mengfei Sun",
-        "Ning Li",
-        "Tong Liu"
-      ],
-      "venue": "Space Weather",
       "collaboratingCountries": [
         "CN",
         "HK"
@@ -67307,15 +66309,6 @@
       "url": "https://doi.org/10.1016/j.jsse.2026.09.007",
       "countryEvidence": "institution country codes [MA, MA, MA, MA, MA, MA, MA, MA, MA, MA] → MA",
       "citations": 0,
-      "authors": [
-        "Rihi Abdellah",
-        "Askhira Samya",
-        "Anass El-qemary",
-        "Hamid HENNANE",
-        "Moubachir Younes",
-        "Daghouri Amina"
-      ],
-      "venue": "Journal of Space Safety Engineering",
       "ingestedAt": "2026-10-20T14:52:37.279Z",
       "orgId": "mohammed v university",
       "relevanceScore": 0.6
@@ -67332,12 +66325,6 @@
       "url": "https://doi.org/10.1134/s1560354726050072",
       "countryEvidence": "institution country codes [RU, RU, RU, RU] → RU",
       "citations": 0,
-      "abstract": "In the circular restricted three-body problem, families of periodic and quasi-periodic orbits exist in the vicinity of the libration points and are of significant interest for practical applications. This work presents a neural…",
-      "authors": [
-        "Lev Pyatko",
-        "Aksenov Sergey"
-      ],
-      "venue": "Regular and Chaotic Dynamics",
       "ingestedAt": "2026-10-20T14:52:37.279Z",
       "orgId": "national research university higher school of economics",
       "relevanceScore": 0.6
@@ -67500,15 +66487,6 @@
       "url": "https://doi.org/10.1016/j.ast.2026.114097",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Yongqi MU",
-        "Guangzhen Bao",
-        "Shengyu Wang",
-        "Xiyang Zhi",
-        "Jinnan Gong",
-        "Tianjun Shi"
-      ],
-      "venue": "Aerospace Science and Technology",
       "ingestedAt": "2026-10-20T14:52:37.279Z",
       "orgId": "harbin institute of technology",
       "relevanceScore": 0.6
@@ -67587,12 +66565,7 @@
       "date": "2026-10-01",
       "url": "https://worldwide.espacenet.com/patent/search?q=WO2026207409",
       "countryEvidence": "Published by WO, a regional or international patent authority rather than a country — not attributable to one nation",
-      "authors": [
-        "KURTZ, Matthew",
-        "SINGH, Amrit"
-      ],
       "classification": "B29C53/04, B29C70/38, B64G1/22",
-      "abstract": "A system for manufacturing a composite fan containment case may include a mold defining a body portion corresponding to a fan containment case, the mold including an extended removable surface disposed adjacent an end of the body portion.…",
       "ingestedAt": "2026-10-21T00:25:59.890Z",
       "orgId": "ste mras",
       "relevanceScore": 0.85
@@ -68176,14 +67149,6 @@
       "url": "https://doi.org/10.1016/j.jiixd.2026.10.001",
       "countryEvidence": "institution country codes [CN, CN, CN, GB] → CN",
       "citations": 0,
-      "abstract": "Conventional distributed routing algorithms struggle to achieve globally optimal performance in highly dynamic topologies in large-scale Low Earth Orbit (LEO) satellite networks because of the limited local information in individual…",
-      "authors": [
-        "Yang Zhang",
-        "Weiwei Jiang",
-        "Jianbin Mu",
-        "Rajkumar Singh Rathore"
-      ],
-      "venue": "Journal of Information and Intelligence",
       "collaboratingCountries": [
         "CN",
         "GB"
@@ -68204,11 +67169,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.055",
       "countryEvidence": "institution country codes [KR] → KR",
       "citations": 0,
-      "abstract": "This paper presents a feasibility-aware control allocation framework for integrated reaction wheel assembly (RWA) and reaction control system (RCS). The proposed method formulates the allocation problem as a quadratic program (QP),…",
-      "authors": [
-        "Dongwoo Seo"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-21T15:05:23.439Z",
       "orgId": "korea aerospace research institute",
       "relevanceScore": 0.6
@@ -68807,16 +67767,6 @@
       "url": "https://doi.org/10.1088/1742-6596/3334/1/012031",
       "countryEvidence": "institution country codes [CN, CN] → CN",
       "citations": 0,
-      "abstract": "Abstract In order to meet the demand for launch vehicles in the future, when it is expected to grow explosively, design a proposal for a wind-resistant load-reduction device that is compatible with multiple launch vehicle configurations.…",
-      "authors": [
-        "Xiangbo Suo",
-        "Zili Zhang",
-        "Xu Xing",
-        "Senlin Jia",
-        "Dangzhou Wang",
-        "Can Zhou"
-      ],
-      "venue": "Journal of Physics Conference Series",
       "ingestedAt": "2026-10-22T15:06:02.162Z",
       "orgId": "china aerospace science and technology",
       "relevanceScore": 0.6
@@ -68855,13 +67805,6 @@
       "url": "https://doi.org/10.1088/1742-6596/3336/1/012031",
       "countryEvidence": "institution country codes [CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Abstract Traditional linear viscoelastic constitutive frameworks fail to precisely capture the prominent nonlinear mechanical features of composite solid propellants under complex loading conditions. Aiming to solve this defect, this paper…",
-      "authors": [
-        "Xinhao Chai",
-        "Ruixiang Bai",
-        "Zhenkun Lei"
-      ],
-      "venue": "Journal of Physics Conference Series",
       "ingestedAt": "2026-10-22T15:06:02.162Z",
       "orgId": "dalian university of technology",
       "relevanceScore": 0.6
@@ -68878,13 +67821,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.051",
       "countryEvidence": "institution country codes [DE, DE, DE] → DE",
       "citations": 0,
-      "abstract": "This work investigates the setting of a two-step tracking filter in order to track resident space objects with ground-based radars. The developed two-step tracking filter combines an extended Kalman filter (EKF) and a batch weighted…",
-      "authors": [
-        "Claudio Carloni",
-        "Delphine Cerutti‐Maori",
-        "E. Stoll"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-22T15:06:02.162Z",
       "orgId": "fraunhofer institute for high frequency physics and radar techniques",
       "relevanceScore": 0.6
@@ -68901,16 +67837,6 @@
       "url": "https://doi.org/10.1016/j.dt.2026.09.016",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "The long-term storage reliability of solid rocket motors is critically governed by the structural integrity of the propellant/liner interface. For nitrate ester plasticized polyether (NEPE) propellant systems, this interface constitutes a…",
-      "authors": [
-        "Shudi Pei",
-        "Hongfu Qiang",
-        "Xueren Wang",
-        "Yanchao Wang",
-        "Zhipeng Zhao",
-        "Shun Liu"
-      ],
-      "venue": "Defence Technology",
       "ingestedAt": "2026-10-22T15:06:02.162Z",
       "orgId": "pla rocket force university of engineering",
       "relevanceScore": 0.6
@@ -68927,14 +67853,6 @@
       "url": "https://doi.org/10.1088/1742-6596/3336/1/012029",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Abstract High-resolution satellites suffer from periodic severe thermal shocks in orbit. Traditional metal camera brackets with a high coefficient of thermal expansion (CTE) cause remarkable thermal deformation, which degrades onboard…",
-      "authors": [
-        "Zhihui Li",
-        "Ruixiang Bai",
-        "Zhenkun Lei",
-        "Zongying Shi"
-      ],
-      "venue": "Journal of Physics Conference Series",
       "ingestedAt": "2026-10-22T15:06:02.162Z",
       "orgId": "dalian university of technology",
       "relevanceScore": 0.6
@@ -69292,8 +68210,6 @@
       "url": "https://doi.org/10.1002/aisy.v8.10",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "Reconfigurable Space Robot Above Earth, a four-limb robot moves across a space truss and shifts between walking and dual-arm work. Its passive Sarrus body changes mode without extra motors, while force-based control balances contact loads…",
-      "venue": "Advanced Intelligent Systems",
       "ingestedAt": "2026-10-22T19:47:39.537Z",
       "relevanceScore": 0.6
     },
@@ -69309,12 +68225,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.062",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Dongping Su",
-        "Xiwang Xia",
-        "Yonghe Zhang"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-22T19:47:39.537Z",
       "orgId": "chinese academy of sciences",
       "relevanceScore": 0.6
@@ -69331,7 +68241,6 @@
       "url": "https://doi.org/10.1353/tech.2026.a1004374",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "venue": "Technology and Culture",
       "ingestedAt": "2026-10-22T19:47:39.537Z",
       "relevanceScore": 0.6
     },
@@ -69347,10 +68256,6 @@
       "url": "https://doi.org/10.1016/j.jsse.2026.10.004",
       "countryEvidence": "inferred from raw affiliation text \"Lunar Research Initiative, Cape Coral, Florida, United States\" → US",
       "citations": 0,
-      "authors": [
-        "Ralph Figueroa"
-      ],
-      "venue": "Journal of Space Safety Engineering",
       "ingestedAt": "2026-10-22T19:47:39.537Z",
       "orgId": "lunar research initiative",
       "relevanceScore": 0.6
@@ -69367,15 +68272,6 @@
       "url": "https://doi.org/10.1049/icp.2026.4108",
       "countryEvidence": "inferred from raw affiliation text \"Sgit-Uni (Lanzhou) Cloud Data Technology Co., Ltd., Lanzhou, 730050, Gansu, People's Republic of China\" → CN",
       "citations": 0,
-      "abstract": "Low Earth Orbit (LEO) satellite networks have received widespread attention in the global communication field due to their advantages of wide coverage, flexible deployment, and low latency. However, due to the dynamic changes in the…",
-      "authors": [
-        "Xi Song",
-        "Bingling Gu",
-        "Lin Tian",
-        "Zhang Fei",
-        "Yuying Wang"
-      ],
-      "venue": "IET conference proceedings.",
       "ingestedAt": "2026-10-22T19:47:39.537Z",
       "orgId": "sgit uni lanzhou cloud data technology co",
       "relevanceScore": 0.6
@@ -70434,15 +69330,6 @@
       "url": "https://doi.org/10.1049/icp.2026.3055",
       "countryEvidence": "inferred from raw affiliation text \"Shanghai Institute of Satellite Engineering, Shanghai, People's Republic of China\" → CN",
       "citations": 0,
-      "abstract": "With the continuous development of China's satellite industry, when different types of high-power loads are turned on and working, they exhibit different disturbance characteristics, and the electrical properties have become increasingly…",
-      "authors": [
-        "Yuchao Li",
-        "Wenting Liu",
-        "Yueqiang Zhang",
-        "Xianchao Meng",
-        "Hu Lei"
-      ],
-      "venue": "IET conference proceedings.",
       "ingestedAt": "2026-10-24T13:50:42.434Z",
       "orgId": "shanghai institute of satellite engineering",
       "relevanceScore": 0.6
@@ -70459,14 +69346,6 @@
       "url": "https://doi.org/10.1121/10.0046889",
       "countryEvidence": "institution country codes [US, US, US, US] → US",
       "citations": 0,
-      "abstract": "The Falcon 9 Block 5 is the world's most frequently launched orbital rocket, with 165 launches in 2025 alone. This cadence enables robust characterization of launch noise from repeated field measurements. This study analyzes 548 acoustic…",
-      "authors": [
-        "Levi T. Moats",
-        "Kent L. Gee",
-        "Lucas K. Hall",
-        "Grant W. Hart"
-      ],
-      "venue": "The Journal of the Acoustical Society of America",
       "ingestedAt": "2026-10-24T13:50:42.434Z",
       "orgId": "brigham young university",
       "relevanceScore": 0.6
@@ -70483,16 +69362,6 @@
       "url": "https://doi.org/10.1016/j.dt.2026.10.002",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Defect engineering of Cu-based oxides is an effective strategy for improving the catalytic decomposition of ammonium perchlorate (AP). However, it remains unclear whether improvements in AP decomposition and combustion performance scale…",
-      "authors": [
-        "Yuanyuan Ma",
-        "Junjie Wang",
-        "Pengzhan Sun",
-        "Zhaojun Zhu",
-        "Siping Pang",
-        "Chenghui Sun"
-      ],
-      "venue": "Defence Technology",
       "ingestedAt": "2026-10-24T13:50:42.434Z",
       "orgId": "beijing institute of technology",
       "relevanceScore": 0.6
@@ -70537,16 +69406,6 @@
       "url": "https://doi.org/10.1016/j.sspwt.2026.10.001",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Since the concept of space solar power station (SSPS) was first introduced in 1968, SSPS has attracted increasing attention worldwide because of its potential to provide continuous and stable energy supply, high energy density, and clean…",
-      "authors": [
-        "Wei Yue",
-        "Zhicheng Lan",
-        "Liangliang Zhao",
-        "Wenhao Shen",
-        "Chengyue Sun",
-        "Yiyong Wu"
-      ],
-      "venue": "Space Solar Power and Wireless Transmission",
       "ingestedAt": "2026-10-24T13:50:42.434Z",
       "orgId": "harbin institute of technology",
       "relevanceScore": 0.6
@@ -70563,14 +69422,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.061",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Shulei Jiang",
-        "Jiangtao Huangfu",
-        "Jiacheng Dai",
-        "Junchi Lv",
-        "Jun Tang"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-24T13:50:42.434Z",
       "orgId": "zhejiang university",
       "relevanceScore": 0.6
@@ -70587,13 +69438,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.057",
       "countryEvidence": "institution country codes [IT, IT, IT] → IT",
       "citations": 0,
-      "abstract": "Eclipse events induce critical operational constraints for CubeSats operating on Quasi-Halo orbits in the Earth-Moon system, because of their limited onboard power capabilities and intrinsic instability of these trajectories. While…",
-      "authors": [
-        "Giovanni Dalone",
-        "Alessandro Martinelli",
-        "Carmine Giordano"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-24T13:50:42.434Z",
       "orgId": "politecnico di milano",
       "relevanceScore": 0.6
@@ -70610,16 +69454,6 @@
       "url": "https://doi.org/10.1051/0004-6361/202662188",
       "countryEvidence": "institution country codes [AU, AU, US, US, AU, AU, DE, DE, GB, FR, AU] → AU",
       "citations": 0,
-      "abstract": "Context. Satellite mega-constellations have been shown to generate unintended electro-magnetic radiation (UEMR) that impacts low-frequency radio astronomy. The Radio Regulations of the International Telecommunications Union…",
-      "authors": [
-        "Steven John Tingay",
-        "Grégory Hellbourg",
-        "D. Sheen",
-        "Dylan Grigg",
-        "B. Winkel",
-        "Federico Di Vruno"
-      ],
-      "venue": "Astronomy and Astrophysics",
       "collaboratingCountries": [
         "AU",
         "DE",
@@ -70689,14 +69523,6 @@
       "url": "https://doi.org/10.1049/icp.2026.2839",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "We have esfiglished a systematic and comprehensive model for analysing the lunar thermal environment, investigating the temperature fields of the lunar surface, craters, and lava tubes under varying temporal, latitudinal, and geometric…",
-      "authors": [
-        "Yingchun Wan",
-        "Gengxin Xie",
-        "Zhenzhong Li",
-        "Shaowei Qing"
-      ],
-      "venue": "IET conference proceedings.",
       "ingestedAt": "2026-10-24T13:50:42.434Z",
       "orgId": "chongqing university",
       "relevanceScore": 0.6
@@ -70867,14 +69693,6 @@
       "url": "https://doi.org/10.1016/j.jiixd.2026.10.002",
       "countryEvidence": "institution country codes [CN, CN, SG, CN] → CN",
       "citations": 0,
-      "abstract": "Supporting wide-area connectivity in remote and infrastructure-limited regions requires adaptive backbone networking architectures with flexible deployment capability. High-Altitude Platform (HAP) backbone networks provide a practical…",
-      "authors": [
-        "Han Ma",
-        "Hongyan Li",
-        "Peng Wang",
-        "Yan Chen"
-      ],
-      "venue": "Journal of Information and Intelligence",
       "collaboratingCountries": [
         "CN",
         "SG"
@@ -71073,11 +69891,6 @@
       "url": "https://doi.org/10.61173/stecep16122",
       "countryEvidence": "inferred from raw affiliation text \"Northwood High School, Irvine, CA, 92630, USA\" → US",
       "citations": 0,
-      "abstract": "Model rockets are essential carriers for exploring low-speed aerodynamic principles, whose aerodynamic shape significantly affects aerodynamic drag, flight stability, altitude, and duration. Although existing domestic and international…",
-      "authors": [
-        "Mingtsun Che"
-      ],
-      "venue": "Science and Technology of Engineering Chemistry and Environmental Protection",
       "ingestedAt": "2026-10-26T16:30:09.124Z",
       "orgId": "northwood high school",
       "relevanceScore": 0.6
@@ -71640,12 +70453,6 @@
       "url": "https://doi.org/10.1051/0004-6361/202661508",
       "countryEvidence": "institution country codes [IT, GR, GR, GB] → GR",
       "citations": 0,
-      "abstract": "Context . Mounting observations of transiting dusty debris orbiting white dwarfs (WDs) display complex signatures that often feature orbital period drifts. The asteroid or planet progenitor of this debris might still be partly intact on a…",
-      "authors": [
-        "Kyriaki I. Antoniadou",
-        "Dimitri Veras"
-      ],
-      "venue": "Astronomy and Astrophysics",
       "collaboratingCountries": [
         "GB",
         "GR",
@@ -71715,16 +70522,6 @@
       "url": "https://doi.org/10.1016/j.cja.2026.104542",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "The Dual Throat Nozzle (DTN) demonstrates significant innovative potential and application prospects in thrust vectoring control. To meet the requirements of fighter aircraft for rapid, stable, and reliable thrust vectoring control, an…",
-      "authors": [
-        "Jingqing CHEN",
-        "Jinglei XU",
-        "Shuai Huang",
-        "Han DONG",
-        "Bingsong LAN",
-        "Yuqi ZHANG"
-      ],
-      "venue": "Chinese Journal of Aeronautics",
       "ingestedAt": "2026-10-27T17:55:50.659Z",
       "orgId": "nanjing university of aeronautics and astronautics",
       "relevanceScore": 0.6
@@ -71741,15 +70538,6 @@
       "url": "https://doi.org/10.1016/j.icte.2026.10.009",
       "countryEvidence": "institution country codes [VN, VN, VN, VN, KR] → VN",
       "citations": 0,
-      "abstract": "Aerial edge computing serves areas without terrestrial infrastructure. We study a high-altitude platform station (HAPS)-assisted network of unmanned aerial vehicles (UAVs), where ground devices partially offload tasks. To minimize a…",
-      "authors": [
-        "Tri‐Hai Nguyen",
-        "Huy T. Nguyen",
-        "Vivian W.Y. Tam",
-        "Luong Vuong Nguyen",
-        "Laihyuk Park"
-      ],
-      "venue": "ICT Express",
       "collaboratingCountries": [
         "KR",
         "VN"
@@ -71770,14 +70558,6 @@
       "url": "https://doi.org/10.1063/5.0352756",
       "countryEvidence": "institution country codes [US, US, US, US] → US",
       "citations": 0,
-      "abstract": "A statistical investigation was performed on a laser-ignited single element gaseous oxygen–methane shear-coaxial injector in a model rocket combustor. The laser focal point was positioned at 21 discrete locations across a total of 474…",
-      "authors": [
-        "Ryan M. Strelau",
-        "A. Warner",
-        "Rohan M. Gejji",
-        "Carson D. Slabaugh"
-      ],
-      "venue": "Physics of Fluids",
       "ingestedAt": "2026-10-27T17:55:50.659Z",
       "orgId": "purdue university west lafayette",
       "relevanceScore": 0.6
@@ -71794,15 +70574,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.070",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Mingyang Hua",
-        "Zhelong Wang",
-        "Yu Jiang",
-        "Pinliang Zhang",
-        "Pengrong Hou",
-        "Qinghao Chu"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-27T17:55:50.659Z",
       "orgId": "dalian university of technology",
       "relevanceScore": 0.6
@@ -72586,12 +71357,6 @@
       "url": "https://doi.org/10.3847/psj/aeac4d",
       "countryEvidence": "institution country codes [US, US] → US",
       "citations": 0,
-      "abstract": "Abstract The five major moons of Uranus record a complicated geological history characterized by both tectonic resurfacing and heavy impact cratering, connecting their evolution to dynamical processes in the solar system. Miranda, the…",
-      "authors": [
-        "Maryame El Moutamid",
-        "Matija Ćuk"
-      ],
-      "venue": "The Planetary Science Journal",
       "ingestedAt": "2026-10-28T18:31:46.844Z",
       "orgId": "southwest research institute",
       "relevanceScore": 0.6
@@ -72608,11 +71373,6 @@
       "url": "https://doi.org/10.1016/j.jsse.2026.10.003",
       "countryEvidence": "institution country codes [RU, RU] → RU",
       "citations": 0,
-      "authors": [
-        "А. А. Левихин",
-        "Alexander Alexandrovich Boryaev"
-      ],
-      "venue": "Journal of Space Safety Engineering",
       "ingestedAt": "2026-10-28T18:31:46.844Z",
       "orgId": "baltic state technical university voenmeh",
       "relevanceScore": 0.6
@@ -72629,14 +71389,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.082",
       "countryEvidence": "institution country codes [CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Ju He",
-        "Weiliang Zhu",
-        "Jia Guo",
-        "Zhaojun Pang",
-        "Zhonghua Du"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-28T18:31:46.844Z",
       "orgId": "nanjing university of science and technology",
       "relevanceScore": 0.6
@@ -72684,16 +71436,6 @@
       "url": "https://doi.org/10.1063/5.0353060",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Nitrous oxide (N2O) has emerged as a highly promising green propellant for spacecraft attitude and orbit control systems. However, its high-saturation vapor pressure readily triggers violent non-equilibrium flash phase transition during…",
-      "authors": [
-        "Yuan Xie",
-        "Weijie Lu",
-        "Bingxun Huang",
-        "Liu Xiongfeng",
-        "Ruoyi Zong",
-        "Xianggeng Wei"
-      ],
-      "venue": "Physics of Fluids",
       "ingestedAt": "2026-10-28T18:31:46.844Z",
       "orgId": "northwestern polytechnical university",
       "relevanceScore": 0.6
@@ -73143,12 +71885,6 @@
       "url": "https://doi.org/10.56975/ijvra.v4i10.711925",
       "countryEvidence": "institution country codes [IN, IN] → IN",
       "citations": 0,
-      "abstract": "Criminal jurisdiction has always rested on territory or on a proxy for it, and outer space offers no territory. Article VIII of the Outer Space Treaty supplies a proxy by leaving jurisdiction and control with the state of registry, but the…",
-      "authors": [
-        "Namit Kumar Srivastava",
-        "Kanchan Kushwaha"
-      ],
-      "venue": "International Journal of Versatile Research and Analysis",
       "ingestedAt": "2026-10-29T12:49:08.081Z",
       "orgId": "christ deemed to be university delhi ncr",
       "relevanceScore": 0.6
@@ -73190,15 +71926,6 @@
       "url": "https://doi.org/10.55041/ijsrem68427",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "Low Earth Orbit (LEO) is the most congested region of the near-Earth environment, with tens of thousands of catalogued objects and far more untracked fragments sharing a shell only a few hundred kilometres thick. Sustained operation in…",
-      "authors": [
-        "Siddhu Kamble",
-        "Shravan Naktode",
-        "Rutvik Pattewar",
-        "Takshil Choure",
-        "Ranveer Chandel"
-      ],
-      "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
       "ingestedAt": "2026-10-29T12:49:08.081Z",
       "relevanceScore": 0.6
     },
@@ -73214,14 +71941,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.083",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Large low Earth orbit (LEO) communication constellations require consistent timing among many satellites. Extending pairwise GPS relative timing to this scale requires a common clock solution for the complete constellation. This study…",
-      "authors": [
-        "Zhen Li",
-        "Li Wang",
-        "Xiangnan Liu",
-        "Chuang Shi"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-29T12:49:08.081Z",
       "orgId": "beihang university",
       "relevanceScore": 0.6
@@ -73238,16 +71957,6 @@
       "url": "https://doi.org/10.1016/j.dib.2026.113387",
       "countryEvidence": "institution country codes [ES, ES, ES, ES, ES, ES, ES, ES, ES, ES, ES, ES] → ES",
       "citations": 0,
-      "abstract": "This article describes an open dataset composed of 615,738 Doppler shift observables collected over approximately 10.5 continuous days (28 March 2026 – 8 April 2026) through passive VHF monitoring from a fixed ground station located at the…",
-      "authors": [
-        "Antoni Reus-Bergas",
-        "Marc Fernández-Temprado",
-        "Qi Liu",
-        "Xing Liu",
-        "Gonzalo Seco‐Granados",
-        "José A. López-Salcedo"
-      ],
-      "venue": "Data in Brief",
       "ingestedAt": "2026-10-29T12:49:08.081Z",
       "orgId": "universitat autònoma de barcelona",
       "relevanceScore": 0.6
@@ -73285,16 +71994,6 @@
       "url": "https://doi.org/10.3724/j.pibb.2026.0336",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "During habitation on low-Earth-orbit (LEO) space stations, astronauts are exposed to a combination of orbital microgravity, space radiation, an enclosed and artificially controlled cabin environment, altered sleep-wake rhythms, and…",
-      "authors": [
-        "Jiang Hong-ting",
-        "You-fu Luo",
-        "Yang Zheng-jiang",
-        "Yuan Yao",
-        "Dezhong Yao",
-        "Ke CHEN"
-      ],
-      "venue": "PROGRESS IN BIOCHEMISTRY AND BIOPHYSICS",
       "ingestedAt": "2026-10-29T12:49:08.081Z",
       "relevanceScore": 0.6
     },
@@ -74117,12 +72816,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.084",
       "countryEvidence": "institution country codes [CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Xinran Duan",
-        "Kang Wang",
-        "Zheng Chen"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-30T18:28:23.966Z",
       "orgId": "zhejiang university",
       "relevanceScore": 0.6
@@ -74139,16 +72832,6 @@
       "url": "https://doi.org/10.1063/5.0350802",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "abstract": "Passive fluidic thrust vectoring is attractive for detonation-based propulsion systems because it requires neither external gas supplies nor moving parts. This paper proposes a novel two-dimensional aerospike nozzle in which a…",
-      "authors": [
-        "Rui Gu",
-        "Xueer Wang",
-        "Jiadong Zhang",
-        "Zhengtao Zhou",
-        "Hao Wang",
-        "Qiancheng Wang"
-      ],
-      "venue": "Physics of Fluids",
       "ingestedAt": "2026-10-30T18:28:23.966Z",
       "relevanceScore": 0.6
     },
@@ -74164,13 +72847,6 @@
       "url": "https://doi.org/10.1121/10.0046863",
       "countryEvidence": "institution country codes [US, US, US] → US",
       "citations": 0,
-      "abstract": "When rockets ascend, accelerate, and pitch over toward orbit, they can generate sonic booms audible on the ground over 100 km from the launch site, as observed with recent launches from Vandenberg Space Force Base. The locations where…",
-      "authors": [
-        "Mark C. Anderson",
-        "Kent L. Gee",
-        "Lucas K. Hall"
-      ],
-      "venue": "The Journal of the Acoustical Society of America",
       "ingestedAt": "2026-10-30T18:28:23.966Z",
       "orgId": "brigham young university",
       "relevanceScore": 0.6
@@ -74187,15 +72863,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.080",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Zhihao Wang",
-        "Yu Shi",
-        "Shen Wang",
-        "Jiaxing Leng",
-        "Xiaoyue Li",
-        "Jiawei Liu"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-30T18:28:23.966Z",
       "orgId": "innovation academy for microsatellites of chinese academy of sciences",
       "relevanceScore": 0.6
@@ -74212,15 +72879,6 @@
       "url": "https://doi.org/10.1016/j.asr.2026.10.077",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "authors": [
-        "Mingyi Zhang",
-        "Xiangguang Meng",
-        "Zhiqi Zhou",
-        "Yueqiang Sun",
-        "Qifei Du",
-        "Weihua Bai"
-      ],
-      "venue": "Advances in Space Research",
       "ingestedAt": "2026-10-30T18:28:23.966Z",
       "orgId": "chinese academy of sciences",
       "relevanceScore": 0.6
@@ -74237,15 +72895,6 @@
       "url": "https://doi.org/10.1016/j.ast.2026.114170",
       "countryEvidence": "institution country codes [CN, CN] → CN",
       "citations": 0,
-      "abstract": "To address the uncertainty and the stringent requirement for trajectory planning in rocket-powered landing, this paper proposes a six-degree-of-freedom (6-DoF) Quantile-Constrained Sequential Convex Programming (QC-SCP) algorithm.…",
-      "authors": [
-        "Shaobo Wang",
-        "Jiangtao Xu",
-        "Ya Yang",
-        "Yu Fu",
-        "Tianyi Zhao"
-      ],
-      "venue": "Aerospace Science and Technology",
       "ingestedAt": "2026-10-30T18:28:23.966Z",
       "orgId": "harbin engineering university",
       "relevanceScore": 0.6
@@ -75033,11 +73682,6 @@
       "url": "https://doi.org/10.1016/j.fpc.2026.10.011",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "authors": [
-        "Sachin Sonage",
-        "Kumar Nagendra"
-      ],
-      "venue": "FirePhysChem",
       "ingestedAt": "2026-10-31T17:38:22.985Z",
       "relevanceScore": 0.6
     },
@@ -75105,7 +73749,6 @@
       "url": "https://doi.org/10.1016/s0262-4079(26)01734-3",
       "countryEvidence": "no institution country on record",
       "citations": 0,
-      "venue": "The New Scientist",
       "ingestedAt": "2026-10-31T17:38:22.985Z",
       "relevanceScore": 0.6
     },
@@ -125653,7 +124296,7 @@
         "SONI, Divesh",
         "GDOUTOS, Eleftherios"
       ],
-      "classification": "B64G1/24, B64G1/22, B64G1/28",
+      "classification": "B64G1/10, B64G1/2224, B64G1/2225, B64G1/2229, B64G1/244, B64G1/283, B64G1/286, B64G1/32, B64G1/407, B64G1/44",
       "abstract": "Systems and methods for attitude control systems are described. The attitude control systems can control the attitude of deployable and flexible structures. The system integrates attitude control and deployment to reduce weight. The…",
       "ingestedAt": "2026-12-28T22:48:08.140Z",
       "orgId": "california institute of technology",
@@ -125701,7 +124344,7 @@
         "AHARONSON, Oded",
         "HAYNE, Paul"
       ],
-      "classification": "B01D7/00, C02F1/14, E03B3/30, B01D1/00, B64G4/00, E03B3/28, F24S20/30",
+      "classification": "B01D1/0035, C02F1/14, E03B3/28, F24S20/30, F24S23/00, F24S23/30, F24S23/71, F24S23/74, F24S23/79, F24S90/00, B64G4/00",
       "abstract": "A water harvesting system comprising a solar concentrator configured to focus incident solar radiation onto a surface region bearing water frost or water ice to heat the surface region and cause sublimation of at least a portion of the…",
       "ingestedAt": "2026-12-28T22:48:08.140Z",
       "orgId": "smith isaac b",
@@ -125722,7 +124365,7 @@
         "NAGATA, Akihiro",
         "HINO, Yasumori"
       ],
-      "classification": "B64G7/00, G06F9/50",
+      "classification": "B64G1/1085, G06F9/50",
       "abstract": "When executing a simulation based on astrodynamics, a simulation server simulates dynamic behaviors of plural respective satellites based on astrodynamics computation spaces set independently for the plural respective satellites.",
       "ingestedAt": "2026-12-28T22:48:08.140Z",
       "orgId": "warpspace",
@@ -126610,6 +125253,72 @@
       "abstract": "European Commission awards $26.7 million contract for quantum communications satellite SpaceNews",
       "ingestedAt": "2026-12-29T22:39:35.500Z",
       "relevanceScore": 0.7
+    },
+    {
+      "id": "rss-ceflight-com-2026-12-spacex-605-satellite-lunarlink-network-moon-space",
+      "stage": "scaling",
+      "country": null,
+      "provenance": "auto",
+      "source": "milestone",
+      "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+      "org": "",
+      "date": "2026-12-29",
+      "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+      "publisher": "NASASpaceflight",
+      "countryEvidence": "no location match (auto-classified from NASASpaceflight RSS, unverified)",
+      "abstract": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
+      "ingestedAt": "2026-12-30T05:10:22.339Z",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "gnews-lpal9VMXZUcENWekdSdUQ4NWtYZzFpUGtod2otWWo3eThjV0lha0x2akpWQS1aQWM-oc-5",
+      "stage": "investment",
+      "country": null,
+      "provenance": "auto",
+      "source": "news",
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "org": "",
+      "date": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcXVDLTViX1docEpqYzNKNVNrUlNLZXQxN2ZiYm9WYzVLaE9DTlM3VlFqRWtrLW9EQm55UzNIVlg1LTJhQlhySjVKRzZfR2VVMHg4OFhMUWhzN0xTbXRoNXVjRTlpal9VMXZUcENWekdSdUQ4NWtYZzFpUGtod2otWWo3eThjV0lha0x2akpWQS1aQWM?oc=5",
+      "publisher": "NASA (.gov)",
+      "countryEvidence": "no location match (auto-classified from Google News RSS, unverified)",
+      "abstract": "NASA Awards Program Analysis, Support Services Contract NASA (.gov)",
+      "ingestedAt": "2026-12-30T05:10:22.339Z",
+      "relevanceScore": 0.7
+    },
+    {
+      "id": "usaspending-FA254126CB048",
+      "stage": "adoption",
+      "country": "US",
+      "provenance": "live",
+      "source": "deployment",
+      "deploymentStatus": "procurement",
+      "title": "THIS REQUIREMENT IS FOR THE AFGSC TO SUPPORT COMMUNICATIONS CONNECTIVITY FOR U.S. SENIOR LEADERS ON THE E-4B AIRCRAFT FLEET, AS WELL AS FOR THE NATIONAL AIRBORNE OPERATIONS CENTER AND OTHER E-4B MISSIONS.",
+      "org": "THE BOEING COMPANY",
+      "date": "2026-10-01",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA254126CB048_9700_-NONE-_-NONE-",
+      "amountUsd": 0,
+      "countryEvidence": "US federal award recipient (USASpending.gov)",
+      "ingestedAt": "2026-12-30T05:10:22.339Z",
+      "orgId": "the boeing company",
+      "relevanceScore": 0.75
+    },
+    {
+      "id": "usaspending-HC101326FC237",
+      "stage": "adoption",
+      "country": "US",
+      "provenance": "live",
+      "source": "deployment",
+      "deploymentStatus": "procurement",
+      "title": "SVEQ000675EBM ENHANCED MOBILE SATELLITE SERVICES (EMSS) EQUIPMENT/ACTIVATION/REPAIR",
+      "org": "GENERAL DYNAMICS MISSION SYSTEMS, INC.",
+      "date": "2026-10-01",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_HC101326FC237_9700_HC101319D0004_9700",
+      "amountUsd": 2710,
+      "countryEvidence": "US federal award recipient (USASpending.gov)",
+      "ingestedAt": "2026-12-30T05:10:22.339Z",
+      "orgId": "general dynamics mission systems",
+      "relevanceScore": 0.75
     }
   ],
   "trend": [
@@ -134727,6 +133436,77 @@
       "fundingUsd": 0,
       "totalEntries": 6446,
       "windowCap": 600
+    },
+    {
+      "date": "2026-12-30",
+      "counts": {
+        "IR": 3,
+        "IQ": 3,
+        "CN": 185,
+        "ID": 4,
+        "US": 51,
+        "AU": 6,
+        "IN": 29,
+        "AR": 7,
+        "KZ": 4,
+        "RU": 36,
+        "AZ": 1,
+        "UA": 31,
+        "KR": 22,
+        "GB": 7,
+        "FR": 14,
+        "CZ": 5,
+        "TR": 11,
+        "SL": 1,
+        "VN": 11,
+        "AE": 2,
+        "CY": 2,
+        "DE": 3,
+        "EG": 4,
+        "SA": 3,
+        "ES": 8,
+        "IT": 17,
+        "TW": 1,
+        "PL": 7,
+        "BR": 7,
+        "JP": 11,
+        "IE": 1,
+        "FI": 3,
+        "IL": 1,
+        "ET": 1,
+        "PK": 1,
+        "NL": 3,
+        "MX": 5,
+        "HU": 3,
+        "SD": 1,
+        "PE": 2,
+        "CA": 2,
+        "UY": 1,
+        "CO": 2,
+        "DK": 1,
+        "OM": 1,
+        "CH": 1,
+        "AT": 2,
+        "LT": 1,
+        "HK": 2,
+        "MY": 1,
+        "TH": 1,
+        "PT": 1,
+        "LU": 2,
+        "SK": 1,
+        "SG": 1,
+        "JO": 1,
+        "RO": 1
+      },
+      "stageCounts": {
+        "innovation": 447,
+        "scaling": 14,
+        "adoption": 12,
+        "investment": 28
+      },
+      "fundingUsd": 0,
+      "totalEntries": 6450,
+      "windowCap": 600
     }
   ],
   "notes": [
@@ -134762,7 +133542,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-12-29T22:39:35.500Z",
+      "lastSuccessfulPull": "2026-12-30T05:10:22.339Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -134778,10 +133558,6 @@
       "key": "arxiv-fallback",
       "lastRunOutcome": "not-attempted",
       "recentMisses": [
-        {
-          "date": "2026-11-15",
-          "outcome": "not-attempted"
-        },
         {
           "date": "2026-11-16",
           "outcome": "not-attempted"
@@ -134957,12 +133733,16 @@
         {
           "date": "2026-12-29",
           "outcome": "not-attempted"
+        },
+        {
+          "date": "2026-12-30",
+          "outcome": "not-attempted"
         }
       ]
     },
     {
       "sourceName": "EPO Patents",
-      "lastSuccessfulPull": "2026-12-29T22:39:35.500Z",
+      "lastSuccessfulPull": "2026-12-30T05:10:22.339Z",
       "pollCadence": "every 3 hours (the same GitHub Actions run as every other automated source)",
       "structuralLag": "~18 months typical (patent office filing-to-publication lag)",
       "coverageGaps": "needs EPO_KEY/EPO_SECRET — skipped entirely (soft-fail) if unset",
@@ -134981,7 +133761,7 @@
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-12-29T22:39:35.500Z",
+      "lastSuccessfulPull": "2026-12-30T05:10:22.339Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -134996,7 +133776,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-12-29T22:39:35.500Z",
+      "lastSuccessfulPull": "2026-12-30T05:10:22.339Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -135005,7 +133785,7 @@
     },
     {
       "sourceName": "Federal research grants by program (USASpending)",
-      "lastSuccessfulPull": "2026-12-29T22:39:35.500Z",
+      "lastSuccessfulPull": "2026-12-30T05:10:22.339Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key; only configured for verticals where NSF's keyword search is measurably the wrong instrument",
       "structuralLag": "USASpending typically posts within days to weeks of award execution",
       "coverageGaps": "US federal assistance awards only, so the same US weighting NSF carries. Filtered by the funder's own CFDA program number rather than by keyword, which is why it is on-topic where NSF is not — but it is a top-100-by-award-size sample rather than a census, since the real result set is larger than one page. Only space is configured (NASA 43.012 Space Technology); NIH for biotechnology is the obvious next addition and is unbuilt.",
@@ -135021,10 +133801,6 @@
       "key": "sam-gov",
       "lastRunOutcome": "failed",
       "recentMisses": [
-        {
-          "date": "2026-11-15",
-          "outcome": "failed"
-        },
         {
           "date": "2026-11-16",
           "outcome": "failed"
@@ -135200,12 +133976,16 @@
         {
           "date": "2026-12-29",
           "outcome": "failed"
+        },
+        {
+          "date": "2026-12-30",
+          "outcome": "failed"
         }
       ]
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-12-29T22:39:35.500Z",
+      "lastSuccessfulPull": "2026-12-30T05:10:22.339Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -135214,7 +133994,7 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-12-29T22:39:35.500Z",
+      "lastSuccessfulPull": "2026-12-30T05:10:22.339Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
@@ -135233,7 +134013,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-12-29T22:39:35.500Z",
+      "lastSuccessfulPull": "2026-12-30T05:10:22.339Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -135242,7 +134022,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-12-29T22:39:35.500Z",
+      "lastSuccessfulPull": "2026-12-30T05:10:22.339Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -135251,7 +134031,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-12-29T22:39:35.500Z",
+      "lastSuccessfulPull": "2026-12-30T05:10:22.339Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -135260,7 +134040,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-12-29T22:39:35.500Z",
+      "lastSuccessfulPull": "2026-12-30T05:10:22.339Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -135276,10 +134056,6 @@
       "key": "pitchbook-transactions",
       "lastRunOutcome": "not-attempted",
       "recentMisses": [
-        {
-          "date": "2026-11-15",
-          "outcome": "not-attempted"
-        },
         {
           "date": "2026-11-16",
           "outcome": "not-attempted"
@@ -135455,12 +134231,16 @@
         {
           "date": "2026-12-29",
           "outcome": "not-attempted"
+        },
+        {
+          "date": "2026-12-30",
+          "outcome": "not-attempted"
         }
       ]
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-12-29T22:39:35.500Z",
+      "lastSuccessfulPull": "2026-12-30T05:10:22.339Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -135473,238 +134253,238 @@
       "symbol": "RKLB",
       "name": "Rocket Lab Corporation Common Stock",
       "marketCapUsd": 36478456203.825,
-      "asOf": "2026-12-29T22:28:02.362Z",
+      "asOf": "2026-12-30T04:58:39.261Z",
       "url": "https://www.rocketlabusa.com"
     },
     {
       "symbol": "LUNR",
       "name": "Intuitive Machines, Inc. Class A Common Stock",
       "marketCapUsd": 1688796658.6399999,
-      "asOf": "2026-12-29T22:28:17.574Z",
+      "asOf": "2026-12-30T04:58:54.301Z",
       "url": "https://www.intuitivemachines.com"
     },
     {
       "symbol": "RDW",
       "name": "Redwire Corporation",
       "marketCapUsd": 1538848793.4,
-      "asOf": "2026-12-29T22:28:32.763Z",
+      "asOf": "2026-12-30T04:59:09.351Z",
       "url": "https://www.rdw.com"
     },
     {
       "symbol": "SPCE",
       "name": "Virgin Galactic Holdings, Inc.",
       "marketCapUsd": 169883829.92000002,
-      "asOf": "2026-12-29T22:28:47.949Z",
+      "asOf": "2026-12-30T04:59:24.414Z",
       "url": "https://www.virgingalactic.com"
     },
     {
       "symbol": "MNTS",
       "name": "Momentus Inc. Class A Common Stock",
       "marketCapUsd": 41629683.73,
-      "asOf": "2026-12-29T22:29:03.156Z",
+      "asOf": "2026-12-30T04:59:39.484Z",
       "url": "https://www.momentus.space"
     },
     {
       "symbol": "VOYG",
       "name": "Voyager Technologies, Inc.",
       "marketCapUsd": 1370511356.95,
-      "asOf": "2026-12-29T22:29:18.347Z",
+      "asOf": "2026-12-30T04:59:54.573Z",
       "url": "https://www.voyagertechnologies.com"
     },
     {
       "symbol": "SIDU",
       "name": "Sidus Space, Inc. Class A Common Stock",
       "marketCapUsd": 103249832.52,
-      "asOf": "2026-12-29T22:29:33.533Z",
+      "asOf": "2026-12-30T05:00:09.626Z",
       "url": "https://www.sidusspace.com"
     },
     {
       "symbol": "ASTS",
       "name": "AST SpaceMobile, Inc. Class A Common Stock",
       "marketCapUsd": 8250769647,
-      "asOf": "2026-12-29T22:29:48.718Z",
+      "asOf": "2026-12-30T05:00:24.708Z",
       "url": "https://www.ast-science.com"
     },
     {
       "symbol": "PL",
       "name": "Planet Labs PBC",
       "marketCapUsd": 4452970416.17,
-      "asOf": "2026-12-29T22:30:03.958Z",
+      "asOf": "2026-12-30T05:00:39.761Z",
       "url": "https://www.planet.com"
     },
     {
       "symbol": "BKSY",
       "name": "BlackSky Technology Inc.",
       "marketCapUsd": 697907001.84,
-      "asOf": "2026-12-29T22:30:19.144Z",
+      "asOf": "2026-12-30T05:00:54.856Z",
       "url": "https://www.blacksky.com"
     },
     {
       "symbol": "SPIR",
       "name": "Spire Global, Inc.",
       "marketCapUsd": 320371522.56,
-      "asOf": "2026-12-29T22:30:34.327Z",
+      "asOf": "2026-12-30T05:01:09.959Z",
       "url": "https://www.spire.com"
     },
     {
       "symbol": "VSAT",
       "name": "Viasat Inc",
       "marketCapUsd": 8312401657.88,
-      "asOf": "2026-12-29T22:30:49.515Z",
+      "asOf": "2026-12-30T05:01:25.005Z",
       "url": "https://www.viasat.com"
     },
     {
       "symbol": "GSAT",
       "name": "Globalstar, Inc. Common Stock",
       "marketCapUsd": 11348174880.449999,
-      "asOf": "2026-12-29T22:31:19.909Z",
+      "asOf": "2026-12-30T05:01:55.131Z",
       "url": "https://www.globalstar.com"
     },
     {
       "symbol": "TSAT",
       "name": "Telesat Corporation Class A Common Shares and Class B Variable Voting Shares",
       "marketCapUsd": 803440113.4,
-      "asOf": "2026-12-29T22:31:35.099Z",
+      "asOf": "2026-12-30T05:02:10.198Z",
       "url": "https://www.telesat.com"
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corp.",
       "marketCapUsd": 144056803550.4,
-      "asOf": "2026-12-29T22:31:50.303Z",
+      "asOf": "2026-12-30T05:02:25.244Z",
       "url": "https://www.lockheedmartin.com"
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman Corp.",
       "marketCapUsd": 82434340387.14,
-      "asOf": "2026-12-29T22:32:05.549Z",
+      "asOf": "2026-12-30T05:02:40.321Z",
       "url": "https://www.northropgrumman.com"
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
       "marketCapUsd": 283719875217,
-      "asOf": "2026-12-29T22:32:20.737Z",
+      "asOf": "2026-12-30T05:02:55.448Z",
       "url": "https://www.rtx.com"
     },
     {
       "symbol": "BA",
       "name": "Boeing Company",
       "marketCapUsd": 128170853295.6,
-      "asOf": "2026-12-29T22:32:35.942Z",
+      "asOf": "2026-12-30T05:03:10.557Z",
       "url": "https://www.boeing.com"
     },
     {
       "symbol": "GD",
       "name": "General Dynamics Corporation",
       "marketCapUsd": 102849845882.49,
-      "asOf": "2026-12-29T22:32:51.127Z",
+      "asOf": "2026-12-30T05:03:25.605Z",
       "url": "https://www.gd.com"
     },
     {
       "symbol": "LHX",
       "name": "L3Harris Technologies, Inc.",
       "marketCapUsd": 50890522336.23,
-      "asOf": "2026-12-29T22:33:06.325Z",
+      "asOf": "2026-12-30T05:03:40.728Z",
       "url": "https://www.l3harris.com"
     },
     {
       "symbol": "LDOS",
       "name": "Leidos Holdings, Inc.",
       "marketCapUsd": 16896265534.5,
-      "asOf": "2026-12-29T22:33:21.520Z",
+      "asOf": "2026-12-30T05:03:55.872Z",
       "url": "https://www.leidos.com"
     },
     {
       "symbol": "HII",
       "name": "Huntington Ingalls Industries, Inc.",
       "marketCapUsd": 12604422351.6,
-      "asOf": "2026-12-29T22:33:36.718Z",
+      "asOf": "2026-12-30T05:04:10.996Z",
       "url": "https://www.hii.com"
     },
     {
       "symbol": "KTOS",
       "name": "Kratos Defense & Security Solutions, Inc.",
       "marketCapUsd": 6188550207.959999,
-      "asOf": "2026-12-29T22:33:51.915Z",
+      "asOf": "2026-12-30T05:04:26.137Z",
       "url": "https://www.kratosdefense.com"
     },
     {
       "symbol": "AVAV",
       "name": "AeroVironment, Inc.",
       "marketCapUsd": 6637552448.735001,
-      "asOf": "2026-12-29T22:34:07.107Z",
+      "asOf": "2026-12-30T05:04:41.204Z",
       "url": "https://www.avinc.com"
     },
     {
       "symbol": "TXT",
       "name": "Textron, Inc.",
       "marketCapUsd": 13951782270.44,
-      "asOf": "2026-12-29T22:34:22.295Z",
+      "asOf": "2026-12-30T05:04:56.262Z",
       "url": "https://www.textron.com"
     },
     {
       "symbol": "ESLT",
       "name": "Elbit Systems Ltd",
       "marketCapUsd": 39179428633.3,
-      "asOf": "2026-12-29T22:34:37.485Z",
+      "asOf": "2026-12-30T05:05:11.375Z",
       "url": "https://www.elbitsystems.com"
     },
     {
       "symbol": "HEI",
       "name": "HEICO Corporation",
       "marketCapUsd": 48512590423.6,
-      "asOf": "2026-12-29T22:34:52.719Z",
+      "asOf": "2026-12-30T05:05:26.413Z",
       "url": "https://www.heico.com"
     },
     {
       "symbol": "TDG",
       "name": "TransDigm Group Incorporated",
       "marketCapUsd": 71195518212.84,
-      "asOf": "2026-12-29T22:35:07.923Z",
+      "asOf": "2026-12-30T05:05:41.520Z",
       "url": "https://www.transdigm.com"
     },
     {
       "symbol": "ATRO",
       "name": "Astronics Corp",
       "marketCapUsd": 3190945198.91,
-      "asOf": "2026-12-29T22:35:23.134Z",
+      "asOf": "2026-12-30T05:05:56.629Z",
       "url": "https://www.astronics.com"
     },
     {
       "symbol": "CW",
       "name": "Curtiss-Wright Corp.",
       "marketCapUsd": 18421955408.8,
-      "asOf": "2026-12-29T22:35:38.322Z",
+      "asOf": "2026-12-30T05:06:11.735Z",
       "url": "https://www.curtisswright.com"
     },
     {
       "symbol": "TDY",
       "name": "Teledyne Technologies Incorporated",
       "marketCapUsd": 30692479213.9,
-      "asOf": "2026-12-29T22:35:53.509Z",
+      "asOf": "2026-12-30T05:06:26.773Z",
       "url": "https://www.teledyne.com"
     },
     {
       "symbol": "BWXT",
       "name": "BWX Technologies, Inc.",
       "marketCapUsd": 12888916461.99,
-      "asOf": "2026-12-29T22:36:08.716Z",
+      "asOf": "2026-12-30T05:06:41.886Z",
       "url": "https://www.bwxt.com"
     },
     {
       "symbol": "HWM",
       "name": "Howmet Aerospace Inc.",
       "marketCapUsd": 99184479415.79999,
-      "asOf": "2026-12-29T22:36:23.924Z",
+      "asOf": "2026-12-30T05:06:56.938Z",
       "url": "https://www.howmet.com"
     },
     {
       "symbol": "TRMB",
       "name": "Trimble Inc. Common Stock",
       "marketCapUsd": 13242221952.765,
-      "asOf": "2026-12-29T22:36:39.113Z",
+      "asOf": "2026-12-30T05:07:11.983Z",
       "url": "https://www.trimble.com"
     }
   ],
