@@ -1,6 +1,6 @@
 {
   "technology": "space",
-  "generatedAt": "2026-12-31T20:06:04.153Z",
+  "generatedAt": "2027-01-01T02:36:26.880Z",
   "entries": [
     {
       "id": "seed-falcon9-first-landing-2015",
@@ -18716,7 +18716,7 @@
       "date": "2022-11-21",
       "url": "https://doi.org/10.1109/jiot.2022.3222831",
       "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
-      "citations": 112,
+      "citations": 140,
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "beijing university of posts and telecommunications",
       "relevanceScore": 0.6
@@ -18732,7 +18732,7 @@
       "date": "2023-03-09",
       "url": "https://doi.org/10.1016/j.asr.2023.03.014",
       "countryEvidence": "institution country codes [CN, CN, CN] → CN",
-      "citations": 112,
+      "citations": 135,
       "ingestedAt": "2026-09-03T16:59:19.089Z",
       "orgId": "northwestern polytechnical university",
       "relevanceScore": 0.6
@@ -18748,7 +18748,7 @@
       "date": "2022-04-05",
       "url": "https://doi.org/10.1002/prep.202100283",
       "countryEvidence": "institution country codes [AR, AR, BR, BR] → AR",
-      "citations": 113,
+      "citations": 129,
       "collaboratingCountries": [
         "AR",
         "BR"
@@ -18767,8 +18767,8 @@
       "org": "King Abdullah University of Science and Technology",
       "date": "2022-04-01",
       "url": "https://doi.org/10.1109/mcom.001.2100800",
-      "countryEvidence": "institution country codes [SA, IE, SA] → SA",
-      "citations": 110,
+      "countryEvidence": "institution country codes [SA, IE, SA, SA] → SA",
+      "citations": 132,
       "collaboratingCountries": [
         "IE",
         "SA"
@@ -18860,7 +18860,7 @@
       "date": "2022-08-03",
       "url": "https://doi.org/10.1109/jsac.2022.3196119",
       "countryEvidence": "institution country codes [SG, CN, CN, SG, CN, CN] → CN",
-      "citations": 110,
+      "citations": 133,
       "collaboratingCountries": [
         "CN",
         "SG"
@@ -18912,7 +18912,7 @@
       "date": "2023-04-17",
       "url": "https://doi.org/10.1109/mnet.131.2200477",
       "countryEvidence": "institution country codes [CN, CN, CN, AU, IN, TW] → CN",
-      "citations": 112,
+      "citations": 134,
       "collaboratingCountries": [
         "AU",
         "CN",
@@ -19072,7 +19072,7 @@
       "date": "2022-08-03",
       "url": "https://doi.org/10.1109/jsac.2022.3196128",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CA, CN] → CN",
-      "citations": 108,
+      "citations": 133,
       "collaboratingCountries": [
         "CA",
         "CN"
@@ -19202,7 +19202,7 @@
       "date": "2022-01-27",
       "url": "https://doi.org/10.1109/twc.2022.3144472",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, LU, CN, CN, CN, CN, LU] → CN",
-      "citations": 107,
+      "citations": 131,
       "collaboratingCountries": [
         "CN",
         "LU"
@@ -35564,7 +35564,7 @@
       "date": "2022-11-16",
       "url": "https://doi.org/10.1109/tcomm.2022.3222460",
       "countryEvidence": "institution country codes [CN, CN] → CN",
-      "citations": 107,
+      "citations": 127,
       "ingestedAt": "2026-09-18T08:38:26.791Z",
       "orgId": "jilin university",
       "relevanceScore": 0.6
@@ -48849,12 +48849,6 @@
       "url": "https://doi.org/10.1080/00102202.2026.2740637",
       "countryEvidence": "institution country codes [CN, CN] → CN",
       "citations": 0,
-      "abstract": "Cold-flow atomization quality is widely used as a design basis for impinging injectors because it can be evaluated more safely and economically than hot-fire testing. However, whether better cold-flow atomization necessarily leads to…",
-      "authors": [
-        "Kaifang Guo",
-        "Sun Dechuan"
-      ],
-      "venue": "Combustion Science and Technology",
       "ingestedAt": "2026-10-04T12:21:14.567Z",
       "orgId": "dalian university of technology",
       "relevanceScore": 0.6
@@ -48871,16 +48865,6 @@
       "url": "https://doi.org/10.1088/1361-6501/aeafcc",
       "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "Abstract Strong sky background radiation and motion-induced signal smearing are the key factors limiting the effective detection of low earth orbit (LEO) satellites during daytime. To improve the signal-to-noise ratio (SNR) and detection…",
-      "authors": [
-        "Ying Yu",
-        "Jiaxuan Li",
-        "Haonan Liu",
-        "Jingbo Zhu",
-        "Dongkai Dai",
-        "Shiqiao Qin"
-      ],
-      "venue": "Measurement Science and Technology",
       "ingestedAt": "2026-10-04T12:21:14.567Z",
       "orgId": "national university of defense technology",
       "relevanceScore": 0.6
@@ -48897,13 +48881,6 @@
       "url": "https://doi.org/10.1080/00102202.2026.2735458",
       "countryEvidence": "institution country codes [CN, CN, CN] → CN",
       "citations": 0,
-      "abstract": "This paper presents a coupled co-simulation framework integrating a finite volume method (FVM) based two‑phase flow interior ballistic model with a finite element method (FEM) based projectile engraving model to investigate transient…",
-      "authors": [
-        "Shaoquan Wang",
-        "Qiang Li",
-        "Chengming Li"
-      ],
-      "venue": "Combustion Science and Technology",
       "ingestedAt": "2026-10-04T12:21:14.567Z",
       "orgId": "north university of china",
       "relevanceScore": 0.6
@@ -48920,11 +48897,6 @@
       "url": "https://doi.org/10.1002/sat.70092",
       "countryEvidence": "institution country codes [KR] → KR",
       "citations": 0,
-      "abstract": "ABSTRACT Recently, the integrated satellite‐terrestrial network (ISTN) system offers a promising solution for extending wireless communication services to remote and underserved areas. To effectively provide a variety of services, it is…",
-      "authors": [
-        "Sungwook Kim"
-      ],
-      "venue": "International Journal of Satellite Communications and Networking",
       "ingestedAt": "2026-10-04T12:21:14.567Z",
       "orgId": "sogang university",
       "relevanceScore": 0.6
@@ -49062,16 +49034,6 @@
       "url": "https://doi.org/10.1007/s12217-026-10290-z",
       "countryEvidence": "institution country codes [IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT, IT] → IT",
       "citations": 0,
-      "abstract": "Suborbital spaceflight platforms are increasingly being considered as accessible environments for conducting life-science research under spaceflight conditions. Biological investigations during space missions play an important role in…",
-      "authors": [
-        "Laura Guarnaccia",
-        "Stefania Elena Navone",
-        "Simona Ferraro",
-        "Laura Begani",
-        "Noreen M. Gervasi",
-        "Pietro Tondo"
-      ],
-      "venue": "Microgravity Science and Technology",
       "ingestedAt": "2026-10-05T13:55:20.184Z",
       "orgId": "fondazione irccs ca granda ospedale maggiore policlinico",
       "relevanceScore": 0.6
@@ -50001,15 +49963,6 @@
       "url": "https://doi.org/10.3390/systems14101246",
       "countryEvidence": "institution country codes [MN, MN, MN, MN, MN, MN, MN] → MN",
       "citations": 0,
-      "abstract": "As the global space sector enters the NewSpace era, developing countries such as Mongolia face significant challenges in developing functional space programs without the institutional legacy of established space powers. This study examines…",
-      "authors": [
-        "Tuguldur Ulambayar",
-        "Turtogtokh Tumenjargal",
-        "Begzsuren Tumendemberel",
-        "Batbayar Vandansambuu",
-        "Erdenebaatar Dashdondog"
-      ],
-      "venue": "Systems",
       "ingestedAt": "2026-10-06T13:16:38.698Z",
       "orgId": "national university of mongolia",
       "relevanceScore": 0.6
@@ -55482,7 +55435,7 @@
       "date": "2022-10-06",
       "url": "https://doi.org/10.1109/tcomm.2022.3212729",
       "countryEvidence": "institution country codes [TW, IN, TW, TW, GB] → TW",
-      "citations": 122,
+      "citations": 136,
       "collaboratingCountries": [
         "GB",
         "IN",
@@ -75755,7 +75708,7 @@
       "date": "2022-02-23",
       "url": "https://doi.org/10.1109/tits.2022.3150176",
       "countryEvidence": "institution country codes [KR, KR, KR, KR, US, KR] → KR",
-      "citations": 121,
+      "citations": 137,
       "collaboratingCountries": [
         "KR",
         "US"
@@ -126818,6 +126771,1688 @@
       "abstract": "The White House’s National Space Security Strategy (NSSS) under President Trump’s Executive Order 14369, released in late December, argues for continued U.S. supremacy in space. The report, issued Dec. 29, […] The post Trump’s National…",
       "ingestedAt": "2026-12-31T20:06:04.153Z",
       "relevanceScore": 0.75
+    },
+    {
+      "id": "oa-W4389223439",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "paper",
+      "title": "The Near-Earth Object Surveyor Mission",
+      "org": "California Institute of Technology",
+      "date": "2023-12-01",
+      "url": "https://doi.org/10.3847/psj/ad0468",
+      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, PR, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
+      "citations": 137,
+      "collaboratingCountries": [
+        "PR",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "california institute of technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4386280791",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Digital Twin-Driven Collaborative Scheduling for Heterogeneous Task and Edge-End Resource via Multi-Agent Deep Reinforcement Learning",
+      "org": "Shenyang Institute of Automation",
+      "date": "2023-08-30",
+      "url": "https://doi.org/10.1109/jsac.2023.3310066",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 136,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "shenyang institute of automation",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4295789133",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Cooperative Trajectory Design of Multiple UAV Base Stations With Heterogeneous Graph Neural Networks",
+      "org": "National University of Defense Technology",
+      "date": "2022-09-14",
+      "url": "https://doi.org/10.1109/twc.2022.3204794",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 136,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "national university of defense technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4210421515",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Science Goals and Mission Architecture of the Europa Lander Mission Concept",
+      "org": "California Institute of Technology",
+      "date": "2022-01-01",
+      "url": "https://doi.org/10.3847/psj/ac4493",
+      "countryEvidence": "institution country codes [US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, IT, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US, US] → US",
+      "citations": 136,
+      "collaboratingCountries": [
+        "IT",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "california institute of technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4210546541",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Multi-objective deep reinforcement learning based time-frequency resource allocation for multi-beam satellite communications",
+      "org": "Sun Yat-sen University",
+      "date": "2022-01-01",
+      "url": "https://doi.org/10.23919/jcc.2022.01.007",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
+      "citations": 136,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "sun yat sen university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4290068817",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Unveiling the Space Weather During the Starlink Satellites Destruction Event on 4 February 2022",
+      "org": "Chinese Academy of Sciences",
+      "date": "2022-08-12",
+      "url": "https://doi.org/10.1029/2022sw003152",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, HK, US, US, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 135,
+      "collaboratingCountries": [
+        "CN",
+        "HK",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "chinese academy of sciences",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4309805845",
+      "stage": "innovation",
+      "country": "CA",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Reconfigurable Intelligent Surfaces Empowered THz Communication in LEO Satellite Networks",
+      "org": "Istanbul Technical University",
+      "date": "2022-01-01",
+      "url": "https://doi.org/10.1109/access.2022.3223086",
+      "countryEvidence": "institution country codes [TR, CA, US, CA] → CA",
+      "citations": 135,
+      "collaboratingCountries": [
+        "CA",
+        "TR",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "istanbul technical university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4390204245",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Energy Efficient Task Offloading and Resource Allocation in Air-Ground Integrated MEC Systems: A Distributed Online Approach",
+      "org": "Beijing Information Science & Technology University",
+      "date": "2023-12-25",
+      "url": "https://doi.org/10.1109/tmc.2023.3346431",
+      "countryEvidence": "institution country codes [CN, CN, MO, CN, CA] → CN",
+      "citations": 134,
+      "collaboratingCountries": [
+        "CA",
+        "CN",
+        "MO"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "beijing information science technology university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4312971400",
+      "stage": "innovation",
+      "country": "CA",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Distributed Massive MIMO for LEO Satellite Networks",
+      "org": "Carleton University",
+      "date": "2022-01-01",
+      "url": "https://doi.org/10.1109/ojcoms.2022.3219419",
+      "countryEvidence": "institution country codes [CA, EG, CA, CA, CA] → CA",
+      "citations": 134,
+      "collaboratingCountries": [
+        "CA",
+        "EG"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "carleton university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4319591143",
+      "stage": "innovation",
+      "country": "FR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "A dense ring of the trans-Neptunian object Quaoar outside its Roche limit",
+      "org": "Laboratório Interinstitucional de e-Astronomia",
+      "date": "2023-02-08",
+      "url": "https://doi.org/10.1038/s41586-022-05629-6",
+      "countryEvidence": "institution country codes [BR, BR, BR, BR, FR, FR, FR, FR, FR, BR, ES, ES, FI, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, FR, BR, BR, ES, ES, DE, BR, FR, FR, FR, FR, FR, BR, BR, BR, BR, BR, BR, BR, BR, BR, BR, ES, GB, US, BR, BR, FR, BE, FR, FR, FR, FR, FR, FR, US, ES, ES, US, BR, BR, BR, BR, ES, ES, US, ES, ES, FR, FR, FR, FR, FR, BR, BR, CH, CH, BE, GB, GB, IT, IT, SE, SE, GB, GB, SE, SE, CH, SE, SE, GB, GB, MA, GB, US, FR, FR, FR, BE, AU, GB, GB, GB, GB, US] → FR",
+      "citations": 133,
+      "collaboratingCountries": [
+        "AU",
+        "BE",
+        "BR",
+        "CH",
+        "DE",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "IT",
+        "MA",
+        "SE",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "laboratório interinstitucional de e astronomia",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W3213485672",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Optimizing Number, Placement, and Backhaul Connectivity of Multi-UAV Networks",
+      "org": "Virginia Tech",
+      "date": "2022-06-20",
+      "url": "https://doi.org/10.1109/jiot.2022.3184323",
+      "countryEvidence": "institution country codes [US, US, US, US, US, US] → US",
+      "citations": 133,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "virginia tech",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4285195589",
+      "stage": "innovation",
+      "country": "KR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "6G R&D vision: Requirements and candidate technologies",
+      "org": "Korea University",
+      "date": "2022-04-01",
+      "url": "https://doi.org/10.23919/jcn.2022.000015",
+      "countryEvidence": "institution country codes [KR, KR, KR, KR, KR, KR, KR, KR, KR, KR, KR, KR] → KR",
+      "citations": 133,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "korea university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4321016411",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "OTFS Enabled LEO Satellite Communications: A Promising Solution to Severe Doppler Effects",
+      "org": "Xidian University",
+      "date": "2023-02-16",
+      "url": "https://doi.org/10.1109/mnet.129.2200458",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, AU, CN, GB] → CN",
+      "citations": 132,
+      "collaboratingCountries": [
+        "AU",
+        "CN",
+        "GB"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "xidian university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4313525815",
+      "stage": "innovation",
+      "country": "FR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Low-Earth Orbit User Segment in the Ku and Ka-Band: An Overview of Antennas and RF Front-End Technologies",
+      "org": "Centre National de la Recherche Scientifique",
+      "date": "2023-01-02",
+      "url": "https://doi.org/10.1109/mmm.2022.3217961",
+      "countryEvidence": "institution country codes [IT, NL, DE, FR, FR, FR, FR, FR, GB, FR, FR, FR, FR, FR, IT, SE, FR, NL, FR, FR, FR, FR] → FR",
+      "citations": 132,
+      "collaboratingCountries": [
+        "DE",
+        "FR",
+        "GB",
+        "IT",
+        "NL",
+        "SE"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "centre national de la recherche scientifique",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4362714671",
+      "stage": "innovation",
+      "country": "LU",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Rate Splitting Multiple Access for Next Generation Cognitive Radio Enabled LEO Satellite Networks",
+      "org": "University of Luxembourg",
+      "date": "2023-04-07",
+      "url": "https://doi.org/10.1109/twc.2023.3263116",
+      "countryEvidence": "institution country codes [LU, LU, US, LU, LU, LU, LU, CN, GB, LU, LU, LU, LU, CA] → LU",
+      "citations": 131,
+      "collaboratingCountries": [
+        "CA",
+        "CN",
+        "GB",
+        "LU",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "university of luxembourg",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4313575385",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Satellite Pose Estimation Competition 2021: Results and Analyses",
+      "org": "Stanford University",
+      "date": "2023-01-05",
+      "url": "https://doi.org/10.1016/j.actaastro.2023.01.002",
+      "countryEvidence": "institution country codes [US, FR, AU, CN, AU, FR, US] → US",
+      "citations": 131,
+      "collaboratingCountries": [
+        "AU",
+        "CN",
+        "FR",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "stanford university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4295113647",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Chang’E-5 samples reveal high water content in lunar minerals",
+      "org": "Chinese Academy of Sciences",
+      "date": "2022-09-10",
+      "url": "https://doi.org/10.1038/s41467-022-33095-1",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 131,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "chinese academy of sciences",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4225765847",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Energy-Efficient Hybrid Beamforming for Multilayer RIS-Assisted Secure Integrated Terrestrial-Aerial Networks",
+      "org": "National University of Defense Technology",
+      "date": "2022-04-26",
+      "url": "https://doi.org/10.1109/tcomm.2022.3170632",
+      "countryEvidence": "institution country codes [CN, CN, CN, GB, GB, LU, LU, AU, CN] → CN",
+      "citations": 131,
+      "collaboratingCountries": [
+        "AU",
+        "CN",
+        "GB",
+        "LU"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "national university of defense technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4392309268",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Satellite-Terrestrial Coordinated Multi-Satellite Beam Hopping Scheduling Based on Multi-Agent Deep Reinforcement Learning",
+      "org": "Beijing National Research Center for Information Science and Technology",
+      "date": "2024-02-29",
+      "url": "https://doi.org/10.1109/twc.2024.3368689",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 130,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "beijing national research center for information science and technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4385444708",
+      "stage": "innovation",
+      "country": "KR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Satellite-Based ITS Data Offloading & Computation in 6G Networks: A Cooperative Multi-Agent Proximal Policy Optimization DRL With Attention Approach",
+      "org": "Kyung Hee University",
+      "date": "2023-08-01",
+      "url": "https://doi.org/10.1109/tmc.2023.3300314",
+      "countryEvidence": "institution country codes [KR, KR, SE, US, KR, US, KR] → KR",
+      "citations": 130,
+      "collaboratingCountries": [
+        "KR",
+        "SE",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "kyung hee university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4399739445",
+      "stage": "innovation",
+      "country": "DE",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Private infrastructure in geopolitical conflicts: the case of Starlink and the war in Ukraine",
+      "org": "University of Tübingen",
+      "date": "2024-06-17",
+      "url": "https://doi.org/10.1177/13540661241260653",
+      "countryEvidence": "institution country codes [DE] → DE",
+      "citations": 129,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "university of tübingen",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4285246466",
+      "stage": "innovation",
+      "country": "GB",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Building a launchpad for satellite cyber-security research: lessons from 60 years of spaceflight",
+      "org": "University of Oxford",
+      "date": "2022-01-01",
+      "url": "https://doi.org/10.1093/cybsec/tyac008",
+      "countryEvidence": "institution country codes [GB, GB] → GB",
+      "citations": 129,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "university of oxford",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4401542930",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Satellite Drag Analysis During the May 2024 Gannon Geomagnetic Storm",
+      "org": "Massachusetts Institute of Technology",
+      "date": "2024-08-13",
+      "url": "https://doi.org/10.2514/1.a36164",
+      "countryEvidence": "institution country codes [US, US] → US",
+      "citations": 128,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "massachusetts institute of technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4395447243",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "RIS-Empowered Satellite-Aerial-Terrestrial Networks With PD-NOMA",
+      "org": "Space Engineering University",
+      "date": "2024-01-01",
+      "url": "https://doi.org/10.1109/comst.2024.3393612",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, ZA, IE, LB, IE, CN, GR, US] → CN",
+      "citations": 128,
+      "collaboratingCountries": [
+        "CN",
+        "GR",
+        "IE",
+        "LB",
+        "US",
+        "ZA"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "space engineering university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4387343941",
+      "stage": "innovation",
+      "country": "AU",
+      "provenance": "live",
+      "source": "paper",
+      "title": "A Survey on UAV-Enabled Edge Computing: Resource Management Perspective",
+      "org": "The University of Adelaide",
+      "date": "2023-10-21",
+      "url": "https://doi.org/10.1145/3626566",
+      "countryEvidence": "institution country codes [AU, AU, AU] → AU",
+      "citations": 128,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "the university of adelaide",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4377944263",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "The Advanced Space-Based Solar Observatory (ASO-S)",
+      "org": "Chinese Academy of Sciences",
+      "date": "2023-05-24",
+      "url": "https://doi.org/10.1007/s11207-023-02166-x",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 128,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "chinese academy of sciences",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4375929104",
+      "stage": "innovation",
+      "country": "DE",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Federated Learning in Satellite Constellations",
+      "org": "University of Bremen",
+      "date": "2023-05-08",
+      "url": "https://doi.org/10.1109/mnet.132.2200504",
+      "countryEvidence": "institution country codes [DE, DE, DK, DE, DE, DK] → DE",
+      "citations": 127,
+      "collaboratingCountries": [
+        "DE",
+        "DK"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "university of bremen",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W3129807942",
+      "stage": "innovation",
+      "country": "GB",
+      "provenance": "live",
+      "source": "paper",
+      "title": "QoE Optimization for Live Video Streaming in UAV-to-UAV Communications via Deep Reinforcement Learning",
+      "org": "King's College London",
+      "date": "2022-02-16",
+      "url": "https://doi.org/10.1109/tvt.2022.3152146",
+      "countryEvidence": "institution country codes [GB, MY, GB, GB, SE, SE] → GB",
+      "citations": 127,
+      "collaboratingCountries": [
+        "GB",
+        "MY",
+        "SE"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "king s college london",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4391791566",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Dynamic Routing for Integrated Satellite-Terrestrial Networks: A Constrained Multi-Agent Reinforcement Learning Approach",
+      "org": "Beijing Institute of Technology",
+      "date": "2024-02-13",
+      "url": "https://doi.org/10.1109/jsac.2024.3365869",
+      "countryEvidence": "institution country codes [CN, CN, CN, JP, CN, US] → CN",
+      "citations": 126,
+      "collaboratingCountries": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "beijing institute of technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4226077890",
+      "stage": "innovation",
+      "country": "TW",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Rate-Splitting Multiple Access for UAV-Based RIS-Enabled Interference-Limited Vehicular Communication System",
+      "org": "National Sun Yat-sen University",
+      "date": "2022-04-19",
+      "url": "https://doi.org/10.1109/tiv.2022.3168159",
+      "countryEvidence": "institution country codes [IN, TW, TW] → TW",
+      "citations": 126,
+      "collaboratingCountries": [
+        "IN",
+        "TW"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "national sun yat sen university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4406287963",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Highly Energy Release of Aluminum@Ammonium Perchlorate Composites Incorporated with Graphene Oxide‐based Energetic Coordination Polymer",
+      "org": "Northwestern Polytechnical University",
+      "date": "2025-01-10",
+      "url": "https://doi.org/10.1002/adfm.202423205",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 125,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "northwestern polytechnical university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4391407229",
+      "stage": "innovation",
+      "country": "CA",
+      "provenance": "live",
+      "source": "paper",
+      "title": "HAPS for 6G Networks: Potential Use Cases, Open Challenges, and Possible Solutions",
+      "org": "Huawei Technologies (Canada)",
+      "date": "2024-01-31",
+      "url": "https://doi.org/10.1109/mwc.012.2200365",
+      "countryEvidence": "institution country codes [CA, US, CA, CA, CA, CA] → CA",
+      "citations": 125,
+      "collaboratingCountries": [
+        "CA",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "huawei technologies canada",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4387197056",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Cooperative UAV Trajectory Design for Disaster Area Emergency Communications: A Multiagent PPO Method",
+      "org": "Guizhou University",
+      "date": "2023-09-29",
+      "url": "https://doi.org/10.1109/jiot.2023.3320796",
+      "countryEvidence": "institution country codes [CN, CN, CN, AU, CN, CN] → CN",
+      "citations": 125,
+      "collaboratingCountries": [
+        "AU",
+        "CN"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "guizhou university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4312458537",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Satellite-Terrestrial Integrated 6G: An Ultra-Dense LEO Networking Management Architecture",
+      "org": "Nanjing University",
+      "date": "2022-12-12",
+      "url": "https://doi.org/10.1109/mwc.011.2200198",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CA] → CN",
+      "citations": 125,
+      "collaboratingCountries": [
+        "CA",
+        "CN"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "nanjing university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4297910426",
+      "stage": "innovation",
+      "country": "RU",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Space debris removal – Review of technologies and techniques. Flexible or virtual connection between space debris and service spacecraft",
+      "org": "Moscow Aviation Institute",
+      "date": "2022-09-24",
+      "url": "https://doi.org/10.1016/j.actaastro.2022.09.027",
+      "countryEvidence": "institution country codes [RU, RU] → RU",
+      "citations": 125,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "moscow aviation institute",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4295700767",
+      "stage": "innovation",
+      "country": "CA",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Distance-Based Back-Pressure Routing for Load-Balancing LEO Satellite Networks",
+      "org": "University of Victoria",
+      "date": "2022-09-14",
+      "url": "https://doi.org/10.1109/tvt.2022.3206616",
+      "countryEvidence": "institution country codes [CA, CN, CN, CA, CN, CA, CA] → CA",
+      "citations": 125,
+      "collaboratingCountries": [
+        "CA",
+        "CN"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "university of victoria",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4293812336",
+      "stage": "innovation",
+      "country": "DK",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Handover Solutions for 5G Low-Earth Orbit Satellite Networks",
+      "org": "Aalborg University",
+      "date": "2022-01-01",
+      "url": "https://doi.org/10.1109/access.2022.3203189",
+      "countryEvidence": "institution country codes [DK, DK] → DK",
+      "citations": 125,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "aalborg university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4410614307",
+      "stage": "innovation",
+      "country": "FR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Non-Terrestrial Networks for 6G: Integrated, Intelligent, and Ubiquitous Connectivity",
+      "org": "University of Luxembourg",
+      "date": "2025-05-22",
+      "url": "https://doi.org/10.1109/mcomstd.2025.3572635",
+      "countryEvidence": "institution country codes [GB, GB, US, IT, FR, LU, LU, FR, FR, FR, FR, LU, LU, CA] → FR",
+      "citations": 124,
+      "collaboratingCountries": [
+        "CA",
+        "FR",
+        "GB",
+        "IT",
+        "LU",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "university of luxembourg",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4386275795",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Intelligent Task Offloading and Resource Allocation in Digital Twin Based Aerial Computing Networks",
+      "org": "Northwestern Polytechnical University",
+      "date": "2023-08-30",
+      "url": "https://doi.org/10.1109/jsac.2023.3310067",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, FR] → CN",
+      "citations": 124,
+      "collaboratingCountries": [
+        "CN",
+        "FR"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "northwestern polytechnical university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4383101171",
+      "stage": "innovation",
+      "country": "FR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Unintended electromagnetic radiation from Starlink satellites detected with LOFAR between 110 and 188 MHz",
+      "org": "European Science Foundation",
+      "date": "2023-08-10",
+      "url": "https://doi.org/10.1051/0004-6361/202346374",
+      "countryEvidence": "institution country codes [FR, FR, DE, NL, FR, ZA, DE, NL, DE, GB] → FR",
+      "citations": 124,
+      "collaboratingCountries": [
+        "DE",
+        "FR",
+        "GB",
+        "NL",
+        "ZA"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "european science foundation",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4367146885",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Deep Reinforcement Learning and NOMA-Based Multi-Objective RIS-Assisted IS-UAV-TNs: Trajectory Optimization and Beamforming Design",
+      "org": "Space Engineering University",
+      "date": "2023-04-26",
+      "url": "https://doi.org/10.1109/tits.2023.3267607",
+      "countryEvidence": "institution country codes [CN, CN, CN, US, IN, IN, SA, LB, IN] → CN",
+      "citations": 124,
+      "collaboratingCountries": [
+        "CN",
+        "IN",
+        "LB",
+        "SA",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "space engineering university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4310053202",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Blockchain-Based Trusted Traffic Offloading in Space-Air-Ground Integrated Networks (SAGIN): A Federated Reinforcement Learning Approach",
+      "org": "Central South University",
+      "date": "2022-10-13",
+      "url": "https://doi.org/10.1109/jsac.2022.3213317",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, JP] → CN",
+      "citations": 124,
+      "collaboratingCountries": [
+        "CN",
+        "JP"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "central south university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4391046882",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Improved particle swarm optimization with reverse learning and neighbor adjustment for space surveillance network task scheduling",
+      "org": "National University of Defense Technology",
+      "date": "2024-01-20",
+      "url": "https://doi.org/10.1016/j.swevo.2024.101482",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
+      "citations": 123,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "national university of defense technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4386590671",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Cooperative Multi-Agent Deep Reinforcement Learning for Computation Offloading in Digital Twin Satellite Edge Networks",
+      "org": "Beijing University of Posts and Telecommunications",
+      "date": "2023-09-11",
+      "url": "https://doi.org/10.1109/jsac.2023.3313595",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
+      "citations": 123,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "beijing university of posts and telecommunications",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4360999140",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "A solar wind-derived water reservoir on the Moon hosted by impact glass beads",
+      "org": "Chinese Academy of Sciences",
+      "date": "2023-03-27",
+      "url": "https://doi.org/10.1038/s41561-023-01159-6",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, GB, GB, GB, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 123,
+      "collaboratingCountries": [
+        "CN",
+        "GB"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "chinese academy of sciences",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4309566251",
+      "stage": "innovation",
+      "country": "NL",
+      "provenance": "live",
+      "source": "paper",
+      "title": "The current status of deep-sea mining governance at the International Seabed Authority",
+      "org": "Utrecht University",
+      "date": "2022-11-18",
+      "url": "https://doi.org/10.1016/j.marpol.2022.105396",
+      "countryEvidence": "institution country codes [NL, NL, FI, NL, GB, GB] → NL",
+      "citations": 123,
+      "collaboratingCountries": [
+        "FI",
+        "GB",
+        "NL"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "utrecht university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4283659500",
+      "stage": "innovation",
+      "country": "AU",
+      "provenance": "live",
+      "source": "paper",
+      "title": "A Survey on CubeSat Missions and Their Antenna Designs",
+      "org": "University of Wollongong",
+      "date": "2022-06-27",
+      "url": "https://doi.org/10.3390/electronics11132021",
+      "countryEvidence": "institution country codes [AU, AU, AU, AU, AU, IT, AU, AU, PK, AU, IT, RO, IT, IT] → AU",
+      "citations": 123,
+      "collaboratingCountries": [
+        "AU",
+        "IT",
+        "PK",
+        "RO"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "university of wollongong",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4210439192",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Precise orbit determination for BDS satellites",
+      "org": "Wuhan University",
+      "date": "2022-02-03",
+      "url": "https://doi.org/10.1186/s43020-021-00062-y",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 123,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "wuhan university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4407448560",
+      "stage": "innovation",
+      "country": "LU",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Artificial Intelligence for Satellite Communication: A Survey",
+      "org": "Interdisciplinary Centre for Security, Reliability and Trust",
+      "date": "2025-02-13",
+      "url": "https://doi.org/10.1109/comst.2025.3534617",
+      "countryEvidence": "institution country codes [DE, LU, LU, LU, LU, LU, LU, LU, LU, LU, ES, LU, LU, LU, LU, LU, LU, LU, LU, LU, LU, LU, LU, LU, LU, LU, LU, LU, LU, LU, LU, SA, LU, LU, ES, US, LU, LU, LU, LU, LU, KR] → LU",
+      "citations": 122,
+      "collaboratingCountries": [
+        "DE",
+        "ES",
+        "KR",
+        "LU",
+        "SA",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "interdisciplinary centre for security reliability and trust",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4403095032",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Traffic-Aware Lightweight Hierarchical Offloading Toward Adaptive Slicing-Enabled SAGIN",
+      "org": "Fuzhou University",
+      "date": "2024-10-03",
+      "url": "https://doi.org/10.1109/jsac.2024.3459020",
+      "countryEvidence": "institution country codes [CN, CN, GB, CN, CN] → CN",
+      "citations": 122,
+      "collaboratingCountries": [
+        "CN",
+        "GB"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "fuzhou university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4392162234",
+      "stage": "innovation",
+      "country": "US",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Physical properties of asteroid Dimorphos as derived from the DART impact",
+      "org": "Johns Hopkins University Applied Physics Laboratory",
+      "date": "2024-02-26",
+      "url": "https://doi.org/10.1038/s41550-024-02200-3",
+      "countryEvidence": "institution country codes [CH, CH, US, US, US, GB, US, GB, US, US, IT, US, US, US, FR, FR, FR, FR, JP, FR, FR, US, US, IT, IT, FR, FR, FR, FR, US, US, US, US, IT, US, IT, ES, IT, US, IT, DE, ES, US, CZ, US, FR, FR, US, IT, DE, IT, IT] → US",
+      "citations": 122,
+      "collaboratingCountries": [
+        "CH",
+        "CZ",
+        "DE",
+        "ES",
+        "FR",
+        "GB",
+        "IT",
+        "JP",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "johns hopkins university applied physics laboratory",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4394595049",
+      "stage": "innovation",
+      "country": "SG",
+      "provenance": "live",
+      "source": "paper",
+      "title": "A Survey on Random Access Protocols in Direct-Access LEO Satellite-Based IoT Communication",
+      "org": "Singapore University of Technology and Design",
+      "date": "2024-04-09",
+      "url": "https://doi.org/10.1109/comst.2024.3385347",
+      "countryEvidence": "institution country codes [SG, PK, CN, SA, KR, US, SG] → SG",
+      "citations": 121,
+      "collaboratingCountries": [
+        "CN",
+        "KR",
+        "PK",
+        "SA",
+        "SG",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "singapore university of technology and design",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4293198501",
+      "stage": "innovation",
+      "country": "KR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "A Tractable Approach to Coverage Analysis in Downlink Satellite Networks",
+      "org": "Kyungpook National University",
+      "date": "2022-08-25",
+      "url": "https://doi.org/10.1109/twc.2022.3198103",
+      "countryEvidence": "institution country codes [KR, KR, KR] → KR",
+      "citations": 121,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "kyungpook national university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4206437316",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "SatSOT: A Benchmark Dataset for Satellite Video Single Object Tracking",
+      "org": "Chinese Academy of Sciences",
+      "date": "2022-01-01",
+      "url": "https://doi.org/10.1109/tgrs.2022.3140809",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 121,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "chinese academy of sciences",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4295308199",
+      "stage": "innovation",
+      "country": "FR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Space-Terrestrial Integrated Internet of Things: Challenges and Opportunities",
+      "org": "Institut National des Sciences Appliquées de Toulouse",
+      "date": "2022-09-12",
+      "url": "https://doi.org/10.1109/mcom.008.2200215",
+      "countryEvidence": "institution country codes [FR, AR, AR, DE, FR, FR, FR, FR] → FR",
+      "citations": 120,
+      "collaboratingCountries": [
+        "AR",
+        "DE",
+        "FR"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "institut national des sciences appliquées de toulouse",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4312256454",
+      "stage": "innovation",
+      "country": "KR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Integrating LEO Satellites and Multi-UAV Reinforcement Learning for Hybrid FSO/RF Non-Terrestrial Networks",
+      "org": "Korea University",
+      "date": "2022-11-10",
+      "url": "https://doi.org/10.1109/tvt.2022.3220696",
+      "countryEvidence": "institution country codes [US, KR, AU, FI, KR] → KR",
+      "citations": 119,
+      "collaboratingCountries": [
+        "AU",
+        "FI",
+        "KR",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "korea university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4226424807",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Latency versus Reliability in LEO Mega-Constellations: Terrestrial, Aerial, or Space Relay",
+      "org": "Beijing Institute of Technology",
+      "date": "2022-01-01",
+      "url": "https://doi.org/10.1109/tmc.2022.3168081",
+      "countryEvidence": "institution country codes [CN, SA, CN, SA] → CN",
+      "citations": 119,
+      "collaboratingCountries": [
+        "CN",
+        "SA"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "beijing institute of technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4403826580",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Joint Optimization of Trajectory, Offloading, Caching, and Migration for UAV-Assisted MEC",
+      "org": "Yunnan University",
+      "date": "2024-10-28",
+      "url": "https://doi.org/10.1109/tmc.2024.3486995",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, US, US] → CN",
+      "citations": 118,
+      "collaboratingCountries": [
+        "CN",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "yunnan university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4393309853",
+      "stage": "innovation",
+      "country": "EG",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Investigations on OFDM UAV-based free-space optical transmission system with scintillation mitigation for optical wireless communication-to-ground links in atmospheric turbulence",
+      "org": "Mansoura University",
+      "date": "2024-03-29",
+      "url": "https://doi.org/10.1007/s11082-024-06692-1",
+      "countryEvidence": "institution country codes [EG] → EG",
+      "citations": 118,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "mansoura university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4385515388",
+      "stage": "innovation",
+      "country": "GB",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Review of alternative propellants in Hall thrusters",
+      "org": "University of Southampton",
+      "date": "2023-08-03",
+      "url": "https://doi.org/10.1016/j.actaastro.2023.07.047",
+      "countryEvidence": "institution country codes [GB, GB] → GB",
+      "citations": 118,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "university of southampton",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W3174170930",
+      "stage": "innovation",
+      "country": "CA",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Caching and Computation Offloading in High Altitude Platform Station (HAPS) Assisted Intelligent Transportation Systems",
+      "org": "Xidian University",
+      "date": "2022-05-10",
+      "url": "https://doi.org/10.1109/twc.2022.3171824",
+      "countryEvidence": "institution country codes [CN, CA, CA, CA, CN] → CA",
+      "citations": 118,
+      "collaboratingCountries": [
+        "CA",
+        "CN"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "xidian university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4220687754",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Space Weathering of the Chang'e‐5 Lunar Sample From a Mid‐High Latitude Region on the Moon",
+      "org": "Chinese Academy of Sciences",
+      "date": "2022-04-05",
+      "url": "https://doi.org/10.1029/2022gl097875",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, JP, CN, CN, CN] → CN",
+      "citations": 118,
+      "collaboratingCountries": [
+        "CN",
+        "JP"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "chinese academy of sciences",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4214879257",
+      "stage": "innovation",
+      "country": "GB",
+      "provenance": "live",
+      "source": "paper",
+      "title": "SpaceX—Sailing Close to the Space Weather?",
+      "org": "Rutherford Appleton Laboratory",
+      "date": "2022-03-09",
+      "url": "https://doi.org/10.1029/2022sw003074",
+      "countryEvidence": "institution country codes [GB, JP, US] → GB",
+      "citations": 118,
+      "collaboratingCountries": [
+        "GB",
+        "JP",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "rutherford appleton laboratory",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4390533235",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Multi-Satellite Cooperative Networks: Joint Hybrid Beamforming and User Scheduling Design",
+      "org": "Shanghai Jiao Tong University",
+      "date": "2024-01-03",
+      "url": "https://doi.org/10.1109/twc.2023.3346463",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
+      "citations": 117,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "shanghai jiao tong university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4381856556",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "A Survey of Next-generation Computing Technologies in Space-air-ground Integrated Networks",
+      "org": "Wuhan University of Technology",
+      "date": "2023-08-28",
+      "url": "https://doi.org/10.1145/3606018",
+      "countryEvidence": "institution country codes [CN, AU, CN, JP, CN, CN, AU, CN] → CN",
+      "citations": 117,
+      "collaboratingCountries": [
+        "AU",
+        "CN",
+        "JP"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "wuhan university of technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4362014545",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Bayesian Optimization Enhanced Deep Reinforcement Learning for Trajectory Planning and Network Formation in Multi-UAV Networks",
+      "org": "Sun Yat-sen University",
+      "date": "2023-03-29",
+      "url": "https://doi.org/10.1109/tvt.2023.3262778",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, AU, SG] → CN",
+      "citations": 117,
+      "collaboratingCountries": [
+        "AU",
+        "CN",
+        "SG"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "sun yat sen university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4386702872",
+      "stage": "innovation",
+      "country": "MY",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Empowering Non-Terrestrial Networks With Artificial Intelligence: A Survey",
+      "org": "Universiti Tunku Abdul Rahman Sungai Long Campus",
+      "date": "2023-01-01",
+      "url": "https://doi.org/10.1109/access.2023.3314732",
+      "countryEvidence": "institution country codes [MY, CA, MY, MY, CA, GB, GB, GB] → MY",
+      "citations": 117,
+      "collaboratingCountries": [
+        "CA",
+        "GB",
+        "MY"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "universiti tunku abdul rahman sungai long campus",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4312871425",
+      "stage": "innovation",
+      "country": "LU",
+      "provenance": "live",
+      "source": "paper",
+      "title": "The Next Generation of Beam Hopping Satellite Systems: Dynamic Beam Illumination With Selective Precoding",
+      "org": "University of Luxembourg",
+      "date": "2022-11-03",
+      "url": "https://doi.org/10.1109/twc.2022.3213418",
+      "countryEvidence": "institution country codes [LU, LU, LU, LU, LU, LU, LU, LU, LU, LU, LU, LU] → LU",
+      "citations": 117,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "university of luxembourg",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4387682038",
+      "stage": "innovation",
+      "country": "AU",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Artificial Intelligence Techniques for Next-Generation Massive Satellite Networks",
+      "org": "RMIT University",
+      "date": "2023-10-16",
+      "url": "https://doi.org/10.1109/mcom.004.2300277",
+      "countryEvidence": "institution country codes [AU, AU, AU, AU, AU, GB, AU, AU, AU, AU, US] → AU",
+      "citations": 116,
+      "collaboratingCountries": [
+        "AU",
+        "GB",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "rmit university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4384080292",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Joint User Association and Deployment Optimization for Delay-Minimized UAV-Aided MEC Networks",
+      "org": "Chinese Academy of Sciences",
+      "date": "2023-07-12",
+      "url": "https://doi.org/10.1109/lwc.2023.3294749",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 116,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "chinese academy of sciences",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4313413208",
+      "stage": "innovation",
+      "country": "KR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Dependency Tasks Offloading and Communication Resource Allocation in Collaborative UAV Networks: A Metaheuristic Approach",
+      "org": "Kyung Hee University",
+      "date": "2023-01-02",
+      "url": "https://doi.org/10.1109/jiot.2022.3233667",
+      "countryEvidence": "institution country codes [KR, KR, SE, KR, KR, KR, US, KR] → KR",
+      "citations": 116,
+      "collaboratingCountries": [
+        "KR",
+        "SE",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "kyung hee university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4324290569",
+      "stage": "innovation",
+      "country": "DE",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Satellite Swarm-Based Antenna Arrays for 6G Direct-to-Cell Connectivity",
+      "org": "Universität der Bundeswehr München",
+      "date": "2023-01-01",
+      "url": "https://doi.org/10.1109/access.2023.3257102",
+      "countryEvidence": "institution country codes [DE, DE, DE] → DE",
+      "citations": 116,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "universität der bundeswehr münchen",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4312264399",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Joint UAV Placement Optimization, Resource Allocation, and Computation Offloading for THz Band: A DRL Approach",
+      "org": "University of Science and Technology Beijing",
+      "date": "2022-12-27",
+      "url": "https://doi.org/10.1109/twc.2022.3230407",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, GB] → CN",
+      "citations": 116,
+      "collaboratingCountries": [
+        "CN",
+        "GB"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "university of science and technology beijing",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4282823884",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Evidence of water on the lunar surface from Chang’E-5 in-situ spectra and returned samples",
+      "org": "Chinese Academy of Sciences",
+      "date": "2022-06-14",
+      "url": "https://doi.org/10.1038/s41467-022-30807-5",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 116,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "chinese academy of sciences",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4206496144",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Performance Analysis of the Hybrid Satellite-Terrestrial Relay Network With Opportunistic Scheduling Over Generalized Fading Channels",
+      "org": "East China Normal University",
+      "date": "2022-01-06",
+      "url": "https://doi.org/10.1109/tvt.2021.3139885",
+      "countryEvidence": "institution country codes [CN, CN, CN, CA, CN] → CN",
+      "citations": 116,
+      "collaboratingCountries": [
+        "CA",
+        "CN"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "east china normal university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4293499257",
+      "stage": "innovation",
+      "country": "EG",
+      "provenance": "live",
+      "source": "paper",
+      "title": "AI-Enabled UAV Communications: Challenges and Future Directions",
+      "org": "Benha University",
+      "date": "2022-01-01",
+      "url": "https://doi.org/10.1109/access.2022.3202956",
+      "countryEvidence": "institution country codes [EG, EG, JP, EG, US, JP, JP, EG] → EG",
+      "citations": 116,
+      "collaboratingCountries": [
+        "EG",
+        "JP",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "benha university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4410852594",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Ubiquitous UAV Communication Enabled Low-Altitude Economy: Applications, Techniques, and 3GPP’s Efforts",
+      "org": "Southern University of Science and Technology",
+      "date": "2025-05-29",
+      "url": "https://doi.org/10.1109/mnet.2025.3574922",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN] → CN",
+      "citations": 115,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "southern university of science and technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4409985705",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Wireless Endogenous Security for SAGINs: Achieving Ubiquitous Access and Secure Communication in Symbiosis",
+      "org": "National University of Defense Technology",
+      "date": "2025-04-30",
+      "url": "https://doi.org/10.1109/mnet.2025.3565745",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, US] → CN",
+      "citations": 115,
+      "collaboratingCountries": [
+        "CN",
+        "US"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "national university of defense technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4403332121",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Proportional Fairness-Aware Task Scheduling in Space-Air-Ground Integrated Networks",
+      "org": "University of Electronic Science and Technology of China",
+      "date": "2024-10-11",
+      "url": "https://doi.org/10.1109/tsc.2024.3478730",
+      "countryEvidence": "institution country codes [CN, CN, CN, AE] → CN",
+      "citations": 115,
+      "collaboratingCountries": [
+        "AE",
+        "CN"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "university of electronic science and technology of china",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4399766708",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Semantics-Empowered Space-Air-Ground-Sea Integrated Network: New Paradigm, Frameworks, and Challenges",
+      "org": "Harbin Institute of Technology",
+      "date": "2024-06-18",
+      "url": "https://doi.org/10.1109/comst.2024.3416309",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 115,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "harbin institute of technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4389839740",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Data-driven deep learning approach for thrust prediction of solid rocket motors",
+      "org": "Shenyang Aerospace University",
+      "date": "2023-12-16",
+      "url": "https://doi.org/10.1016/j.measurement.2023.114051",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN, CN] → CN",
+      "citations": 115,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "shenyang aerospace university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4386495207",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Online Computation Offloading for Collaborative Space/Aerial-Aided Edge Computing Toward 6G System",
+      "org": "Guangdong University of Technology",
+      "date": "2023-09-07",
+      "url": "https://doi.org/10.1109/tvt.2023.3312676",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, CN] → CN",
+      "citations": 115,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "guangdong university of technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4312315462",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Energy-Efficient Space–Air–Ground Integrated Edge Computing for Internet of Remote Things: A Federated DRL Approach",
+      "org": "Guangdong University of Technology",
+      "date": "2022-11-08",
+      "url": "https://doi.org/10.1109/jiot.2022.3220677",
+      "countryEvidence": "institution country codes [CN, CN, CN] → CN",
+      "citations": 115,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "guangdong university of technology",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4285120846",
+      "stage": "innovation",
+      "country": "DK",
+      "provenance": "live",
+      "source": "paper",
+      "title": "A Comprehensive Review on Small Satellite Microgrids",
+      "org": "Aalborg University",
+      "date": "2022-05-13",
+      "url": "https://doi.org/10.1109/tpel.2022.3175093",
+      "countryEvidence": "institution country codes [PK, DK, DK, DK, DK, CL, GR, GR, GR] → DK",
+      "citations": 115,
+      "collaboratingCountries": [
+        "CL",
+        "DK",
+        "GR",
+        "PK"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "aalborg university",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4210340876",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Resource Allocation in Terrestrial-Satellite-Based Next Generation Multiple Access Networks With Interference Cooperation",
+      "org": "University of Science and Technology Beijing",
+      "date": "2022-01-27",
+      "url": "https://doi.org/10.1109/jsac.2022.3145810",
+      "countryEvidence": "institution country codes [CN, CN, CN, CN, GR] → CN",
+      "citations": 115,
+      "collaboratingCountries": [
+        "CN",
+        "GR"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "university of science and technology beijing",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4392157642",
+      "stage": "innovation",
+      "country": "CN",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Stacked Intelligent Metasurface Enabled LEO Satellite Communications Relying on Statistical CSI",
+      "org": "University of Electronic Science and Technology of China",
+      "date": "2024-02-26",
+      "url": "https://doi.org/10.1109/lwc.2024.3368238",
+      "countryEvidence": "institution country codes [CN, SG, CN, AE, SG] → CN",
+      "citations": 114,
+      "collaboratingCountries": [
+        "AE",
+        "CN",
+        "SG"
+      ],
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "university of electronic science and technology of china",
+      "relevanceScore": 0.6
+    },
+    {
+      "id": "oa-W4381233082",
+      "stage": "innovation",
+      "country": "KR",
+      "provenance": "live",
+      "source": "paper",
+      "title": "Marine IoT Systems With Space–Air–Sea Integrated Networks: Hybrid LEO and UAV Edge Computing",
+      "org": "Korea Advanced Institute of Science and Technology",
+      "date": "2023-06-19",
+      "url": "https://doi.org/10.1109/jiot.2023.3287196",
+      "countryEvidence": "institution country codes [KR, KR, KR, KR, KR] → KR",
+      "citations": 114,
+      "ingestedAt": "2027-01-01T02:36:26.880Z",
+      "orgId": "korea advanced institute of science and technology",
+      "relevanceScore": 0.6
     }
   ],
   "trend": [
@@ -135076,6 +136711,76 @@
       "fundingUsd": 0,
       "totalEntries": 6524,
       "windowCap": 600
+    },
+    {
+      "date": "2027-01-01",
+      "counts": {
+        "IR": 2,
+        "IQ": 2,
+        "CN": 182,
+        "ID": 6,
+        "US": 47,
+        "AU": 7,
+        "PT": 2,
+        "KR": 24,
+        "IN": 30,
+        "KZ": 6,
+        "JP": 14,
+        "IT": 18,
+        "UA": 34,
+        "PL": 8,
+        "GB": 8,
+        "AR": 8,
+        "DK": 2,
+        "CA": 3,
+        "NP": 1,
+        "RU": 38,
+        "AZ": 1,
+        "FR": 12,
+        "CZ": 5,
+        "TR": 9,
+        "SL": 1,
+        "VN": 10,
+        "AE": 4,
+        "CY": 2,
+        "DE": 2,
+        "EG": 4,
+        "SA": 3,
+        "ES": 8,
+        "TW": 1,
+        "BR": 7,
+        "IE": 1,
+        "FI": 2,
+        "IL": 1,
+        "ET": 1,
+        "PK": 1,
+        "NL": 3,
+        "MX": 4,
+        "HU": 3,
+        "SD": 1,
+        "PE": 2,
+        "UY": 1,
+        "CO": 2,
+        "OM": 1,
+        "CH": 1,
+        "AT": 2,
+        "LT": 1,
+        "HK": 2,
+        "MY": 1,
+        "TH": 1,
+        "LU": 1,
+        "SK": 1,
+        "SG": 1
+      },
+      "stageCounts": {
+        "innovation": 435,
+        "scaling": 12,
+        "adoption": 9,
+        "investment": 23
+      },
+      "fundingUsd": 0,
+      "totalEntries": 6611,
+      "windowCap": 600
     }
   ],
   "notes": [
@@ -135111,7 +136816,7 @@
   "sourceMeta": [
     {
       "sourceName": "OpenAlex (papers)",
-      "lastSuccessfulPull": "2026-12-31T20:06:04.153Z",
+      "lastSuccessfulPull": "2027-01-01T02:36:26.880Z",
       "pollCadence": "every 3 hours (GitHub Actions cron) — the browser never fetches this source itself, it only reads the committed data file",
       "structuralLag": "journal-publication lag behind an arXiv preprint — weeks to months (a deliberate trade-off for real institution data; see arXiv fallback below)",
       "coverageGaps": "no institution country on works with no structured affiliation match — falls back to raw-affiliation-text inference, tagged provenance \"auto\" when it does",
@@ -135127,10 +136832,6 @@
       "key": "arxiv-fallback",
       "lastRunOutcome": "not-attempted",
       "recentMisses": [
-        {
-          "date": "2026-11-17",
-          "outcome": "not-attempted"
-        },
         {
           "date": "2026-11-18",
           "outcome": "not-attempted"
@@ -135306,12 +137007,16 @@
         {
           "date": "2026-12-31",
           "outcome": "not-attempted"
+        },
+        {
+          "date": "2027-01-01",
+          "outcome": "not-attempted"
         }
       ]
     },
     {
       "sourceName": "EPO Patents",
-      "lastSuccessfulPull": "2026-12-31T20:06:04.153Z",
+      "lastSuccessfulPull": "2027-01-01T02:36:26.880Z",
       "pollCadence": "every 3 hours (the same GitHub Actions run as every other automated source)",
       "structuralLag": "~18 months typical (patent office filing-to-publication lag)",
       "coverageGaps": "needs EPO_KEY/EPO_SECRET — skipped entirely (soft-fail) if unset",
@@ -135330,7 +137035,7 @@
     },
     {
       "sourceName": "NSF Awards",
-      "lastSuccessfulPull": "2026-12-31T20:06:04.153Z",
+      "lastSuccessfulPull": "2027-01-01T02:36:26.880Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "NSF typically posts an award within days to a few weeks of the funding decision",
       "coverageGaps": "US-only — no public machine-readable feed exists for China's NSFC; investment stage is US/EU-weighted by construction, not a judgment call",
@@ -135345,7 +137050,7 @@
     },
     {
       "sourceName": "USASpending.gov (federal awards)",
-      "lastSuccessfulPull": "2026-12-31T20:06:04.153Z",
+      "lastSuccessfulPull": "2027-01-01T02:36:26.880Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "USASpending typically posts within days to weeks of contract execution",
       "coverageGaps": "US federal contracts only — no state, no non-US, no private-sector procurement; only covers this vertical's hand-picked ticker list, one recipient+keyword query per company, so a company under a slightly different legal name on a given award may be missed",
@@ -135354,7 +137059,7 @@
     },
     {
       "sourceName": "Federal research grants by program (USASpending)",
-      "lastSuccessfulPull": "2026-12-31T20:06:04.153Z",
+      "lastSuccessfulPull": "2027-01-01T02:36:26.880Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key; only configured for verticals where NSF's keyword search is measurably the wrong instrument",
       "structuralLag": "USASpending typically posts within days to weeks of award execution",
       "coverageGaps": "US federal assistance awards only, so the same US weighting NSF carries. Filtered by the funder's own CFDA program number rather than by keyword, which is why it is on-topic where NSF is not — but it is a top-100-by-award-size sample rather than a census, since the real result set is larger than one page. Only space is configured (NASA 43.012 Space Technology); NIH for biotechnology is the obvious next addition and is unbuilt.",
@@ -135370,10 +137075,6 @@
       "key": "sam-gov",
       "lastRunOutcome": "failed",
       "recentMisses": [
-        {
-          "date": "2026-11-17",
-          "outcome": "failed"
-        },
         {
           "date": "2026-11-18",
           "outcome": "failed"
@@ -135549,12 +137250,16 @@
         {
           "date": "2026-12-31",
           "outcome": "failed"
+        },
+        {
+          "date": "2027-01-01",
+          "outcome": "failed"
         }
       ]
     },
     {
       "sourceName": "Trade-press RSS (scaling/adoption)",
-      "lastSuccessfulPull": "2026-12-31T20:06:04.153Z",
+      "lastSuccessfulPull": "2027-01-01T02:36:26.880Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time — as fast as the trade press publishes",
       "coverageGaps": "keyword-classified, provenance \"auto\" — weakest attribution tier; stage/country calls are a guess, disclosed on every such entry",
@@ -135563,12 +137268,12 @@
     },
     {
       "sourceName": "Google News (investment)",
-      "lastSuccessfulPull": "2026-12-31T10:50:42.036Z",
+      "lastSuccessfulPull": "2027-01-01T02:36:26.880Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time",
       "coverageGaps": "keyword-classified, provenance \"auto\"; personal/non-commercial use license only",
       "key": "rss-investment",
-      "lastRunOutcome": "failed",
+      "lastRunOutcome": "ok",
       "recentMisses": [
         {
           "date": "2026-12-12",
@@ -135590,7 +137295,7 @@
     },
     {
       "sourceName": "Massive (public markets)",
-      "lastSuccessfulPull": "2026-12-31T20:06:04.153Z",
+      "lastSuccessfulPull": "2027-01-01T02:36:26.880Z",
       "pollCadence": "every 3 hours (GitHub Actions)",
       "structuralLag": "near-real-time exchange data, snapshot at fetch time — not live-updating between runs",
       "coverageGaps": "needs MASSIVE_KEY — skipped entirely (soft-fail) if unset; covers only the hand-picked ticker list per vertical, not every company in the space",
@@ -135599,7 +137304,7 @@
     },
     {
       "sourceName": "SEC EDGAR (corporate R&D spend)",
-      "lastSuccessfulPull": "2026-12-31T20:06:04.153Z",
+      "lastSuccessfulPull": "2027-01-01T02:36:26.880Z",
       "pollCadence": "every 3 hours (GitHub Actions) — free, no key",
       "structuralLag": "10-K filings post annually, weeks after fiscal year end",
       "coverageGaps": "only covers this vertical's hand-picked ticker list, and only companies that tag a standalone R&D expense concept — Amazon, for one, folds R&D into a broader 'technology and infrastructure' line with no clean tag and is skipped rather than force-fit",
@@ -135608,7 +137313,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (foreign R&D spend)",
-      "lastSuccessfulPull": "2026-12-31T20:06:04.153Z",
+      "lastSuccessfulPull": "2027-01-01T02:36:26.880Z",
       "pollCadence": "manual — re-run scripts/import-capiq-rd-export.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "only the specific foreign 20-F filers hand-added to CAPIQ_TICKERS_BY_VERTICAL (fetch-data.ts) — not a general foreign-company feed",
@@ -135617,7 +137322,7 @@
     },
     {
       "sourceName": "S&P Capital IQ (VC funding)",
-      "lastSuccessfulPull": "2026-12-31T20:06:04.153Z",
+      "lastSuccessfulPull": "2027-01-01T02:36:26.880Z",
       "pollCadence": "manual — re-run scripts/import-capiq-transactions.ts after a fresh export, not on any automated schedule",
       "structuralLag": "however current the last manual export was — this can go stale between imports, unlike every live source here",
       "coverageGaps": "entity-consolidated by a heuristic (entityResolution.ts), not a real entity-ID join — the export has no ID column; covers whatever date range and industry tag the export was built with, not necessarily full history",
@@ -135633,10 +137338,6 @@
       "key": "pitchbook-transactions",
       "lastRunOutcome": "not-attempted",
       "recentMisses": [
-        {
-          "date": "2026-11-17",
-          "outcome": "not-attempted"
-        },
         {
           "date": "2026-11-18",
           "outcome": "not-attempted"
@@ -135812,12 +137513,16 @@
         {
           "date": "2026-12-31",
           "outcome": "not-attempted"
+        },
+        {
+          "date": "2027-01-01",
+          "outcome": "not-attempted"
         }
       ]
     },
     {
       "sourceName": "Hand-verified seed",
-      "lastSuccessfulPull": "2026-12-31T20:06:04.153Z",
+      "lastSuccessfulPull": "2027-01-01T02:36:26.880Z",
       "pollCadence": "manual — added by a human when a milestone is checked against its source, not on any fetch schedule",
       "structuralLag": "none — verified at the time it's added, dated to the real event",
       "coverageGaps": "only as complete as the hand-curation effort behind it; supplements, does not replace, the live RSS layer",
@@ -135830,238 +137535,238 @@
       "symbol": "RKLB",
       "name": "Rocket Lab Corporation Common Stock",
       "marketCapUsd": 35977091940.9,
-      "asOf": "2026-12-31T19:56:29.128Z",
+      "asOf": "2027-01-01T02:26:56.273Z",
       "url": "https://www.rocketlabusa.com"
     },
     {
       "symbol": "LUNR",
       "name": "Intuitive Machines, Inc. Class A Common Stock",
       "marketCapUsd": 1626708546.19,
-      "asOf": "2026-12-31T19:56:44.316Z",
+      "asOf": "2027-01-01T02:27:11.474Z",
       "url": "https://www.intuitivemachines.com"
     },
     {
       "symbol": "RDW",
       "name": "Redwire Corporation",
       "marketCapUsd": 1518831248.1200001,
-      "asOf": "2026-12-31T19:56:59.491Z",
+      "asOf": "2027-01-01T02:27:26.679Z",
       "url": "https://www.rdw.com"
     },
     {
       "symbol": "SPCE",
       "name": "Virgin Galactic Holdings, Inc.",
       "marketCapUsd": 159266090.55,
-      "asOf": "2026-12-31T19:57:14.664Z",
+      "asOf": "2027-01-01T02:27:41.887Z",
       "url": "https://www.virgingalactic.com"
     },
     {
       "symbol": "MNTS",
       "name": "Momentus Inc. Class A Common Stock",
       "marketCapUsd": 38742075.61,
-      "asOf": "2026-12-31T19:57:29.842Z",
+      "asOf": "2027-01-01T02:27:57.088Z",
       "url": "https://www.momentus.space"
     },
     {
       "symbol": "VOYG",
       "name": "Voyager Technologies, Inc.",
       "marketCapUsd": 1331389374.4,
-      "asOf": "2026-12-31T19:57:44.969Z",
+      "asOf": "2027-01-01T02:28:12.291Z",
       "url": "https://www.voyagertechnologies.com"
     },
     {
       "symbol": "SIDU",
       "name": "Sidus Space, Inc. Class A Common Stock",
       "marketCapUsd": 92600928.22479999,
-      "asOf": "2026-12-31T19:58:00.097Z",
+      "asOf": "2027-01-01T02:28:27.502Z",
       "url": "https://www.sidusspace.com"
     },
     {
       "symbol": "ASTS",
       "name": "AST SpaceMobile, Inc. Class A Common Stock",
       "marketCapUsd": 7842901411.620001,
-      "asOf": "2026-12-31T19:58:15.276Z",
+      "asOf": "2027-01-01T02:28:42.701Z",
       "url": "https://www.ast-science.com"
     },
     {
       "symbol": "PL",
       "name": "Planet Labs PBC",
       "marketCapUsd": 4273089500.76,
-      "asOf": "2026-12-31T19:58:30.495Z",
+      "asOf": "2027-01-01T02:28:57.911Z",
       "url": "https://www.planet.com"
     },
     {
       "symbol": "BKSY",
       "name": "BlackSky Technology Inc.",
       "marketCapUsd": 692152762.72,
-      "asOf": "2026-12-31T19:58:45.639Z",
+      "asOf": "2027-01-01T02:29:13.120Z",
       "url": "https://www.blacksky.com"
     },
     {
       "symbol": "SPIR",
       "name": "Spire Global, Inc.",
       "marketCapUsd": 316052788.8,
-      "asOf": "2026-12-31T19:59:00.781Z",
+      "asOf": "2027-01-01T02:29:28.323Z",
       "url": "https://www.spire.com"
     },
     {
       "symbol": "VSAT",
       "name": "Viasat Inc",
       "marketCapUsd": 8327712511.57,
-      "asOf": "2026-12-31T19:59:15.925Z",
+      "asOf": "2027-01-01T02:29:43.530Z",
       "url": "https://www.viasat.com"
     },
     {
       "symbol": "GSAT",
       "name": "Globalstar, Inc. Common Stock",
       "marketCapUsd": 11339101525.32,
-      "asOf": "2026-12-31T19:59:46.277Z",
+      "asOf": "2027-01-01T02:30:13.947Z",
       "url": "https://www.globalstar.com"
     },
     {
       "symbol": "TSAT",
       "name": "Telesat Corporation Class A Common Shares and Class B Variable Voting Shares",
       "marketCapUsd": 842340950,
-      "asOf": "2026-12-31T20:00:01.409Z",
+      "asOf": "2027-01-01T02:30:29.150Z",
       "url": "https://www.telesat.com"
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin Corp.",
       "marketCapUsd": 146528553198.4,
-      "asOf": "2026-12-31T20:00:16.556Z",
+      "asOf": "2027-01-01T02:30:44.358Z",
       "url": "https://www.lockheedmartin.com"
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman Corp.",
       "marketCapUsd": 83499824054.64,
-      "asOf": "2026-12-31T20:00:31.750Z",
+      "asOf": "2027-01-01T02:30:59.556Z",
       "url": "https://www.northropgrumman.com"
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
       "marketCapUsd": 282437906696.4,
-      "asOf": "2026-12-31T20:00:46.909Z",
+      "asOf": "2027-01-01T02:31:14.774Z",
       "url": "https://www.rtx.com"
     },
     {
       "symbol": "BA",
       "name": "Boeing Company",
       "marketCapUsd": 127259535864.6,
-      "asOf": "2026-12-31T20:01:02.108Z",
+      "asOf": "2027-01-01T02:31:29.974Z",
       "url": "https://www.boeing.com"
     },
     {
       "symbol": "GD",
       "name": "General Dynamics Corporation",
       "marketCapUsd": 103457849227.74,
-      "asOf": "2026-12-31T20:01:17.259Z",
+      "asOf": "2027-01-01T02:31:45.182Z",
       "url": "https://www.gd.com"
     },
     {
       "symbol": "LHX",
       "name": "L3Harris Technologies, Inc.",
       "marketCapUsd": 51374644242.03001,
-      "asOf": "2026-12-31T20:01:32.410Z",
+      "asOf": "2027-01-01T02:32:00.386Z",
       "url": "https://www.l3harris.com"
     },
     {
       "symbol": "LDOS",
       "name": "Leidos Holdings, Inc.",
       "marketCapUsd": 17341546178.55,
-      "asOf": "2026-12-31T20:01:47.560Z",
+      "asOf": "2027-01-01T02:32:15.598Z",
       "url": "https://www.leidos.com"
     },
     {
       "symbol": "HII",
       "name": "Huntington Ingalls Industries, Inc.",
       "marketCapUsd": 12732886107.2,
-      "asOf": "2026-12-31T20:02:02.695Z",
+      "asOf": "2027-01-01T02:32:30.806Z",
       "url": "https://www.hii.com"
     },
     {
       "symbol": "KTOS",
       "name": "Kratos Defense & Security Solutions, Inc.",
       "marketCapUsd": 6083117043.4800005,
-      "asOf": "2026-12-31T20:02:17.827Z",
+      "asOf": "2027-01-01T02:32:46.003Z",
       "url": "https://www.kratosdefense.com"
     },
     {
       "symbol": "AVAV",
       "name": "AeroVironment, Inc.",
       "marketCapUsd": 6538712043.629999,
-      "asOf": "2026-12-31T20:02:32.992Z",
+      "asOf": "2027-01-01T02:33:01.207Z",
       "url": "https://www.avinc.com"
     },
     {
       "symbol": "TXT",
       "name": "Textron, Inc.",
       "marketCapUsd": 13773912292.49,
-      "asOf": "2026-12-31T20:02:48.125Z",
+      "asOf": "2027-01-01T02:33:16.415Z",
       "url": "https://www.textron.com"
     },
     {
       "symbol": "ESLT",
       "name": "Elbit Systems Ltd",
       "marketCapUsd": 39949702669.97,
-      "asOf": "2026-12-31T20:03:03.309Z",
+      "asOf": "2027-01-01T02:33:31.632Z",
       "url": "https://www.elbitsystems.com"
     },
     {
       "symbol": "HEI",
       "name": "HEICO Corporation",
       "marketCapUsd": 48516783145.75,
-      "asOf": "2026-12-31T20:03:18.447Z",
+      "asOf": "2027-01-01T02:33:46.838Z",
       "url": "https://www.heico.com"
     },
     {
       "symbol": "TDG",
       "name": "TransDigm Group Incorporated",
       "marketCapUsd": 70597759508.64,
-      "asOf": "2026-12-31T20:03:33.617Z",
+      "asOf": "2027-01-01T02:34:02.039Z",
       "url": "https://www.transdigm.com"
     },
     {
       "symbol": "ATRO",
       "name": "Astronics Corp",
       "marketCapUsd": 3150837359.54,
-      "asOf": "2026-12-31T20:03:48.765Z",
+      "asOf": "2027-01-01T02:34:17.246Z",
       "url": "https://www.astronics.com"
     },
     {
       "symbol": "CW",
       "name": "Curtiss-Wright Corp.",
       "marketCapUsd": 18102759520.8,
-      "asOf": "2026-12-31T20:04:03.935Z",
+      "asOf": "2027-01-01T02:34:32.438Z",
       "url": "https://www.curtisswright.com"
     },
     {
       "symbol": "TDY",
       "name": "Teledyne Technologies Incorporated",
       "marketCapUsd": 30548845592.86,
-      "asOf": "2026-12-31T20:04:19.083Z",
+      "asOf": "2027-01-01T02:34:47.637Z",
       "url": "https://www.teledyne.com"
     },
     {
       "symbol": "BWXT",
       "name": "BWX Technologies, Inc.",
       "marketCapUsd": 12545321973.24,
-      "asOf": "2026-12-31T20:04:34.258Z",
+      "asOf": "2027-01-01T02:35:02.845Z",
       "url": "https://www.bwxt.com"
     },
     {
       "symbol": "HWM",
       "name": "Howmet Aerospace Inc.",
       "marketCapUsd": 97709158997.90001,
-      "asOf": "2026-12-31T20:04:49.414Z",
+      "asOf": "2027-01-01T02:35:18.051Z",
       "url": "https://www.howmet.com"
     },
     {
       "symbol": "TRMB",
       "name": "Trimble Inc. Common Stock",
       "marketCapUsd": 13085190497.08,
-      "asOf": "2026-12-31T20:05:04.577Z",
+      "asOf": "2027-01-01T02:35:33.256Z",
       "url": "https://www.trimble.com"
     }
   ],
